@@ -614,6 +614,26 @@ h3 {
 .explain { display: flex; flex-direction: column; gap: 18px; }
 .explain p { margin: 0; font-size: 32px; line-height: 1.5; color: var(--soft); }
 .explain b { color: var(--ink); }
+/* 白底版：投影片列印省墨水 */
+section.dark { background: var(--paper); color: var(--ink); }
+.dark .eyebrow { color: var(--rust); }
+.cover-num { color: var(--orange); }
+.cover-title, .dark h2 { color: var(--ink); }
+.cover-title .hl { color: var(--orange); }
+.dark .lead { color: var(--soft); }
+.dark .story { background: #FFFFFF; color: var(--ink); }
+.dark .story .sb { color: var(--soft); }
+.goal { background: #EAF3C9; color: var(--ink); border-left: 14px solid var(--lime); }
+.goal-t { color: var(--ink); }
+.goal-s { color: var(--soft); }
+.ans { background: #FFFFFF; border: 4px solid var(--ink); }
+.ans-n { color: var(--soft); }
+.ans-w { color: var(--rust); }
+.next, .dark .next { background: #EAF3C9; color: var(--ink); }
+.next-k { color: var(--rust); }
+.box { border-color: var(--ink); }
+section.accent { background: #F6FAE6; }
+
 html, body { margin: 0; background: #2B3530; }
 .topbar { position: sticky; top: 0; z-index: 10; background: #17221E; color: #F4F6EF; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: 'Noto Sans TC', sans-serif; }
 .topbar strong { margin-right: auto; font-size: 16px; }
@@ -852,7 +872,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="lead" style="margin-bottom:48px">很多雞蛋飛到老鼠<b>剛才</b>的位置，可是老鼠已經跑走了。</p>
 <div class="answers" style="grid-template-columns:1fr 1fr">
 <div class="ans"><p class="ans-n">想一想</p><p class="ans-w" style="font-size:52px">蛋是什麼時候決定方向的？</p></div>
-<div class="ans" style="background:#2A3A33"><p class="ans-n">提示</p><p class="ans-w" style="font-size:52px">「面朝」在迴圈裡面，還是外面？</p></div>
+<div class="ans"><p class="ans-n">提示</p><p class="ans-w" style="font-size:52px">「面朝」在迴圈裡面，還是外面？</p></div>
 </div>
 <div class="story" style="margin-top:48px"><p class="st">🏃 像玩鬼抓人</p><p class="sb">當鬼的時候，你會只看一眼就閉著眼睛往前衝嗎？還是一邊跑、一邊看同學跑到哪？</p></div>
 </section>
@@ -878,9 +898,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">原理小教室 3・廣播</p>
 <h2>打中了，要怎麼通知老鼠？</h2>
 <div class="flow">
-<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">🥚</p><p class="ft" style="color:#F4F6EF">雞蛋</p><p class="fs" style="color:#C3CEC6">發現：我碰到老鼠了！</p></div>
-<p class="arrow" style="width:300px; color:#D7F36B">📢 廣播<br>「老鼠被打到」</p>
-<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">🐭</p><p class="ft" style="color:#F4F6EF">老鼠</p><p class="fs" style="color:#C3CEC6">聽到了，自己逃跑</p></div>
+<div class="fbox"><p class="big">🥚</p><p class="ft">雞蛋</p><p class="fs">發現：我碰到老鼠了！</p></div>
+<p class="arrow" style="width:300px">📢 廣播<br>「老鼠被打到」</p>
+<div class="fbox"><p class="big">🐭</p><p class="ft">老鼠</p><p class="fs">聽到了，自己逃跑</p></div>
 </div>
 <div class="story"><p class="st">🏫 像學校的廣播</p><p class="sb">學務處廣播「請五年三班到操場集合」，不用跑去每班拉人，<b>聽到的班級自己走過去</b>。<br>⚠️ 名字要一模一樣：喊「老鼠被打到」，就要等「老鼠被打到」！</p></div>
 </section>
@@ -963,9 +983,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">下課前檢查</p>
 <h2>母雞開火了嗎？</h2>
 <div class="checks">
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">老鼠走近，站好的母雞會丟蛋（蛋不會丟）</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">打中老鼠會變淡消失；再按綠旗，老鼠會回來</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
+<div class="check"><div class="box"></div><p class="check-t">老鼠走近，站好的母雞會丟蛋（蛋不會丟）</p></div>
+<div class="check"><div class="box"></div><p class="check-t">打中老鼠會變淡消失；再按綠旗，老鼠會回來</p></div>
+<div class="check"><div class="box"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
 </div>
 <div class="next">
 <p class="next-k">NEXT WEEK</p>

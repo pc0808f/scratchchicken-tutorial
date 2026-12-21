@@ -568,6 +568,26 @@ h3 {
   background: #2A3A33;
 }
 
+/* 白底版：投影片列印省墨水 */
+section.dark { background: var(--paper); color: var(--ink); }
+.dark .eyebrow { color: var(--rust); }
+.cover-num { color: var(--orange); }
+.cover-title, .dark h2 { color: var(--ink); }
+.cover-title .hl { color: var(--orange); }
+.dark .lead { color: var(--soft); }
+.dark .story { background: #FFFFFF; color: var(--ink); }
+.dark .story .sb { color: var(--soft); }
+.goal { background: #EAF3C9; color: var(--ink); border-left: 14px solid var(--lime); }
+.goal-t { color: var(--ink); }
+.goal-s { color: var(--soft); }
+.ans { background: #FFFFFF; border: 4px solid var(--ink); }
+.ans-n { color: var(--soft); }
+.ans-w { color: var(--rust); }
+.next, .dark .next { background: #EAF3C9; color: var(--ink); }
+.next-k { color: var(--rust); }
+.box { border-color: var(--ink); }
+section.accent { background: #F6FAE6; }
+
 html, body { margin: 0; background: #2B3530; }
 .topbar { position: sticky; top: 0; z-index: 10; background: #17221E; color: #F4F6EF; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: 'Noto Sans TC', sans-serif; }
 .topbar strong { margin-right: auto; font-size: 16px; }
@@ -676,7 +696,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="lead" style="margin-bottom:56px">按綠旗看看：老鼠走過 FEED 之後，是不是一直往前走，卡在舞台邊邊？</p>
 <div class="answers" style="grid-template-columns:1fr 1fr">
 <div class="ans"><p class="ans-n">現在</p><p class="ans-w" style="font-size:48px">老鼠走過飼料桶，卡在邊邊</p></div>
-<div class="ans" style="background:#2A3A33"><p class="ans-n">今天要改成</p><p class="ans-w" style="font-size:48px">碰到飼料桶 → 消失</p></div>
+<div class="ans"><p class="ans-n">今天要改成</p><p class="ans-w" style="font-size:48px">碰到飼料桶 → 消失</p></div>
 </div>
 </section>
 </div>
@@ -842,9 +862,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">下課前檢查</p>
 <h2>守衛母雞就定位了嗎？</h2>
 <div class="checks">
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">按綠旗，所有砲位都變回蛋</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">點蛋會變成母雞，再點不會重複</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
+<div class="check"><div class="box"></div><p class="check-t">按綠旗，所有砲位都變回蛋</p></div>
+<div class="check"><div class="box"></div><p class="check-t">點蛋會變成母雞，再點不會重複</p></div>
+<div class="check"><div class="box"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
 </div>
 <div class="next">
 <p class="next-k">NEXT WEEK</p>

@@ -614,6 +614,26 @@ h3 {
 .explain { display: flex; flex-direction: column; gap: 18px; }
 .explain p { margin: 0; font-size: 32px; line-height: 1.5; color: var(--soft); }
 .explain b { color: var(--ink); }
+/* 白底版：投影片列印省墨水 */
+section.dark { background: var(--paper); color: var(--ink); }
+.dark .eyebrow { color: var(--rust); }
+.cover-num { color: var(--orange); }
+.cover-title, .dark h2 { color: var(--ink); }
+.cover-title .hl { color: var(--orange); }
+.dark .lead { color: var(--soft); }
+.dark .story { background: #FFFFFF; color: var(--ink); }
+.dark .story .sb { color: var(--soft); }
+.goal { background: #EAF3C9; color: var(--ink); border-left: 14px solid var(--lime); }
+.goal-t { color: var(--ink); }
+.goal-s { color: var(--soft); }
+.ans { background: #FFFFFF; border: 4px solid var(--ink); }
+.ans-n { color: var(--soft); }
+.ans-w { color: var(--rust); }
+.next, .dark .next { background: #EAF3C9; color: var(--ink); }
+.next-k { color: var(--rust); }
+.box { border-color: var(--ink); }
+section.accent { background: #F6FAE6; }
+
 html, body { margin: 0; background: #2B3530; }
 .topbar { position: sticky; top: 0; z-index: 10; background: #17221E; color: #F4F6EF; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: 'Noto Sans TC', sans-serif; }
 .topbar strong { margin-right: auto; font-size: 16px; }
@@ -834,9 +854,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">原理小教室 3・如果…否則</p>
 <h2>遇到岔路，一定選一邊</h2>
 <div class="flow">
-<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">🌧️</p><p class="ft" style="color:#F4F6EF">如果下雨</p><p class="fs" style="color:#C3CEC6">帶雨傘</p></div>
-<p class="arrow" style="color:#D7F36B">否則<br>→</p>
-<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">☀️</p><p class="ft" style="color:#F4F6EF">沒下雨</p><p class="fs" style="color:#C3CEC6">戴帽子</p></div>
+<div class="fbox"><p class="big">🌧️</p><p class="ft">如果下雨</p><p class="fs">帶雨傘</p></div>
+<p class="arrow">否則<br>→</p>
+<div class="fbox"><p class="big">☀️</p><p class="ft">沒下雨</p><p class="fs">戴帽子</p></div>
 </div>
 <div class="story"><p class="st">🐔 我們的砲位</p><p class="sb"><b>如果</b>碰到路的顏色，就說「不能放」；<b>否則</b>，就放母雞。兩條路一定走一條，不會兩條都走。</p></div>
 </section>
@@ -915,9 +935,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">下課前檢查</p>
 <h2>母雞活起來了嗎？</h2>
 <div class="checks">
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">丟蛋時會伸脖子、左右轉頭，不會倒立</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">放好的不能重複放，路上不能放</p></div>
-<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
+<div class="check"><div class="box"></div><p class="check-t">丟蛋時會伸脖子、左右轉頭，不會倒立</p></div>
+<div class="check"><div class="box"></div><p class="check-t">放好的不能重複放，路上不能放</p></div>
+<div class="check"><div class="box"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
 </div>
 <div class="next">
 <p class="next-k">NEXT WEEK</p>
