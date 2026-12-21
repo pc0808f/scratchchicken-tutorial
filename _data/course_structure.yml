@@ -26,7 +26,7 @@
   description: "用分身製作雞蛋，攻擊並讓老鼠死亡消失"
 - week: 7
   title: "砲塔美化與防呆"
-  status: "coming_soon"
+  status: "available"
   description: "加入砲塔動畫，避免放在路上或重複放置"
 - week: 8
   title: "鼠潮生成器與第二種老鼠"

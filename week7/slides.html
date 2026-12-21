@@ -1,0 +1,975 @@
+---
+layout: null
+title: 第七週投影片：母雞活起來！
+permalink: /week7/slides/
+---
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第七週投影片｜母雞護衛隊</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Fredoka:wght@500;700&display=swap">
+<style>
+:root {
+  --ink: #17221E;
+  --paper: #FBFBF6;
+  --cream: #ECEFE6;
+  --lime: #D7F36B;
+  --orange: #FF704B;
+  --rust: #B3401F;
+  --soft: #4F5C55;
+  --mist: #C3CEC6;
+  --line: #CBD3CB;
+}
+
+body {
+  font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  color: var(--ink);
+}
+
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+section.dark {
+  background: var(--ink);
+  color: #F4F6EF;
+}
+
+section.cream {
+  background: var(--cream);
+}
+
+section.accent {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.eyebrow {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: var(--rust);
+  margin: 0 0 20px 0;
+}
+
+.dark .eyebrow {
+  color: var(--orange);
+}
+
+h1 {
+  font-size: 140px;
+  font-weight: 900;
+  line-height: 1.05;
+  margin: 0;
+}
+
+h2 {
+  font-size: 80px;
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0 0 40px 0;
+}
+
+h3 {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0 0 16px 0;
+}
+
+.lead {
+  font-size: 40px;
+  line-height: 1.6;
+  color: var(--soft);
+  margin: 0;
+}
+
+.dark .lead {
+  color: var(--mist);
+}
+
+.body {
+  font-size: 34px;
+  line-height: 1.6;
+  color: var(--soft);
+  margin: 0;
+}
+
+/* cover */
+.cover-num {
+  font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+  font-size: 260px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--lime);
+  margin: 0;
+}
+
+.cover-title {
+  color: #F4F6EF;
+}
+
+.cover-title .hl {
+  color: var(--lime);
+}
+
+.cover-rule {
+  width: 120px;
+  height: 8px;
+  background: var(--orange);
+  margin: 48px 0 36px 0;
+}
+
+.rise {
+  animation: rise 700ms cubic-bezier(.2, .7, .2, 1) both;
+  animation-delay: calc(var(--i, 0) * 140ms);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* agenda */
+.timeline {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.tl-card {
+  background: #FFFFFF;
+  border-top: 10px solid var(--ink);
+  border-radius: 16px;
+  padding: 40px 36px;
+  box-shadow: 0 6px 20px rgba(23, 34, 30, .10);
+}
+
+.tl-card.main {
+  border-top-color: var(--orange);
+  background: #FFF3EE;
+}
+
+.tl-min {
+  font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.tl-unit {
+  font-size: 28px;
+  color: var(--soft);
+  margin: 0 0 24px 0;
+}
+
+.tl-card h3 {
+  font-size: 44px;
+}
+
+.tl-card .body {
+  font-size: 30px;
+}
+
+/* numbered steps */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 28px 40px;
+  background: #FFFFFF;
+  border-radius: 18px;
+  border: 2px solid var(--line);
+}
+
+.dot {
+  width: 88px;
+  height: 88px;
+  border-radius: 44px;
+  background: var(--ink);
+  color: var(--lime);
+  font-family: 'Fredoka', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.step-text {
+  font-size: 44px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.step-sub {
+  font-size: 30px;
+  color: var(--soft);
+  margin: 6px 0 0 0;
+}
+
+/* traffic lights */
+.lights {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.light {
+  border-radius: 24px;
+  padding: 48px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.light.g { background: #DDF2D3; border: 4px solid #2F8A3B; }
+.light.y { background: #FFF1C7; border: 4px solid #C99300; }
+.light.r { background: #FFE0D6; border: 4px solid #C8442A; }
+
+.lamp {
+  width: 96px;
+  height: 96px;
+  border-radius: 48px;
+}
+
+.light.g .lamp { background: #2F8A3B; }
+.light.y .lamp { background: #E8B100; }
+.light.r .lamp { background: #D9482B; }
+
+.light-name {
+  font-size: 52px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.light-q {
+  font-size: 34px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--ink);
+}
+
+.light-do {
+  font-size: 30px;
+  line-height: 1.5;
+  font-weight: 700;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 2px solid rgba(23, 34, 30, .2);
+}
+
+/* recall */
+.sentence {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.9;
+  margin: 0 0 56px 0;
+}
+
+.sentence .blank {
+  color: var(--rust);
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 28px;
+}
+
+.ans {
+  background: var(--ink);
+  border-radius: 20px;
+  padding: 32px 28px;
+}
+
+.ans-n {
+  font-size: 28px;
+  color: var(--mist);
+  margin: 0 0 8px 0;
+}
+
+.ans-w {
+  font-size: 56px;
+  font-weight: 900;
+  color: var(--lime);
+  margin: 0;
+}
+
+.fragment {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+.fragment.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* two-column with picture */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+  flex: 1;
+}
+
+.shot {
+  background: #FFFFFF;
+  border: 2px solid var(--line);
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.cap {
+  font-size: 26px;
+  color: var(--soft);
+  margin: 0;
+}
+
+.tip {
+  background: #FFF3EE;
+  border-left: 10px solid var(--orange);
+  border-radius: 12px;
+  padding: 28px 36px;
+  margin-top: 36px;
+}
+
+.tip-t {
+  font-size: 32px;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--ink);
+}
+
+/* goal box */
+.goal {
+  background: var(--ink);
+  color: #F4F6EF;
+  border-radius: 28px;
+  padding: 56px 64px;
+  margin: 8px 0 48px 0;
+}
+
+.goal-t {
+  font-size: 88px;
+  font-weight: 900;
+  color: var(--lime);
+  margin: 0 0 16px 0;
+}
+
+.goal-s {
+  font-size: 38px;
+  color: var(--mist);
+  margin: 0;
+}
+
+.done-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.done {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #FFFFFF;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+
+.done x-icon {
+  width: 56px;
+  height: 56px;
+  color: #2F8A3B;
+  flex: none;
+}
+
+.done-t {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* scratch blocks */
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.blk {
+  font-size: 34px;
+  font-weight: 700;
+  padding: 18px 30px;
+  border-radius: 12px;
+  margin: 0;
+}
+
+.blk.event { background: #FFBF00; color: #1E1A0A; border-radius: 28px 28px 12px 12px; }
+.blk.control { background: #FFAB19; color: #2A1B00; }
+.blk.looks { background: #9966FF; color: #FFFFFF; margin-left: 56px; }
+.blk.looks.flat { margin-left: 0; }
+.blk.op { color: #1C3A1C; }
+
+.blk .opw {
+  color: #0F4F17;
+}
+
+.blk.new {
+  border: 5px solid var(--rust);
+}
+
+/* bonus */
+.bonus-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.bonus {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 48px 44px;
+  border: 2px solid var(--line);
+}
+
+.bonus x-icon {
+  width: 72px;
+  height: 72px;
+  color: var(--rust);
+  margin-bottom: 20px;
+}
+
+.bonus .body {
+  font-size: 32px;
+}
+
+.tag {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1E3D10;
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 6px 20px;
+  margin: 0 0 20px 0;
+  align-self: flex-start;
+}
+
+/* checklist */
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  border-bottom: 2px solid rgba(23, 34, 30, .18);
+  padding-bottom: 22px;
+}
+
+.box {
+  width: 56px;
+  height: 56px;
+  border: 5px solid var(--ink);
+  border-radius: 10px;
+  flex: none;
+  box-sizing: border-box;
+}
+
+.check-t {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.next {
+  margin-top: 48px;
+  background: var(--ink);
+  color: #F4F6EF;
+  border-radius: 20px;
+  padding: 32px 44px;
+}
+
+.next-k {
+  font-size: 26px;
+  letter-spacing: 6px;
+  color: var(--lime);
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.next-t {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.pagenum {
+  position: absolute;
+  right: 72px;
+  bottom: 48px;
+  width: 200px;
+  text-align: right;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 24px;
+  color: var(--soft);
+  margin: 0;
+}
+
+.steps.tight {
+  gap: 14px;
+}
+
+.steps.tight .step {
+  padding: 14px 36px;
+}
+
+.steps.tight .dot {
+  width: 72px;
+  height: 72px;
+  font-size: 40px;
+}
+
+.steps.tight .step-text {
+  font-size: 40px;
+}
+
+.dark .next {
+  background: #2A3A33;
+}
+
+/* week 6 additions */
+.blk.motion { background: #4C97FF; color: #FFFFFF; }
+.blk.sense { background: #5CB1D6; color: #FFFFFF; }
+.blk.in1 { margin-left: 56px; }
+.blk.in2 { margin-left: 112px; }
+.blk.note { background: transparent; color: var(--soft); border: 3px dashed var(--line); }
+.radar-wrap { display: grid; grid-template-columns: 640px 1fr; gap: 48px; align-items: center; flex: 1; }
+.ring { position: relative; width: 440px; height: 440px; border-radius: 50%; border: 8px dashed var(--orange); background: #FFF3EE; }
+.ring .hen { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 120px; line-height: 1; }
+.ring .m-in { position: absolute; right: 70px; top: 70px; font-size: 80px; }
+.ring .m-out { position: absolute; right: -150px; top: 20px; font-size: 80px; opacity: .55; }
+.ring .r-label { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); font-size: 32px; font-weight: 900; color: var(--rust); white-space: nowrap; }
+.qcard { background: #FFFFFF; border: 2px solid var(--line); border-radius: 20px; padding: 32px 40px; margin-bottom: 28px; }
+.qcard .qn { font-size: 26px; letter-spacing: 4px; font-weight: 700; color: var(--rust); margin: 0 0 6px 0; }
+.qcard .qt { font-size: 48px; font-weight: 900; margin: 0 0 6px 0; }
+.qcard .qs { font-size: 32px; color: var(--soft); margin: 0; line-height: 1.5; }
+.truth { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin-top: 16px; }
+.truth div { border-radius: 24px; padding: 40px; text-align: center; color: var(--ink); }
+.truth .yes { background: #DDF2D3; border: 4px solid #2F8A3B; }
+.truth .no { background: #FFE0D6; border: 4px solid #C8442A; }
+.truth .big { font-size: 96px; line-height: 1.1; margin: 0 0 12px 0; }
+.truth .t1 { font-size: 38px; font-weight: 900; margin: 0 0 8px 0; }
+.truth .t2 { font-size: 32px; color: var(--soft); margin: 0; }
+.flow { display: flex; align-items: center; gap: 24px; margin: 8px 0 48px 0; }
+.flow .fbox { flex: 1; background: #FFFFFF; border: 2px solid var(--line); border-radius: 24px; padding: 32px; text-align: center; }
+.flow .fbox .big { font-size: 110px; line-height: 1.1; margin: 0; }
+.flow .fbox .ft { font-size: 40px; font-weight: 900; margin: 8px 0 4px 0; }
+.flow .fbox .fs { font-size: 30px; color: var(--soft); margin: 0; }
+.flow .arrow { font-size: 32px; font-weight: 900; color: var(--rust); text-align: center; flex: none; width: 200px; line-height: 1.4; }
+.story { background: #FFFFFF; border-left: 12px solid var(--lime); border-radius: 16px; padding: 32px 44px; }
+.dark .story { background: #2A3A33; color: #F4F6EF; }
+.story .st { font-size: 40px; font-weight: 900; margin: 0 0 8px 0; }
+.story .sb { font-size: 34px; line-height: 1.6; margin: 0; color: var(--soft); }
+.dark .story .sb { color: var(--mist); }
+.vs { width: 100%; border-collapse: collapse; font-size: 36px; }
+.vs th, .vs td { border: 2px solid var(--line); padding: 22px 32px; text-align: left; }
+.vs th { background: var(--ink); color: #F4F6EF; }
+.vs td:first-child { font-weight: 900; background: #F4F6EF; width: 260px; }
+.blocks.compact { gap: 6px; }
+.blocks.compact .blk { font-size: 28px; padding: 12px 24px; }
+.blocks.compact .blk.in1, .blocks.compact .blk.looks:not(.flat) { margin-left: 48px; }
+.story.sm { padding: 20px 32px; }
+.story.sm .st { font-size: 34px; }
+.story.sm .sb { font-size: 28px; }
+.explain { display: flex; flex-direction: column; gap: 18px; }
+.explain p { margin: 0; font-size: 32px; line-height: 1.5; color: var(--soft); }
+.explain b { color: var(--ink); }
+html, body { margin: 0; background: #2B3530; }
+.topbar { position: sticky; top: 0; z-index: 10; background: #17221E; color: #F4F6EF; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: 'Noto Sans TC', sans-serif; }
+.topbar strong { margin-right: auto; font-size: 16px; }
+.topbar a { color: #17221E; background: #D7F36B; text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; }
+.topbar a.ghost { background: transparent; color: #D7F36B; border: 1px solid #D7F36B; }
+.deck { max-width: 1200px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+.frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.3); }
+.frame > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.fragment { opacity: 1; transform: none; }
+.xicon { font-size: 56px; line-height: 1; display: block; margin-bottom: 16px; }
+.done .xicon { margin: 0; }
+body.present { overflow: hidden; background: #000; }
+body.present .topbar, body.present .frame { display: none; }
+body.present .frame.on { display: block; position: fixed; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: auto; border-radius: 0; }
+.hint { display: none; }
+body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; color: #888; font: 13px sans-serif; }
+</style>
+</head>
+<body>
+<div class="topbar">
+<strong>第七週：母雞活起來！</strong>
+<a href="{{ '/w6/' | relative_url }}">老師的第六週完成檔</a>
+<a class="ghost" href="#" id="play">全螢幕播放</a>
+<a class="ghost" href="{{ '/week7/' | relative_url }}">回第七週教材</a>
+</div>
+<main class="deck">
+<div class="frame">
+<section id="cover" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow rise" style="--i:0">SCRATCH 母雞護衛隊・WEEK 07</p>
+<p class="cover-num rise" style="--i:1">07</p>
+<h1 class="cover-title rise" style="--i:2">母雞<span class="hl">活起來！</span></h1>
+<div class="cover-rule rise" style="--i:3"></div>
+<p class="lead rise" style="--i:4">母雞會丟蛋了，可是像一座雕像。<br>今天讓牠動起來，還要防止遊戲被玩壞！</p>
+</section>
+</div>
+<div class="frame">
+<section id="agenda" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">TODAY</p>
+<h2>今天的四件事</h2>
+<div class="timeline">
+<div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>找回作品</h3><p class="body">打開上週的遊戲，只留下 Hen。</p></div>
+<div class="tl-card main rise" style="--i:1"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>美化</h3><p class="body">丟蛋時伸脖子、轉頭盯著老鼠。</p></div>
+<div class="tl-card main rise" style="--i:2"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>防呆</h3><p class="body">不能重複放、路上不能放。</p></div>
+<div class="tl-card rise" style="--i:3"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>複製＋存檔</h3><p class="body">變回三隻母雞，記得存檔。</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="recall" lang="zh-Hant-TW">
+<p class="eyebrow">回想一下</p>
+<h2>上週的雞蛋為什麼打得到老鼠？</h2>
+<p class="sentence">母雞建立一個 <span class="blank">＿①＿</span>，換成子彈蛋；<br>「面朝 Mouse1」放在迴圈 <span class="blank">＿②＿</span>，每一步都重新瞄準；<br>打中時用 <span class="blank">＿③＿</span> 通知老鼠，用完的蛋要 <span class="blank">＿④＿</span>。</p>
+<div class="answers">
+<div class="ans fragment"><p class="ans-n">①</p><p class="ans-w">分身</p></div>
+<div class="ans fragment"><p class="ans-n">②</p><p class="ans-w">裡面</p></div>
+<div class="ans fragment"><p class="ans-n">③</p><p class="ans-w">廣播</p></div>
+<div class="ans fragment"><p class="ans-n">④</p><p class="ans-w">刪除</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="lights" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">你的母雞會丟蛋了嗎？</p>
+<h2>看看你是哪一個燈</h2>
+<div class="lights">
+<div class="light g rise" style="--i:0"><div class="lamp"></div><p class="light-name">綠燈</p><p class="light-q">母雞會丟蛋，打得到老鼠。</p><p class="light-do">直接開始今天的任務！</p></div>
+<div class="light y rise" style="--i:1"><div class="lamp"></div><p class="light-name">黃燈</p><p class="light-q">會丟蛋，但打不到或怪怪的。</p><p class="light-do">對照老師的第六週完成檔，或改用它接著做。</p></div>
+<div class="light r rise" style="--i:2"><div class="lamp"></div><p class="light-name">紅燈</p><p class="light-q">找不到檔案，或母雞還不會丟蛋。</p><p class="light-do">下載老師的「第六週完成檔」，從那裡接著做。</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="remix" lang="zh-Hant-TW">
+<p class="eyebrow">黃燈・紅燈的同學</p>
+<h2>下載老師的第六週完成檔</h2>
+<div style="display:grid; grid-template-columns:1fr 520px; gap:56px; align-items:start">
+<div class="steps tight">
+<div class="step"><div class="dot">1</div><div><p class="step-text">掃 QR Code，或輸入右邊的網址</p><p class="step-sub">按「下載 .sb3 檔案」。</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">確認 Scratch 已經登入</p><p class="step-sub">沒登入的話，作品存不進你的帳號。</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">檔案 → 從你的電腦挑選</p><p class="step-sub">iPad：到「檔案」App 的「下載項目」找。</p></div></div>
+<div class="step"><div class="dot">4</div><div><p class="step-text">改名「我的塔防-姓名」→ 立即儲存</p><p class="step-sub">檔案裡三隻母雞都已經會丟蛋。</p></div></div>
+</div>
+<div class="shot" style="padding:28px">
+<img src="{{ '/assets/images/qr-w6.png' | relative_url }}" alt="QR Code，連到課程網站的第六週完成檔頁面" style="width:340px; height:340px; object-fit:contain">
+<p class="cap" style="font-size:24px">或輸入網址</p>
+<p style="font-family:'Fredoka', sans-serif; font-size:30px; font-weight:700; text-align:center; line-height:1.3; margin:0">pc0808f.github.io/<br>scratchchicken-tutorial/w6</p>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="mission" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">今天的任務</p>
+<div class="goal rise" style="--i:0">
+<p class="goal-t">會動的母雞＋不會出錯的砲位</p>
+<p class="goal-s">美化：丟蛋時伸脖子、轉頭盯著老鼠。防呆：不能重複放、路上不能放。</p>
+</div>
+<h3>先做這一步：只留一隻 Hen</h3>
+<div class="done-row">
+<div class="done rise" style="--i:1"><span class="xicon">🗑️</span><p class="done-t">刪掉 Hen2、Hen3，只改 Hen</p></div>
+<div class="done rise" style="--i:2"><span class="xicon">🖨️</span><p class="done-t">全部改好，最後再複製成 3 隻</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="anim" lang="zh-Hant-TW">
+<p class="eyebrow">原理小教室 1・動畫</p>
+<h2>動畫是怎麼動起來的？</h2>
+<div class="flow">
+<div class="fbox"><p class="big">🐔</p><p class="ft">Hen-a</p><p class="fs">站好</p></div>
+<p class="arrow">換造型<br>→</p>
+<div class="fbox"><p class="big">🐓</p><p class="ft">Hen-b</p><p class="fs">伸長脖子丟蛋</p></div>
+<p class="arrow">換回來<br>→</p>
+<div class="fbox"><p class="big">🐔</p><p class="ft">Hen-a</p><p class="fs">站好</p></div>
+</div>
+<div class="story"><p class="st">📖 像翻頁書</p><p class="sb">每頁畫的動作差一點點，快速翻過去就會動。<br>⚠️ 電腦一秒可以換 30 次造型，太快眼睛看不到，所以中間要<b>等待 0.1 秒</b>！</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="s1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">STEP 1・開火動畫</p>
+<h2>丟蛋時伸長脖子</h2>
+<div class="split" style="grid-template-columns:1.15fr 1fr">
+<div class="blocks compact">
+<p class="blk event">當綠旗被點擊</p>
+<p class="blk control">重複無限次</p>
+<p class="blk control in1">如果〈 造型 名稱 ＝ Hen-a 〉且〈 與 Mouse1 的間距 ＜ 150 〉那麼</p>
+<p class="blk looks new" style="margin-left:96px">造型換成 Hen-b</p>
+<p class="blk control in2" style="margin-left:96px">建立 自己 的分身</p>
+<p class="blk control new" style="margin-left:96px">等待 0.1 秒</p>
+<p class="blk looks new" style="margin-left:96px">造型換成 Hen-a</p>
+<p class="blk control new" style="margin-left:96px">等待 0.4 秒（原本 0.5）</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:24px">
+<div class="story sm"><p class="st">紅框是新加的</p><p class="sb">0.1 ＋ 0.4 ＝ 0.5，丟蛋速度跟上週一樣。</p></div>
+<div class="tip" style="margin-top:0"><p class="tip-t">⚠️ <b>一定要換回 Hen-a！</b>條件是「造型 = Hen-a」才丟。忘記換回來，母雞停在 Hen-b，就再也不丟蛋了。</p></div>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="s2" lang="zh-Hant-TW">
+<p class="eyebrow">STEP 2・轉頭看老鼠</p>
+<h2>先試試看：母雞面朝老鼠</h2>
+<div class="split" style="grid-template-columns:1.15fr 1fr">
+<div class="blocks compact">
+<p class="blk control">如果〈 造型 名稱 ＝ Hen-a 〉且〈 與 Mouse1 的間距 ＜ 150 〉那麼</p>
+<p class="blk motion new in1">面朝 Mouse1 向</p>
+<p class="blk looks in1">造型換成 Hen-b</p>
+<p class="blk note in1">（下面跟 STEP 1 一樣…）</p>
+</div>
+<div class="story"><p class="st">👀 按綠旗，仔細看母雞</p><p class="sb">老鼠走到下面、走到左邊的時候，母雞變成什麼樣子？</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="upside" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow">原理小教室 2・迴轉方式</p>
+<h2>咦？母雞怎麼倒立了？</h2>
+<div class="truth">
+<div class="no"><p class="big">🙃</p><p class="t1">不設限</p><p class="t2">360 度整個轉，會倒立<br>適合：雞蛋、車子</p></div>
+<div class="yes"><p class="big">🐔↔</p><p class="t1">左-右</p><p class="t2">只面向左邊或右邊<br>適合：母雞、老鼠</p></div>
+<div class="no" style="background:#FFF1C7; border-color:#C99300"><p class="big">🪧</p><p class="t1">不旋轉</p><p class="t2">完全不轉<br>適合：按鈕、文字</p></div>
+</div>
+<div class="story" style="margin-top:40px"><p class="st">🙋 你怎麼看旁邊的同學？</p><p class="sb">轉頭看左邊或右邊，不會把整個身體倒過來吧？母雞也只要左右轉。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="s2fix" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">STEP 2・修好它</p>
+<h2>迴轉方式設為「左-右」</h2>
+<div class="split" style="grid-template-columns:1.15fr 1fr">
+<div class="blocks">
+<p class="blk event">當綠旗被點擊</p>
+<p class="blk motion new">迴轉方式設為 左-右</p>
+<p class="blk control">重複無限次</p>
+<p class="blk note">（下面都不用動…）</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:24px">
+<div class="story sm"><p class="st">放在綠旗下面</p><p class="sb">只要設定一次，放在「重複無限次」上面。</p></div>
+<div class="story sm"><p class="st">雞蛋會怎樣？</p><p class="sb">雞蛋是母雞的分身，也會變成左-右。雞蛋是圓的看不出來，而且一樣會追著老鼠飛！</p></div>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="foolproof" lang="zh-Hant-TW">
+<p class="eyebrow">原理小教室 3・防呆</p>
+<h2>想做錯，也做不到</h2>
+<div class="bonus-grid">
+<div class="bonus"><span class="xicon">🔌</span><h3>USB 插頭</h3><p class="body">插反了就插不進去。</p></div>
+<div class="bonus"><span class="xicon">🍲</span><h3>微波爐</h3><p class="body">門沒關好就不會啟動。</p></div>
+<div class="bonus"><span class="xicon">🛗</span><h3>電梯門</h3><p class="body">夾到東西會自己打開。</p></div>
+</div>
+<div class="tip"><p class="tip-t">🎮 我們的遊戲會被「玩壞」的地方：① 已經是母雞，再點又放一次。② 砲位被拖到路上。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="s3" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">STEP 3・防呆①</p>
+<h2>放好了，就不能再放</h2>
+<div class="split" style="grid-template-columns:1.1fr 1fr">
+<div class="blocks">
+<p class="blk event">當角色被點擊</p>
+<p class="blk control new">如果〈 造型 名稱 ＝ Egg-a 〉那麼</p>
+<p class="blk looks">造型換成 Hen-a</p>
+<p class="blk looks">說出 我來保護飼料！ 持續 2 秒</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:24px">
+<div class="story sm"><p class="st">還是蛋（Egg-a）</p><p class="sb">條件成立 → 放母雞。</p></div>
+<div class="story sm"><p class="st">已經是母雞</p><p class="sb">條件不成立 → 裡面都不做，點了沒反應。</p></div>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="ifelse" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow">原理小教室 3・如果…否則</p>
+<h2>遇到岔路，一定選一邊</h2>
+<div class="flow">
+<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">🌧️</p><p class="ft" style="color:#F4F6EF">如果下雨</p><p class="fs" style="color:#C3CEC6">帶雨傘</p></div>
+<p class="arrow" style="color:#D7F36B">否則<br>→</p>
+<div class="fbox" style="background:#2A3A33; border-color:#2A3A33"><p class="big">☀️</p><p class="ft" style="color:#F4F6EF">沒下雨</p><p class="fs" style="color:#C3CEC6">戴帽子</p></div>
+</div>
+<div class="story"><p class="st">🐔 我們的砲位</p><p class="sb"><b>如果</b>碰到路的顏色，就說「不能放」；<b>否則</b>，就放母雞。兩條路一定走一條，不會兩條都走。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="s4" lang="zh-Hant-TW">
+<p class="eyebrow">STEP 4・防呆②</p>
+<h2>路上不能放母雞</h2>
+<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start">
+<div class="blocks compact">
+<p class="blk event">當角色被點擊</p>
+<p class="blk control">如果〈 造型 名稱 ＝ Egg-a 〉那麼</p>
+<p class="blk control new in1">如果〈 碰到顏色 ■ 路的顏色 ？〉那麼</p>
+<p class="blk looks" style="margin-left:96px">說出 這裡是路，不能放！ 持續 2 秒</p>
+<p class="blk control new in1">否則</p>
+<p class="blk looks" style="margin-left:96px">造型換成 Hen-a</p>
+<p class="blk looks" style="margin-left:96px">說出 我來保護飼料！ 持續 2 秒</p>
+</div>
+<div class="steps tight">
+<div class="step"><div class="dot">1</div><div><p class="step-text">拖「如果…否則」進去</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">偵測 → 碰到顏色</p><p class="step-sub">點色塊 → 滴管 → 點舞台上的路</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">原本兩塊搬到「否則」下面</p></div></div>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="test" class="accent" lang="zh-Hant-TW">
+<p class="eyebrow" style="color:#3A4A16">測試看看</p>
+<h2>故意把它玩壞！</h2>
+<div class="steps tight">
+<div class="step"><div class="dot">1</div><div><p class="step-text">按綠旗：母雞丟蛋時會伸脖子、轉頭，不會倒立</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">點蛋變母雞，再點母雞：不會再說話</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">把 Hen 拖到路上 → 按綠旗 → 點蛋：說「不能放」</p></div></div>
+<div class="step"><div class="dot">4</div><div><p class="step-text">拖回路邊 → 複製兩次變三隻 → 存檔</p></div></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="debug" lang="zh-Hant-TW">
+<p class="eyebrow">除錯小偵探</p>
+<h2>怪怪的？先檢查這裡</h2>
+<div class="lights">
+<div class="bonus"><span class="xicon">🔍</span><h3>丟一顆就不丟了</h3><p class="body">最後有沒有「造型換成 Hen-a」換回來？</p></div>
+<div class="bonus"><span class="xicon">🔍</span><h3>母雞倒立</h3><p class="body">綠旗下面有沒有「迴轉方式設為 左-右」？</p></div>
+<div class="bonus"><span class="xicon">🔍</span><h3>說不能放，又變母雞</h3><p class="body">「造型換成 Hen-a」有放在「否則」下面嗎？</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="explain" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">說說看</p>
+<h2>你能說給同學聽嗎？</h2>
+<p class="sentence" style="font-size:50px">丟蛋時換成 Hen-b 再換回來，這叫 <span class="blank">＿①＿</span>；<br>迴轉方式設成 <span class="blank">＿②＿</span>，母雞才不會倒立；<br><span class="blank">＿③＿</span> 碰到路就說不能放，<span class="blank">＿④＿</span> 就放母雞。</p>
+<div class="answers">
+<div class="ans fragment"><p class="ans-n">①</p><p class="ans-w">動畫</p></div>
+<div class="ans fragment"><p class="ans-n">②</p><p class="ans-w">左-右</p></div>
+<div class="ans fragment"><p class="ans-n">③</p><p class="ans-w">如果</p></div>
+<div class="ans fragment"><p class="ans-n">④</p><p class="ans-w">否則</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="bonus" lang="zh-Hant-TW">
+<p class="eyebrow">做完了？來挑戰！</p>
+<h2>加分挑戰（選一個做）</h2>
+<div class="bonus-grid">
+<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">小挑戰</p><span class="xicon">🔊</span><h3>放置音效</h3><p class="body">放好母雞「咕咕」一聲；路上不能放「叭叭」一聲。</p></div>
+<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">中挑戰</p><span class="xicon">🪺</span><h3>畫一個底座</h3><p class="body">在背景的每個砲位下面，畫一個稻草窩或圓形底座。</p></div>
+<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">大挑戰</p><span class="xicon">🚫</span><h3>不能疊在一起</h3><p class="body">Hen 碰到 Hen2 或 Hen3 時，說「這裡太擠了！」不能放。</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="check" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow">下課前檢查</p>
+<h2>母雞活起來了嗎？</h2>
+<div class="checks">
+<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">丟蛋時會伸脖子、左右轉頭，不會倒立</p></div>
+<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">放好的不能重複放，路上不能放</p></div>
+<div class="check"><div class="box" style="border-color:#D7F36B"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
+</div>
+<div class="next">
+<p class="next-k">NEXT WEEK</p>
+<p class="next-t">鼠潮來襲！老鼠改成分身一隻接一隻衝過來，還有第二種老鼠！</p>
+</div>
+</section>
+</div>
+</main>
+<p class="hint">← → 換頁　Esc 離開</p>
+<script>
+(function () {
+  var frames = [].slice.call(document.querySelectorAll('.frame'));
+  function fit() {
+    frames.forEach(function (f) {
+      var s = f.querySelector('section');
+      s.style.transform = 'scale(' + (f.clientWidth / 1920) + ')';
+    });
+  }
+  window.addEventListener('resize', fit);
+  fit();
+  var cur = 0;
+  function show(i) {
+    cur = Math.max(0, Math.min(frames.length - 1, i));
+    frames.forEach(function (f, k) { f.classList.toggle('on', k === cur); });
+    fit();
+  }
+  function stop() {
+    document.body.classList.remove('present');
+    frames.forEach(function (f) { f.classList.remove('on'); });
+    fit();
+    frames[cur].scrollIntoView();
+  }
+  document.getElementById('play').addEventListener('click', function (e) {
+    e.preventDefault();
+    document.body.classList.add('present');
+    show(0);
+    if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {});
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!document.body.classList.contains('present')) return;
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') show(cur + 1);
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') show(cur - 1);
+    else if (e.key === 'Escape') stop();
+  });
+  document.addEventListener('fullscreenchange', function () {
+    if (!document.fullscreenElement && document.body.classList.contains('present')) stop();
+  });
+  document.addEventListener('click', function (e) {
+    if (!document.body.classList.contains('present') || e.target.closest('a')) return;
+    show(cur + (e.clientX < window.innerWidth / 3 ? -1 : 1));
+  });
+})();
+</script>
+</body>
+</html>

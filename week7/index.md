@@ -1,124 +1,49 @@
 ---
 layout: default
-title: 第七週：電子雞的心情寫照
+title: 第七週：砲塔美化與防呆
 nav_order: 9
+has_children: false
 ---
-
-# 😊 第七週：電子雞的心情寫照
-{: .fs-9 }
-
-**課程狀態：建置中** 🚧
-{: .label .label-yellow }
-
-學習複雜的條件判斷，讓電子雞根據不同狀況展現真實的情感表達！
-{: .fs-6 .fw-300 }
-
----
-
-## 🎯 本週學習預覽
-
-### 進階邏輯概念
-- 🧠 **巢狀條件**：一層包一層的複雜判斷
-- 😊 **情感系統**：根據多種因素決定表情
-- 🎭 **動態表情**：會變化的角色造型
-- ⚖️ **多重判斷**：「如果...否則如果...否則」的邏輯
-
-### 情感表達系統
-完成本週後，你的電子雞將具備：
-- 😄 **開心表情**：飽足且快樂時的可愛模樣
-- 😢 **難過表情**：飢餓或不開心時的憂傷神情
-- 😴 **疲憊表情**：需要休息時的睏倦樣子
-- 🤒 **生病表情**：狀態太差時的虛弱外觀
-
----
-
-## 💭 情感設計的藝術
-
-### 🎨 表情設計原理
-真實的情感表達需要考慮：
-- **多重因素**：不只是單一數值，而是綜合判斷
-- **細微差異**：不同程度的情感有不同表現
-- **轉換自然**：表情變化要順暢不突兀
-- **個性化**：每隻電子雞都有獨特的表達方式
-
-### 🧮 邏輯設計挑戰
-這週要處理的複雜邏輯：
-```
-如果 飢餓度 < 30
-    顯示飢餓表情
-否則如果 開心度 > 80
-    顯示超級開心表情  
-否則如果 開心度 > 50
-    顯示普通開心表情
-否則
-    顯示普通表情
-```
-
----
-
-## 🎯 學習亮點
-
-### 🧠 邏輯思維訓練
-- **決策樹概念**：學會分析複雜的條件關係
-- **優先級判斷**：理解條件檢查的順序重要性  
-- **邊界條件**：處理數值臨界點的特殊情況
-- **系統整合**：將所有功能整合為完整系統
-
-### 🎭 角色設計進階
-- **情感豐富度**：設計多種情感狀態
-- **視覺一致性**：保持角色風格統一
-- **表達清晰度**：讓玩家一看就懂情感狀態
-- **創意發揮**：加入個人特色的情感表達
-
----
-
-## 🔜 即將登場
-
-**預計開放：** 2025年1月中旬
-{: .label .label-blue }
-
-精心準備的深度內容：
-- 🧠 巢狀條件判斷完整教學
-- 🎨 情感表情設計指南
-- 📊 多重數值判斷邏輯
-- 🌟 個性化情感系統設計
-
----
-
-## 🎨 創意預習
-
-### 😊 表情設計練習
-開始思考你的電子雞應該有哪些表情：
-- **基本情感**：開心、難過、生氣、驚訝
-- **狀態表情**：飢餓、疲倦、生病、興奮
-- **互動表情**：被撫摸、被忽視、玩耍時
-- **特殊表情**：你想加入什麼獨特表達？
-
-### 🎭 觀察真實情感
-觀察身邊的人和動物：
-- 不同情況下的表情變化
-- 情感轉換的自然過程  
-- 細微表情的差異
-- 如何透過表情理解內心狀態
-
----
-
-## 🧠 邏輯思維準備
-
-### 🤔 日常決策分析
-觀察自己的決策過程：
-- 選擇穿什麼衣服時考慮哪些因素？
-- 決定吃什麼時的思考步驟？
-- 複雜決策如何分解為簡單步驟？
-
-### 📊 條件關係練習
-嘗試用「如果...否則」描述日常情況：
-- 如果下雨，帶傘；否則不用帶
-- 如果很餓，吃大餐；否則如果有點餓，吃點心；否則不吃
-- 如果很累，睡覺；否則如果有點累，休息；否則繼續工作
-
----
-
-**🎭 準備好讓你的電子雞擁有豐富的情感世界了嗎？第七週將是表情和邏輯的完美結合！**
-
-[返回首頁](../index.html){: .btn .btn-primary } [第六週預覽](../week6/){: .btn }
+<div class="ebook-course week-seven-book">
+<div class="ebook-toolbar"><strong>Scratch 母雞護衛隊</strong><span>第七週：砲塔美化與防呆</span><span>A4 教材預覽</span></div>
+<main class="book-spread">
+<section class="book-page cover-page"><div class="page-kicker">SCRATCH CREATIVE CODING</div><div class="cover-number">07</div><div class="cover-art">🐔</div><h1>母雞<br><em>活起來！</em></h1><p class="cover-subtitle">第七週學習單・砲塔美化與防呆</p><div class="cover-rule"></div><p class="cover-description">讓母雞丟蛋時有動作、會轉頭盯著老鼠，還要防止有人把母雞放到路上。</p><div class="cover-footer"><span>母雞護衛隊・保衛飼料大作戰</span><span>01</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>WEEK 07</span><span>學習目標</span></div><h2>今天要完成什麼？</h2><p class="lead">上週母雞會丟蛋了，可是牠丟蛋時<strong>動也不動</strong>，像一座雕像。這週要讓母雞<strong>活起來</strong>，也要讓遊戲<strong>不會被玩壞</strong>。</p><div class="goal-box"><span>CORE MISSION</span><strong>會動的母雞＋不會出錯的砲位</strong><p>丟蛋時伸長脖子、轉頭盯著老鼠；已經放好的不能重複放，路上不能放。</p></div><h3>今天的兩件事</h3><div class="idea-row two"><div><b>🎬</b><strong>美化</strong><span>開火動畫、轉頭看老鼠</span></div><div><b>🛡️</b><strong>防呆</strong><span>不重複放、路上不能放</span></div></div><div class="note-box"><strong>本週完成標準：</strong>母雞丟蛋時會換成 Hen-b 再換回來；母雞會左右轉頭面向老鼠，不會倒立；已經是母雞的砲位再點不會重複放；放在路上的砲位點了會說「不能放」。</div><div class="missing-box"><span>還沒完成第六週？</span><h3><a href="{{ '/w6/' | relative_url }}">下載老師的「第六週完成檔」</a></h3><p>① 下載 .sb3　② 在 Scratch 按「檔案 → 從你的電腦挑選」　③ 作品名稱改成「我的塔防-姓名」，按「檔案 → 立即儲存」</p></div><div class="goal-box screen-only"><span>CLASS SLIDES</span><strong><a href="{{ '/week7/slides/' | relative_url }}">看今天的上課投影片</a></strong><p>原理小教室的圖解，和每一步的程式。</p></div><div class="page-footer"><span>Scratch 母雞護衛隊</span><span>02</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>準備</span><span>跟上週一樣</span></div><h2>先只留一隻 Hen</h2><p class="lead">今天要改的程式在三隻母雞裡都有。如果三隻都改，要改三次！所以跟上週一樣：<strong>先只改 Hen，改好再複製</strong>。</p><div class="numbered-step"><span>1</span><p>在角色區的 <b>Hen2</b> 上按右鍵（iPad 長按）→ <b>刪除</b>。</p></div><div class="numbered-step"><span>2</span><p><b>Hen3</b> 也刪除，只留下 <b>Hen</b>。</p></div><div class="numbered-step"><span>3</span><p>按綠旗測試：Hen 還會丟蛋打跑老鼠嗎？會的話就可以開始了。</p></div><div class="story-box"><strong>為什麼要先刪掉？</strong><p>想像你寫了三張一模一樣的卡片，結果發現每張都寫錯一個字，要改三次。如果先寫好一張、確認沒錯再影印，就只要改一次。<b>Scratch 的「複製角色」就是我們的影印機。</b></p></div><div class="tip-box"><span>最後一步會再複製</span><p>今天全部改好、測試成功後，再把 Hen 複製成 3 隻、拖回路邊（第 12 頁）。</p></div><div class="page-footer"><span>第七週・準備</span><span>03</span></div></section>
+<section class="book-page content-page idea-page"><div class="page-header"><span>原理小教室 1</span><span>動畫</span></div><h2>動畫是怎麼動起來的？</h2><p class="lead">卡通裡的人物看起來在動，其實是<strong>很多張圖快速換來換去</strong>。</p><div class="clone-flow"><div><b>🐔</b><span>Hen-a<br>站好</span></div><i>→ 換造型 →</i><div><b>🐓</b><span>Hen-b<br>伸長脖子丟蛋</span></div><i>→ 換回來 →</i><div><b>🐔</b><span>Hen-a<br>站好</span></div></div><div class="story-box"><strong>想一想：像翻頁書</strong><p>在課本角落每頁畫一個小人，每頁的動作差一點點，快速翻過去，小人就會跑起來！母雞丟蛋也一樣：站好 → 伸長脖子 → 站好，連起來就像在用力丟。</p></div><div class="story-box warn"><strong>為什麼中間要「等待 0.1 秒」？</strong><p>電腦換造型非常快，一秒鐘可以換 30 次！如果換成 Hen-b 後馬上換回來，快到我們的眼睛根本看不到。中間等 0.1 秒，眼睛才來得及看見母雞伸脖子。</p></div><div class="page-footer"><span>第七週・原理小教室</span><span>04</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>STEP 01</span><span>開火動畫</span></div><h2>丟蛋時伸長脖子</h2><p class="lead">找到 Hen 裡<strong>丟蛋的那段程式</strong>（當綠旗被點擊 → 重複無限次 → 如果…），把「如果」裡面改成這樣：</p><div class="code-card"><div class="code-title">HEN / FIRE ANIMATION</div><div class="code-block"><span class="event-block">當 綠旗 被點擊</span><span class="control-block">重複無限次</span><span class="control-block">　如果 〈 (造型 名稱) = Hen-a 〉 且 〈 (與 Mouse1 的間距) &lt; 150 〉 那麼</span><span class="looks-block">　　造型換成 Hen-b　← 新增</span><span class="control-block">　　建立 自己 的分身</span><span class="control-block">　　等待 0.1 秒　← 新增</span><span class="looks-block">　　造型換成 Hen-a　← 新增</span><span class="control-block">　　等待 0.4 秒　← 原本是 0.5，改成 0.4</span></div></div><div class="explain-table"><div><b>造型換成 Hen-b</b><span>伸長脖子，準備丟！</span></div><div><b>等待 0.1 秒</b><span>停一下下，讓眼睛看得到伸脖子的樣子。</span></div><div><b>造型換成 Hen-a</b><span>丟完了，站回原本的樣子。</span></div><div><b>等待 0.4 秒</b><span>0.1 + 0.4 = 0.5，丟蛋的速度跟上週一樣。</span></div></div><div class="teacher-note"><strong>一定要換回 Hen-a！</strong>「如果」的條件是「造型名稱 = Hen-a」才丟蛋。忘記換回來的話，母雞會一直停在 Hen-b，條件永遠不成立，<b>就再也不丟蛋了</b>。</div><div class="page-footer"><span>第七週・開火動畫</span><span>05</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>STEP 02</span><span>轉頭看老鼠</span></div><h2>母雞盯著老鼠</h2><p class="lead">在同一段程式的「如果」裡，最上面加一塊「面朝 Mouse1 向」，讓母雞丟蛋前先轉向老鼠。先加這一塊就好，<strong>按綠旗看看會發生什麼事</strong>。</p><div class="code-card"><div class="code-title">HEN / LOOK AT MOUSE（先試試看）</div><div class="code-block"><span class="control-block">　如果 〈 (造型 名稱) = Hen-a 〉 且 〈 (與 Mouse1 的間距) &lt; 150 〉 那麼</span><span class="motion-block">　　面朝 Mouse1 向　← 新增</span><span class="looks-block">　　造型換成 Hen-b</span><span class="control-block">　　（下面跟 STEP 01 一樣…）</span></div></div><div class="story-box warn"><strong>咦？母雞怎麼歪頭、倒立了？</strong><p>「面朝」會讓角色<b>整個轉過去</b>。老鼠在下面，母雞就頭朝下；老鼠在左邊，母雞就整隻翻過來倒立。翻下一頁看看怎麼修！</p></div><div class="page-footer"><span>第七週・轉頭看老鼠</span><span>06</span></div></section>
+<section class="book-page content-page idea-page"><div class="page-header"><span>原理小教室 2</span><span>迴轉方式</span></div><h2>母雞只要「左右轉頭」</h2><p class="lead">Scratch 的角色有三種<strong>迴轉方式</strong>，決定「面朝」的時候要怎麼轉：</p><table class="compare-table"><tr><th>迴轉方式</th><th>會怎麼轉</th><th>適合誰</th></tr><tr><td>不設限</td><td>360 度整個轉，會倒立</td><td>飛出去的雞蛋、車子的方向盤</td></tr><tr><td>左-右</td><td>只會面向左邊或右邊</td><td><b>母雞、老鼠、走路的人</b></td></tr><tr><td>不旋轉</td><td>完全不轉</td><td>按鈕、文字、飼料桶</td></tr></table><div class="story-box"><strong>想一想：你怎麼看旁邊的同學？</strong><p>你轉頭看左邊或右邊的同學，不會把整個身體倒過來吧？母雞也一樣，只要<b>左右轉</b>就好。</p></div><div class="code-card"><div class="code-title">HEN / 修好它：綠旗下面加一塊</div><div class="code-block"><span class="event-block">當 綠旗 被點擊</span><span class="motion-block">迴轉方式設為 左-右　← 新增</span><span class="control-block">重複無限次</span><span class="control-block">　（下面都不用動…）</span></div></div><div class="note-box"><strong>雞蛋會不會也只能左右轉？</strong>雞蛋是母雞的分身，會跟著變成「左-右」。不過雞蛋是圓的，看不出差別，而且它還是會朝老鼠飛過去，沒關係！</div><div class="page-footer"><span>第七週・原理小教室</span><span>07</span></div></section>
+<section class="book-page content-page idea-page"><div class="page-header"><span>原理小教室 3</span><span>防呆</span></div><h2>什麼是「防呆」？</h2><p class="lead"><strong>防呆</strong>就是：事先想好別人可能會不小心做錯什麼，讓東西<strong>想做錯也做不到</strong>。</p><div class="idea-row"><div><b>🔌</b><strong>USB 插頭</strong><span>插反了就插不進去</span></div><div><b>🍲</b><strong>微波爐</strong><span>門沒關好就不會啟動</span></div><div><b>🛗</b><strong>電梯門</strong><span>夾到東西會自己打開</span></div></div><div class="story-box"><strong>我們的遊戲可能被「玩壞」的地方</strong><p>① 已經是母雞的砲位，再點一次又重新放一次。<br>② 有人把砲位拖到路上，母雞站在老鼠的路中間。</p></div><div class="story-box"><strong>如果…否則：遇到岔路要選一邊</strong><p>「如果下雨，就帶雨傘；<b>否則</b>，就戴帽子。」兩條路一定會走一條，不會兩條都走。程式也一樣：如果碰到路，就說「不能放」；<b>否則</b>，就放母雞。</p></div><div class="page-footer"><span>第七週・原理小教室</span><span>08</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>STEP 03</span><span>防呆①</span></div><h2>放好了，就不能再放</h2><p class="lead">現在點一下已經是母雞的砲位，牠會再說一次話，好像又放了一次。把 Hen 的「當角色被點擊」程式改成這樣：</p><div class="code-card"><div class="code-title">HEN / CLICK（防呆①）</div><div class="code-block"><span class="event-block">當角色被點擊</span><span class="control-block">如果 〈 (造型 名稱) = Egg-a 〉 那麼　← 新增</span><span class="looks-block">　造型換成 Hen-a</span><span class="looks-block">　說出 我來保護飼料！ 持續 2 秒</span></div></div><div class="explain-table"><div><b>造型 名稱 = Egg-a</b><span>現在還是蛋（空砲位），才可以放母雞。</span></div><div><b>已經是母雞了</b><span>條件不成立，裡面的積木都不做，點了沒反應。</span></div></div><div class="mini-check"><strong>測試看看</strong><span>點蛋 → 變母雞；再點母雞 → 不會再說話</span></div><div class="page-footer"><span>第七週・防呆①</span><span>09</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>STEP 04</span><span>防呆②</span></div><h2>路上不能放母雞</h2><p class="lead">在 STEP 03 的「如果」裡面，再放一個「<strong>如果…否則</strong>」：碰到路的顏色，就說不能放；否則，才放母雞。</p><div class="code-card"><div class="code-title">HEN / CLICK（防呆②）</div><div class="code-block"><span class="event-block">當角色被點擊</span><span class="control-block">如果 〈 (造型 名稱) = Egg-a 〉 那麼</span><span class="control-block">　如果 〈 碰到顏色 ■路的顏色 ？〉 那麼　否則　← 新增</span><span class="looks-block">　　說出 這裡是路，不能放！ 持續 2 秒</span><span class="control-block">　否則</span><span class="looks-block">　　造型換成 Hen-a</span><span class="looks-block">　　說出 我來保護飼料！ 持續 2 秒</span></div></div><div class="numbered-step"><span>1</span><p>拖一個「如果…否則」放進原本的「如果」裡。</p></div><div class="numbered-step"><span>2</span><p>「偵測」→「碰到顏色 ●？」放進條件；點色塊 → 最下面的<b>滴管</b> → 到舞台點<b>路的土黃色</b>。</p></div><div class="numbered-step"><span>3</span><p>原本的「造型換成 Hen-a」「說出」搬到<b>否則</b>下面。</p></div><div class="mini-check"><strong>測試看看</strong><span>把 Hen 拖到路上 → 按綠旗 → 點蛋：說「不能放」。拖回路邊 → 點蛋：變母雞。</span></div><div class="page-footer"><span>第七週・防呆②</span><span>10</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>DEBUG</span><span>測試與除錯</span></div><h2>當個小偵探：哪裡怪怪的？</h2><p class="lead">按綠旗測試。結果跟你想的不一樣時，先看「發生什麼事」，再找<strong>是哪一塊積木</strong>負責那件事。</p><table class="debug-table"><tr><th>發生什麼事</th><th>去檢查哪裡</th></tr><tr><td>看不到母雞伸脖子</td><td>「造型換成 Hen-b」後面有沒有「等待 0.1 秒」？</td></tr><tr><td>母雞丟一顆蛋就不丟了</td><td>最後有沒有「造型換成 Hen-a」換回來？</td></tr><tr><td>母雞歪頭、倒立</td><td>綠旗下面有沒有「迴轉方式設為 左-右」？</td></tr><tr><td>已經是母雞，點了又說話</td><td>點擊程式最外面有沒有「如果 造型名稱 = Egg-a」？</td></tr><tr><td>路上的蛋還是能變母雞</td><td>「碰到顏色」是用滴管點路的顏色嗎？</td></tr><tr><td>路邊的砲位也說不能放</td><td>蛋太靠近路，碰到路邊了。把砲位往外拖一點。</td></tr><tr><td>說了「不能放」，還是變成母雞</td><td>「造型換成 Hen-a」有沒有放在<b>否則</b>下面？</td></tr></table><div class="page-footer"><span>第七週・測試與除錯</span><span>11</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>STEP 05</span><span>複製砲位</span></div><h2>再變回三隻！</h2><p class="lead">Hen 全部改好、測試成功後，跟上週一樣<strong>複製兩次</strong>，三隻母雞就都會伸脖子、轉頭、防呆。</p><div class="numbered-step"><span>1</span><p>在角色區的 Hen 上按右鍵（iPad 長按）→ <b>複製</b>，做兩次。</p></div><div class="numbered-step"><span>2</span><p>把複製出來的母雞拖回路邊的砲位。</p></div><div class="numbered-step"><span>3</span><p>按綠旗，三隻都點點看。</p></div><div class="story-box"><strong>剛好可以測試防呆！</strong><p>拖砲位的時候如果不小心放到路上，點下去母雞會說「這裡是路，不能放！」——這就是防呆在保護你的遊戲。</p></div><div class="note-box"><strong>時間不夠怎麼辦？</strong>至少 Hen 這一隻完成開火動畫、轉頭和兩個防呆，今天就算完成。複製成 3 隻可以下週再做。</div><div class="page-footer"><span>第七週・複製砲位</span><span>12</span></div></section>
+<section class="book-page content-page"><div class="page-header"><span>CHALLENGE</span><span>說說看＋加分挑戰</span></div><h2>你能說給同學聽嗎？</h2><p class="lead">試著把空格填好，說給旁邊的同學聽。</p><div class="fill-box"><p>母雞丟蛋時先換成 <u>　　　　</u> 造型，等一下下再換回來，看起來就像在動，這就是 <u>　　　　</u>。</p><p>迴轉方式設成 <u>　　　　</u>，母雞轉頭看老鼠時才不會倒立。</p><p>點蛋時，<u>　　　　</u> 碰到路的顏色，就說不能放；<u>　　　　</u> 就放母雞。這叫做防呆。</p></div><h3>加分挑戰（做完的人選一個）</h3><div class="challenge-list"><div><b>⭐</b><span><strong>放置音效：</strong>放好母雞時播一聲「咕咕」；路上不能放時播一個「叭叭」。</span></div><div><b>⭐⭐</b><span><strong>做一個底座：</strong>到背景的繪圖編輯器，在每個砲位下面畫一個稻草窩或圓形底座。</span></div><div><b>⭐⭐</b><span><strong>放置小跳躍：</strong>變成母雞時，往上移動 10 點、等一下、再往下移動 10 點。</span></div><div><b>⭐⭐⭐</b><span><strong>不能疊在一起：</strong>如果 Hen 碰到 Hen2 或 Hen3，也說「這裡太擠了！」不能放。</span></div></div><div class="page-footer"><span>第七週・挑戰</span><span>13</span></div></section>
+<section class="book-page content-page final-page"><div class="page-header"><span>CHECKPOINT</span><span>下課前檢查</span></div><h2>母雞活起來了嗎？</h2><div class="print-checklist"><label><input type="checkbox"> 丟蛋時母雞會伸長脖子（Hen-b）再站好</label><label><input type="checkbox"> 母雞會左右轉頭面向老鼠，不會倒立</label><label><input type="checkbox"> 母雞還是會一直丟蛋，打得到老鼠</label><label><input type="checkbox"> 已經是母雞的砲位，再點不會重複放</label><label><input type="checkbox"> 放在路上的砲位，點了會說「不能放」</label><label><input type="checkbox"> 加分：複製成 3 隻母雞，排在路邊</label><label><input type="checkbox"> 我能說出「如果…否則」在防呆裡的用途</label></div><div class="next-page-box"><span>NEXT WEEK</span><h3>鼠潮來襲！</h3><p>下週老鼠要改成分身，一隻接一隻衝過來，還會出現第二種老鼠！</p></div><div class="page-footer"><span>母雞護衛隊・第七週</span><span>14</span></div></section>
+</main>
+</div>
+<style>
+.site-header{background:#fff;border-top:4px solid #17221e;border-bottom:1px solid #d9ded7}.site-header .site-title,.site-header .page-link{color:#17221e}.site-header .page-link:hover{color:#ff704b;text-decoration:none}.page-content{padding:0}.page-content>.wrapper{max-width:none;padding:0}.ebook-course{--ink:#17221e;--paper:#fff;--cream:#e8ebe6;--lime:#d7f36b;--orange:#ff704b;background:var(--cream);padding:2.5rem 1.5rem 5rem;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}.ebook-toolbar{max-width:210mm;margin:0 auto 1.2rem;display:flex;justify-content:space-between;gap:1rem;color:#657169;font-size:.75rem}.book-spread{max-width:210mm;margin:auto}.book-page{width:210mm;max-width:100%;min-height:297mm;margin:0 auto 1.5rem;background:var(--paper);padding:16mm 14mm 14mm;position:relative;box-shadow:0 4px 18px rgba(23,34,30,.13);break-after:page}.cover-page{background:var(--ink);color:#fff;overflow:hidden}.page-kicker,.page-header,.cover-footer{font-size:8pt;letter-spacing:.16em;font-weight:900}.page-kicker{color:var(--orange)}.cover-number{font-size:70pt;color:var(--lime);font-weight:900;line-height:1;margin-top:18mm}.cover-art{position:absolute;right:18mm;top:32mm;color:var(--lime);font-size:85pt}.cover-page h1{color:#fff;font-size:35pt;letter-spacing:-.09em;line-height:.95;margin:48mm 0 4mm}.cover-page h1 em{color:var(--lime);font-style:normal}.cover-subtitle{color:#b8c3ba}.cover-rule{height:3px;background:var(--orange);width:24mm;margin:15mm 0 7mm}.cover-description{color:#b8c3ba;font-size:10pt;line-height:1.8;max-width:65mm}.cover-footer{position:absolute;bottom:10mm;left:14mm;right:14mm;display:flex;justify-content:space-between;color:#93a096}.page-header{display:flex;justify-content:space-between;color:#758078;border-bottom:1px solid #d9ded7;padding-bottom:4mm}.content-page h2{font-size:25pt;letter-spacing:-.07em;line-height:1.1;margin:12mm 0 5mm}.lead{font-size:10.5pt;line-height:1.8;color:#536158}.goal-box{background:#eaf3c9;border-left:5px solid var(--lime);padding:6mm;margin:10mm 0}.goal-box span,.next-page-box span,.missing-box span{display:block;color:#63703c;font-size:8pt;letter-spacing:.16em;font-weight:900}.goal-box strong{display:block;font-size:17pt;margin:2mm 0}.goal-box p,.next-page-box p,.missing-box p{font-size:9.5pt;line-height:1.6;margin:0}.check-list{list-style:none;padding:0}.check-list li{padding:3mm 0;border-bottom:1px solid #e5e8e3;font-size:10pt}.check-list li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:3mm}.note-box,.teacher-note{margin-top:12mm;border:1px solid #cbd3cb;padding:4mm;font-size:9pt;line-height:1.7}.image-grid{display:grid;gap:3mm;margin-top:8mm}.image-grid.six{grid-template-columns:repeat(3,1fr)}.image-grid.three{grid-template-columns:repeat(3,1fr)}.image-grid.four{grid-template-columns:repeat(2,1fr)}.image-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:2mm}.image-grid img{display:block;width:100%;height:28mm;object-fit:contain}.image-grid span{display:block;margin-top:2mm;font-size:7.5pt;color:#536158}.code-card{border:1px solid #cbd3cb;margin:9mm 0;padding:5mm}.code-title{font-size:8pt;letter-spacing:.15em;font-weight:900;color:#758078;margin-bottom:4mm}.code-block{display:grid;gap:2mm}.code-block span{padding:3mm 4mm;border-radius:2mm;font-size:9pt;font-weight:700}.event-block{background:#ffbf3f}.motion-block{background:#5cb8ed}.looks-block{background:#9f79db;color:#fff}.numbered-step{display:flex;gap:4mm;padding:3mm 0;border-bottom:1px solid #e5e8e3}.numbered-step span{width:8mm;height:8mm;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:8pt;font-weight:900;flex:none}.numbered-step p{margin:1mm 0;font-size:9.5pt}.mini-check{margin-top:10mm;padding:5mm;background:var(--ink);color:#fff}.mini-check strong,.mini-check span{display:block}.mini-check strong{color:var(--lime);font-size:8pt;letter-spacing:.15em}.mini-check span{margin-top:2mm;font-size:10pt}.print-checklist{display:grid;gap:4mm;margin:10mm 0}.print-checklist label{border:1px solid #cbd3cb;padding:5mm;font-size:10pt}.print-checklist input{width:5mm;height:5mm;margin-right:3mm}.missing-box{border:2px dashed var(--orange);padding:6mm;margin:12mm 0}.missing-box h3,.next-page-box h3{font-size:19pt;margin:2mm 0}.next-page-box{background:#eaf3c9;padding:6mm}.page-footer{position:absolute;bottom:8mm;left:14mm;right:14mm;border-top:1px solid #d9ded7;padding-top:3mm;display:flex;justify-content:space-between;color:#758078;font-size:8pt}.route-steps{display:none}@media(max-width:600px){.ebook-course{padding:1rem .75rem 3rem}.ebook-toolbar{font-size:.65rem}.image-grid.six,.image-grid.three,.image-grid.four{grid-template-columns:1fr 1fr}}@media print{@page{size:A4;margin:0}.site-header,.site-footer,.ebook-toolbar{display:none!important}.page-content,.page-content>.wrapper{padding:0!important}.ebook-course{padding:0;background:#fff}.book-page{width:210mm;height:297mm;min-height:297mm;box-sizing:border-box;box-shadow:none;margin:0;padding:16mm 15mm 14mm;break-after:page;overflow:hidden}.book-page:last-child{break-after:auto}.cover-page,.mini-check{-webkit-print-color-adjust:exact;print-color-adjust:exact}.image-grid,.code-card,.missing-box{break-inside:avoid}.large-process img{height:50mm}.final-image img{max-height:62mm}.print-checklist{gap:3mm;margin:7mm 0}.print-checklist label{padding:4mm}.screen-only{display:none!important}}
+.final-image{margin:8mm 0;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.final-image img{display:block;width:100%;height:60mm;object-fit:contain}.final-image span{display:block;margin-top:2mm;color:#536158;font-size:8pt}
+.large-process{display:grid;grid-template-columns:1fr;gap:5mm;margin-top:8mm}.large-process div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.large-process img{display:block;width:100%;height:68mm;object-fit:contain}.large-process span{display:block;margin-top:2mm;color:#536158;font-size:10pt;font-weight:700}.image-grid span{font-size:10pt;font-weight:700}
+.collision-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:8mm}.collision-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.collision-grid img{display:block;width:100%;height:48mm;object-fit:contain}.collision-grid span{display:block;margin-top:2mm;color:#536158;font-size:9pt;font-weight:700}.collision-appendix h2{font-size:22pt}
+</style>
+<style>
+.shots img{height:34mm!important}.image-grid.four.shots img{height:40mm!important}.code-shot img{height:74mm!important}.code-shot.small img{height:58mm!important}
+.control-block{background:#ffab19}.sensing-block{background:#5cb1d6;color:#fff}.code-block .motion-block{background:#4c97ff;color:#fff}
+.idea-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:6mm 0}.idea-row div{border:1px solid #cbd3cb;background:#f7f8f5;padding:4mm;text-align:center}.idea-row b{display:block;font-size:20pt}.idea-row strong{display:block;font-size:12pt;margin:1mm 0}.idea-row span{font-size:8.5pt;color:#536158;line-height:1.5}
+.tip-box{margin-top:8mm;background:#fff3ee;border-left:5px solid var(--orange);padding:5mm}.tip-box span{display:block;color:#b3401f;font-size:8pt;letter-spacing:.16em;font-weight:900;margin-bottom:1mm}.tip-box p{margin:0;font-size:9.5pt;line-height:1.7}
+.idea-page .page-header span:first-child{color:var(--orange)}
+.story-box{border:1px solid #cbd3cb;border-radius:3mm;padding:4mm 5mm;margin-top:5mm;background:#fbfcf8}.story-box strong{display:block;font-size:11pt;margin-bottom:1mm}.story-box p{margin:0;font-size:9.5pt;line-height:1.75;color:#36423c}.story-box.warn{border-color:var(--orange);background:#fff3ee}
+.question-pair{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:6mm 0}.question-pair div{background:#eaf3c9;padding:4mm}.question-pair b{display:block;font-size:8pt;letter-spacing:.12em;color:#63703c}.question-pair strong{display:block;font-size:13pt;margin:1mm 0}.question-pair span{font-size:9pt;color:#536158;line-height:1.5}
+.radar{display:grid;grid-template-columns:52mm 12mm 1fr;align-items:center;gap:3mm;margin:4mm 0}.radar-ring{position:relative;width:50mm;height:50mm;border:2px dashed var(--orange);border-radius:50%;background:#fff3ee}.radar-hen{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:22pt}.radar-mouse{font-size:16pt}.radar-mouse.in{position:absolute;right:6mm;top:8mm}.radar-label{position:absolute;left:50%;bottom:3mm;transform:translateX(-50%);font-size:7.5pt;color:#b3401f;font-weight:900}.radar p{margin:0;font-size:9.5pt;line-height:1.8}
+.explain-table{display:grid;gap:0;margin-top:4mm}.explain-table div{display:grid;grid-template-columns:48mm 1fr;gap:3mm;padding:2.5mm 0;border-bottom:1px solid #e5e8e3}.explain-table b{font-size:9pt}.explain-table span{font-size:9pt;color:#536158;line-height:1.55}
+.clone-flow,.broadcast-flow{display:flex;align-items:center;justify-content:space-between;gap:2mm;margin:6mm 0}.clone-flow div,.broadcast-flow div{flex:1;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm;text-align:center}.clone-flow b,.broadcast-flow b{display:block;font-size:22pt}.clone-flow span,.broadcast-flow span{display:block;font-size:8.5pt;color:#536158;line-height:1.5}.broadcast-flow strong{display:block}.clone-flow i,.broadcast-flow i{font-style:normal;font-size:8pt;font-weight:900;color:#b3401f;text-align:center;flex:none;max-width:26mm}
+.compare-table,.debug-table{width:100%;border-collapse:collapse;margin-top:5mm;font-size:9pt}.compare-table th,.compare-table td,.debug-table th,.debug-table td{border:1px solid #cbd3cb;padding:2.5mm 3mm;text-align:left;line-height:1.5}.compare-table th,.debug-table th{background:var(--ink);color:#fff}.compare-table td:first-child{font-weight:900;background:#f7f8f5}
+.fill-box{background:#eaf3c9;padding:5mm 6mm;margin:5mm 0}.fill-box p{font-size:10.5pt;line-height:2.1;margin:0}.fill-box u{text-decoration:none;border-bottom:1.5px solid var(--ink);display:inline-block;min-width:20mm}
+.challenge-list{display:grid;gap:3mm}.challenge-list div{display:flex;gap:3mm;border:1px solid #cbd3cb;padding:3mm 4mm}.challenge-list b{flex:none;width:16mm;color:var(--orange)}.challenge-list span{font-size:9.5pt;line-height:1.6}
+@media(max-width:600px){.idea-row,.question-pair{grid-template-columns:1fr}.radar{grid-template-columns:1fr;justify-items:center}.explain-table div{grid-template-columns:1fr}.clone-flow,.broadcast-flow{flex-direction:column}}
+@media print{.idea-page,.code-card,.story-box,.debug-table{break-inside:avoid}.idea-row div,.question-pair div,.fill-box,.tip-box,.control-block,.event-block,.looks-block,.motion-block,.compare-table th,.debug-table th,.radar-ring{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style>.idea-row.two{grid-template-columns:1fr 1fr}.compare-table td:first-child{width:24mm}</style>
