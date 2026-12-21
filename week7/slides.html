@@ -650,6 +650,21 @@ body.present .topbar, body.present .frame { display: none; }
 body.present .frame.on { display: block; position: fixed; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: auto; border-radius: 0; }
 .hint { display: none; }
 body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; color: #888; font: 13px sans-serif; }
+
+/* 列印：每張投影片一頁 A4 橫式 */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  html, body { background: #FFFFFF !important; }
+  .topbar, .hint { display: none !important; }
+  .deck { max-width: none; padding: 0; margin: 0; gap: 0; display: block; }
+  .frame { width: 297mm !important; height: 167.06mm !important; max-width: none !important; aspect-ratio: auto !important; margin: 21.47mm 0 0 0 !important; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; break-inside: avoid; }
+  .frame:last-child { break-after: auto; page-break-after: auto; }
+  .frame > section { transform: none !important; zoom: 0.58464; background: #FFFFFF; }
+  section.cream, section.accent { background: #FFFFFF; }
+  .rise { animation: none !important; }
+  .fragment { opacity: 1 !important; transform: none !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
 </style>
 </head>
 <body>
@@ -657,6 +672,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <strong>第七週：母雞活起來！</strong>
 <a href="{{ '/w6/' | relative_url }}">老師的第六週完成檔</a>
 <a class="ghost" href="#" id="play">全螢幕播放</a>
+<a class="ghost" href="#" id="print">列印投影片</a>
 <a class="ghost" href="{{ '/week7/' | relative_url }}">回第七週教材</a>
 </div>
 <main class="deck">
@@ -970,6 +986,10 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
     fit();
     frames[cur].scrollIntoView();
   }
+  document.getElementById('print').addEventListener('click', function (e) {
+    e.preventDefault();
+    window.print();
+  });
   document.getElementById('play').addEventListener('click', function (e) {
     e.preventDefault();
     document.body.classList.add('present');
