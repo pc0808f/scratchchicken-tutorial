@@ -11,7 +11,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 專案概述
 
-這是一個名為 "scratchchicken-tutorial" 的 Jekyll 靜態網站專案，提供 Scratch 母雞護衛隊塔防創客課程的線上教學內容。專案針對國小四、五年級學生設計，共 14 週課程，每週表定 90 分鐘（約 45 分鐘有效教學）。課程時間與週次以 `_config.yml` 為準。
+這是一個名為 "scratchchicken-tutorial" 的 Jekyll 靜態網站專案，提供 Scratch 母雞護衛隊塔防創客課程的線上教學內容。專案針對國小四、五年級學生設計，共 10 次上課＋1 次成果發表（原 14 週，2026-12 縮編），每週表定 90 分鐘（約 45 分鐘有效教學）。課程時間與週次以 `_config.yml` 為準。
 
 ## 技術架構
 
@@ -78,7 +78,7 @@ bundle exec jekyll build
 
 ### _config.yml 關鍵設定
 - `baseurl`: GitHub Pages 子目錄路徑
-- `course_structure`: 14週課程資訊
+- `course_structure`: 各次課程資訊（10 次上課＋成果發表）
 - `custom`: 課程基本資訊與聯絡方式
 - `header_pages`: 主選單頁面
 

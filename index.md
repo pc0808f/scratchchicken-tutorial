@@ -87,7 +87,7 @@ nav_order: 1
 <div class="landing-page">
   <section class="hero-panel">
     <div class="hero-copy">
-      <p class="eyebrow">SCRATCH CREATIVE CODING · 14 WEEK COURSE</p>
+      <p class="eyebrow">SCRATCH CREATIVE CODING · 11 SESSION COURSE</p>
       <h1>母雞護衛隊<br><span>保衛飼料大作戰</span></h1>
       <p class="hero-lead">從雞舍裡的真實問題出發，帶孩子用 Scratch 做出一款自己的塔防遊戲。</p>
       <div class="hero-actions">
@@ -95,7 +95,7 @@ nav_order: 1
         <a href="./how-to-learn.html" class="hero-button ghost">如何開始</a>
       </div>
       <div class="hero-meta">
-        <span><strong>14</strong> 週循序課程</span>
+        <span><strong>10</strong> 次上課＋成果發表</span>
         <span><strong>45</strong> 分鐘有效實作</span>
         <span><strong>100%</strong> 觸控友善</span>
       </div>
@@ -138,7 +138,7 @@ nav_order: 1
 
   <section id="course-roadmap" class="roadmap-section section-block">
     <div class="section-heading split-heading">
-      <div><p class="eyebrow">THE COURSE ROADMAP</p><h2>14 週，從角色到完整遊戲。</h2></div>
+      <div><p class="eyebrow">THE COURSE ROADMAP</p><h2>10 次上課，從角色到完整遊戲。</h2></div>
       <p>先用一隻老鼠完成移動與攻擊，再逐步加入老鼠分身形成鼠潮，最後加入波次、金幣、商店與升級。</p>
     </div>
     <div class="course-overview">
@@ -199,14 +199,11 @@ nav_order: 1
           <tr><td>04</td><td>用老鼠身上的紅藍標壓到路線，讓老鼠轉彎走完</td><td>路徑角色、條件判斷</td><td>走完整條路的老鼠</td></tr>
           <tr><td>05</td><td>點擊固定砲位放置守衛母雞</td><td>點擊、條件判斷、顯示隱藏</td><td>第一座守衛砲塔</td></tr>
           <tr><td>06</td><td>讓母雞發射雞蛋自動攻擊</td><td>分身、碰撞</td><td>雞蛋擊退老鼠</td></tr>
-          <tr><td>07</td><td>加入砲塔動畫與放置防呆</td><td>造型、座標判斷</td><td>更完整的砲塔</td></tr>
-          <tr><td>08</td><td>用分身生成一波老鼠</td><td>分身、計時、隨機</td><td>兩種不同老鼠</td></tr>
-          <tr><td>09</td><td>整合、測試並修正問題</td><td>整合、除錯</td><td>第一版可玩塔防</td></tr>
-          <tr><td>10</td><td>控制一波又一波的進攻</td><td>變數、廣播、波次</td><td>波次系統</td></tr>
-          <tr><td>11</td><td>讓防守需要花費資源</td><td>金幣、運算、比較</td><td>金幣經濟</td></tr>
-          <tr><td>12</td><td>商店選購與不同特色的砲塔</td><td>商店、射速、射程、平衡</td><td>砲塔商店與戰鬥雞</td></tr>
-          <tr><td>13</td><td>管理每隻老鼠的血量</td><td>角色專屬變數、畫筆血條</td><td>血量與難度</td></tr>
-          <tr><td>14</td><td>完成勝負、升級並發表作品</td><td>生命值、Game Over、升級</td><td>完整塔防作品</td></tr>
+          <tr><td>07</td><td>母雞丟蛋有動作，放置不會出錯</td><td>動畫、迴轉方式、如果…否則</td><td>會動又防呆的砲塔</td></tr>
+          <tr><td>08</td><td>老鼠一隻接一隻衝過來</td><td>分身、計時</td><td>鼠潮</td></tr>
+          <tr><td>09</td><td>飼料被偷光就輸，撐過就贏</td><td>變數、計時器、遊戲結束</td><td>有輸有贏的塔防</td></tr>
+          <tr><td>10</td><td>擊退賺金幣，放母雞要花錢</td><td>變數運算、比較大小</td><td>金幣經濟</td></tr>
+          <tr><td>11</td><td>成果發表＋同樂會</td><td>介紹與解釋作品</td><td>完整塔防作品</td></tr>
         </tbody>
       </table>
     </div>
