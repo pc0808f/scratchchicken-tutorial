@@ -138,7 +138,7 @@ course_structure:
     description: "點擊固定砲位放置守衛母雞（本週先不扣錢）"
   - week: 6
     title: "發射雞蛋！自動攻擊"
-    status: "coming_soon"
+    status: "available"
     description: "用分身製作雞蛋，攻擊並讓老鼠死亡消失"
   - week: 7
     title: "砲塔美化與防呆"
