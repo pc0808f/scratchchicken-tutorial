@@ -692,7 +692,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <div class="timeline">
 <div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>找回作品</h3><p class="body">打開上週的遊戲，只留下 Hen。</p></div>
 <div class="tl-card main rise" style="--i:1"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>美化</h3><p class="body">丟蛋時伸脖子、轉頭盯著老鼠。</p></div>
-<div class="tl-card main rise" style="--i:2"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>防呆</h3><p class="body">不能重複放、路上不能放。</p></div>
+<div class="tl-card main rise" style="--i:2"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>防呆</h3><p class="body">不能重複放，還會提醒玩家。</p></div>
 <div class="tl-card rise" style="--i:3"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>複製＋存檔</h3><p class="body">變回三隻母雞，記得存檔。</p></div>
 </div>
 </section>
@@ -745,7 +745,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">今天的任務</p>
 <div class="goal rise" style="--i:0">
 <p class="goal-t">會動的母雞＋不會出錯的砲位</p>
-<p class="goal-s">美化：丟蛋時伸脖子、轉頭盯著老鼠。防呆：不能重複放、路上不能放。</p>
+<p class="goal-s">美化：丟蛋時伸脖子、轉頭盯著老鼠。防呆：不能重複放，還會提醒玩家。</p>
 </div>
 <h3>先做這一步：只留一隻 Hen</h3>
 <div class="done-row">
@@ -773,18 +773,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">STEP 1・開火動畫</p>
 <h2>丟蛋時伸長脖子</h2>
 <div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="blocks compact">
-<p class="blk event">當綠旗被點擊</p>
-<p class="blk control">重複無限次</p>
-<p class="blk control in1">如果〈 造型 名稱 ＝ Hen-a 〉且〈 與 Mouse1 的間距 ＜ 150 〉那麼</p>
-<p class="blk looks new" style="margin-left:96px">造型換成 Hen-b</p>
-<p class="blk control in2" style="margin-left:96px">建立 自己 的分身</p>
-<p class="blk control new" style="margin-left:96px">等待 0.1 秒</p>
-<p class="blk looks new" style="margin-left:96px">造型換成 Hen-a</p>
-<p class="blk control new" style="margin-left:96px">等待 0.4 秒（原本 0.5）</p>
-</div>
+<div class="shot"><img src="{{ '/week7/resources/step/01-開火動畫.png' | relative_url }}" alt="Hen 開火動畫程式" style="width:100%; height:640px; object-fit:contain"></div>
 <div style="display:flex; flex-direction:column; gap:24px">
-<div class="story sm"><p class="st">紅框是新加的</p><p class="sb">0.1 ＋ 0.4 ＝ 0.5，丟蛋速度跟上週一樣。</p></div>
+<div class="story sm"><p class="st">黑框是新加的</p><p class="sb">0.1 ＋ 0.4 ＝ 0.5，丟蛋速度跟上週一樣。</p></div>
 <div class="tip" style="margin-top:0"><p class="tip-t">⚠️ <b>一定要換回 Hen-a！</b>條件是「造型 = Hen-a」才丟。忘記換回來，母雞停在 Hen-b，就再也不丟蛋了。</p></div>
 </div>
 </div>
@@ -795,12 +786,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">STEP 2・轉頭看老鼠</p>
 <h2>先試試看：母雞面朝老鼠</h2>
 <div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="blocks compact">
-<p class="blk control">如果〈 造型 名稱 ＝ Hen-a 〉且〈 與 Mouse1 的間距 ＜ 150 〉那麼</p>
-<p class="blk motion new in1">面朝 Mouse1 向</p>
-<p class="blk looks in1">造型換成 Hen-b</p>
-<p class="blk note in1">（下面跟 STEP 1 一樣…）</p>
-</div>
+<div class="shot"><img src="{{ '/week7/resources/step/02-轉頭看老鼠.png' | relative_url }}" alt="加入面朝 Mouse1 向" style="width:100%; height:680px; object-fit:contain"></div>
 <div class="story"><p class="st">👀 按綠旗，仔細看母雞</p><p class="sb">老鼠走到下面、走到左邊的時候，母雞變成什麼樣子？</p></div>
 </div>
 </section>
@@ -822,12 +808,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">STEP 2・修好它</p>
 <h2>迴轉方式設為「左-右」</h2>
 <div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="blocks">
-<p class="blk event">當綠旗被點擊</p>
-<p class="blk motion new">迴轉方式設為 左-右</p>
-<p class="blk control">重複無限次</p>
-<p class="blk note">（下面都不用動…）</p>
-</div>
+<div class="shot"><img src="{{ '/week7/resources/step/03-迴轉方式-程式A完成.png' | relative_url }}" alt="綠旗下面加入迴轉方式設為左-右" style="width:100%; height:700px; object-fit:contain"></div>
 <div style="display:flex; flex-direction:column; gap:24px">
 <div class="story sm"><p class="st">放在綠旗下面</p><p class="sb">只要設定一次，放在「重複無限次」上面。</p></div>
 <div class="story sm"><p class="st">雞蛋會怎樣？</p><p class="sb">雞蛋是母雞的分身，也會變成左-右。雞蛋是圓的看不出來，而且一樣會追著老鼠飛！</p></div>
@@ -844,7 +825,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <div class="bonus"><span class="xicon">🍲</span><h3>微波爐</h3><p class="body">門沒關好就不會啟動。</p></div>
 <div class="bonus"><span class="xicon">🛗</span><h3>電梯門</h3><p class="body">夾到東西會自己打開。</p></div>
 </div>
-<div class="tip"><p class="tip-t">🎮 我們的遊戲會被「玩壞」的地方：① 已經是母雞，再點又放一次。② 砲位被拖到路上。</p></div>
+<div class="tip"><p class="tip-t">🎮 我們的遊戲會被「玩壞」的地方：① 已經是母雞，再點又放一次。② 點了沒反應，玩家以為遊戲壞了。</p></div>
 </section>
 </div>
 <div class="frame">
@@ -852,12 +833,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">STEP 3・防呆①</p>
 <h2>放好了，就不能再放</h2>
 <div class="split" style="grid-template-columns:1.1fr 1fr">
-<div class="blocks">
-<p class="blk event">當角色被點擊</p>
-<p class="blk control new">如果〈 造型 名稱 ＝ Egg-a 〉那麼</p>
-<p class="blk looks">造型換成 Hen-a</p>
-<p class="blk looks">說出 我來保護飼料！ 持續 2 秒</p>
-</div>
+<div class="shot"><img src="{{ '/week7/resources/step/04-防呆1-不能重複放.png' | relative_url }}" alt="如果造型名稱等於 Egg-a 才放母雞" style="width:100%; height:620px; object-fit:contain"></div>
 <div style="display:flex; flex-direction:column; gap:24px">
 <div class="story sm"><p class="st">還是蛋（Egg-a）</p><p class="sb">條件成立 → 放母雞。</p></div>
 <div class="story sm"><p class="st">已經是母雞</p><p class="sb">條件不成立 → 裡面都不做，點了沒反應。</p></div>
@@ -874,27 +850,19 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="arrow">否則<br>→</p>
 <div class="fbox"><p class="big">☀️</p><p class="ft">沒下雨</p><p class="fs">戴帽子</p></div>
 </div>
-<div class="story"><p class="st">🐔 我們的砲位</p><p class="sb"><b>如果</b>碰到路的顏色，就說「不能放」；<b>否則</b>，就放母雞。兩條路一定走一條，不會兩條都走。</p></div>
+<div class="story"><p class="st">🐔 我們的砲位</p><p class="sb"><b>如果</b>還是蛋，就放母雞；<b>否則</b>，就說「這裡已經有母雞了！」。兩條路一定走一條，不會兩條都走。</p></div>
 </section>
 </div>
 <div class="frame">
 <section id="s4" lang="zh-Hant-TW">
 <p class="eyebrow">STEP 4・防呆②</p>
-<h2>路上不能放母雞</h2>
+<h2>告訴玩家：這裡有母雞了</h2>
 <div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start">
-<div class="blocks compact">
-<p class="blk event">當角色被點擊</p>
-<p class="blk control">如果〈 造型 名稱 ＝ Egg-a 〉那麼</p>
-<p class="blk control new in1">如果〈 碰到顏色 ■ 路的顏色 ？〉那麼</p>
-<p class="blk looks" style="margin-left:96px">說出 這裡是路，不能放！ 持續 2 秒</p>
-<p class="blk control new in1">否則</p>
-<p class="blk looks" style="margin-left:96px">造型換成 Hen-a</p>
-<p class="blk looks" style="margin-left:96px">說出 我來保護飼料！ 持續 2 秒</p>
-</div>
+<div class="shot"><img src="{{ '/week7/resources/step/04新版-如果否則-程式B完成.png' | relative_url }}" alt="如果是 Egg-a 就放母雞，否則說這裡已經有母雞了" style="width:100%; height:680px; object-fit:contain"></div>
 <div class="steps tight">
-<div class="step"><div class="dot">1</div><div><p class="step-text">拖「如果…否則」進去</p></div></div>
-<div class="step"><div class="dot">2</div><div><p class="step-text">偵測 → 碰到顏色</p><p class="step-sub">點色塊 → 滴管 → 點舞台上的路</p></div></div>
-<div class="step"><div class="dot">3</div><div><p class="step-text">原本兩塊搬到「否則」下面</p></div></div>
+<div class="step"><div class="dot">1</div><div><p class="step-text">用「如果…否則」換掉「如果」</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">條件和原本兩塊搬到上面</p><p class="step-sub">是蛋，就放母雞</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">「否則」下面加「說出」</p><p class="step-sub">不是蛋，就提醒玩家</p></div></div>
 </div>
 </div>
 </section>
@@ -905,9 +873,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <h2>故意把它玩壞！</h2>
 <div class="steps tight">
 <div class="step"><div class="dot">1</div><div><p class="step-text">按綠旗：母雞丟蛋時會伸脖子、轉頭，不會倒立</p></div></div>
-<div class="step"><div class="dot">2</div><div><p class="step-text">點蛋變母雞，再點母雞：不會再說話</p></div></div>
-<div class="step"><div class="dot">3</div><div><p class="step-text">把 Hen 拖到路上 → 按綠旗 → 點蛋：說「不能放」</p></div></div>
-<div class="step"><div class="dot">4</div><div><p class="step-text">拖回路邊 → 複製兩次變三隻 → 存檔</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">點蛋：變母雞，說「我來保護飼料！」</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">再點同一隻：說「這裡已經有母雞了！」</p></div></div>
+<div class="step"><div class="dot">4</div><div><p class="step-text">複製兩次變三隻，排好位置 → 存檔 → 按全螢幕玩</p></div></div>
 </div>
 </section>
 </div>
@@ -918,7 +886,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <div class="lights">
 <div class="bonus"><span class="xicon">🔍</span><h3>丟一顆就不丟了</h3><p class="body">最後有沒有「造型換成 Hen-a」換回來？</p></div>
 <div class="bonus"><span class="xicon">🔍</span><h3>母雞倒立</h3><p class="body">綠旗下面有沒有「迴轉方式設為 左-右」？</p></div>
-<div class="bonus"><span class="xicon">🔍</span><h3>說不能放，又變母雞</h3><p class="body">「造型換成 Hen-a」有放在「否則」下面嗎？</p></div>
+<div class="bonus"><span class="xicon">🔍</span><h3>一點母雞就被拖走</h3><p class="body">按舞台右上角的「全螢幕」再玩，就拖不動了。</p></div>
 </div>
 </section>
 </div>
@@ -926,7 +894,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <section id="explain" class="cream" lang="zh-Hant-TW">
 <p class="eyebrow">說說看</p>
 <h2>你能說給同學聽嗎？</h2>
-<p class="sentence" style="font-size:50px">丟蛋時換成 Hen-b 再換回來，這叫 <span class="blank">＿①＿</span>；<br>迴轉方式設成 <span class="blank">＿②＿</span>，母雞才不會倒立；<br><span class="blank">＿③＿</span> 碰到路就說不能放，<span class="blank">＿④＿</span> 就放母雞。</p>
+<p class="sentence" style="font-size:50px">丟蛋時換成 Hen-b 再換回來，這叫 <span class="blank">＿①＿</span>；<br>迴轉方式設成 <span class="blank">＿②＿</span>，母雞才不會倒立；<br><span class="blank">＿③＿</span> 還是蛋就放母雞，<span class="blank">＿④＿</span> 就提醒玩家。</p>
 <div class="answers">
 <div class="ans fragment"><p class="ans-n">①</p><p class="ans-w">動畫</p></div>
 <div class="ans fragment"><p class="ans-n">②</p><p class="ans-w">左-右</p></div>
@@ -940,9 +908,9 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="eyebrow">做完了？來挑戰！</p>
 <h2>加分挑戰（選一個做）</h2>
 <div class="bonus-grid">
-<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">小挑戰</p><span class="xicon">🔊</span><h3>放置音效</h3><p class="body">放好母雞「咕咕」一聲；路上不能放「叭叭」一聲。</p></div>
+<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">小挑戰</p><span class="xicon">🔊</span><h3>放置音效</h3><p class="body">放好母雞「咕咕」一聲；已經有母雞「叭叭」一聲。</p></div>
 <div class="bonus" style="display:flex; flex-direction:column"><p class="tag">中挑戰</p><span class="xicon">🪺</span><h3>畫一個底座</h3><p class="body">在背景的每個砲位下面，畫一個稻草窩或圓形底座。</p></div>
-<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">大挑戰</p><span class="xicon">🚫</span><h3>不能疊在一起</h3><p class="body">Hen 碰到 Hen2 或 Hen3 時，說「這裡太擠了！」不能放。</p></div>
+<div class="bonus" style="display:flex; flex-direction:column"><p class="tag">大挑戰</p><span class="xicon">📍</span><h3>自動回原位</h3><p class="body">三隻排好後，每一隻的綠旗下面加「定位到 x、y」。</p></div>
 </div>
 </section>
 </div>
@@ -952,7 +920,7 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <h2>母雞活起來了嗎？</h2>
 <div class="checks">
 <div class="check"><div class="box"></div><p class="check-t">丟蛋時會伸脖子、左右轉頭，不會倒立</p></div>
-<div class="check"><div class="box"></div><p class="check-t">放好的不能重複放，路上不能放</p></div>
+<div class="check"><div class="box"></div><p class="check-t">再點放好的母雞，會說「這裡已經有母雞了！」</p></div>
 <div class="check"><div class="box"></div><p class="check-t">已經存檔（作品名稱：我的塔防-姓名）</p></div>
 </div>
 <div class="next">

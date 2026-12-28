@@ -87,7 +87,7 @@ nav_order: 1
 <div class="landing-page">
   <section class="hero-panel">
     <div class="hero-copy">
-      <p class="eyebrow">SCRATCH CREATIVE CODING · 11 SESSION COURSE</p>
+      <p class="eyebrow">SCRATCH CREATIVE CODING · 10 SESSION COURSE</p>
       <h1>母雞護衛隊<br><span>保衛飼料大作戰</span></h1>
       <p class="hero-lead">從雞舍裡的真實問題出發，帶孩子用 Scratch 做出一款自己的塔防遊戲。</p>
       <div class="hero-actions">
@@ -95,7 +95,7 @@ nav_order: 1
         <a href="./how-to-learn.html" class="hero-button ghost">如何開始</a>
       </div>
       <div class="hero-meta">
-        <span><strong>10</strong> 次上課＋成果發表</span>
+        <span><strong>9</strong> 次上課＋成果發表</span>
         <span><strong>45</strong> 分鐘有效實作</span>
         <span><strong>100%</strong> 觸控友善</span>
       </div>
@@ -138,8 +138,8 @@ nav_order: 1
 
   <section id="course-roadmap" class="roadmap-section section-block">
     <div class="section-heading split-heading">
-      <div><p class="eyebrow">THE COURSE ROADMAP</p><h2>10 次上課，從角色到完整遊戲。</h2></div>
-      <p>先用一隻老鼠完成移動與攻擊，再逐步加入老鼠分身形成鼠潮，最後加入波次、金幣、商店與升級。</p>
+      <div><p class="eyebrow">THE COURSE ROADMAP</p><h2>9 次上課，從角色到完整遊戲。</h2></div>
+      <p>先用一隻老鼠完成移動與攻擊，再逐步加入老鼠分身形成鼠潮，最後加入飼料變數與計時器，讓遊戲有輸有贏。</p>
     </div>
     <div class="course-overview">
       {% for course in site.data.course_structure %}
@@ -202,8 +202,7 @@ nav_order: 1
           <tr><td>07</td><td>母雞丟蛋有動作，放置不會出錯</td><td>動畫、迴轉方式、如果…否則</td><td>會動又防呆的砲塔</td></tr>
           <tr><td>08</td><td>老鼠一隻接一隻衝過來</td><td>分身、計時</td><td>鼠潮</td></tr>
           <tr><td>09</td><td>飼料被偷光就輸，撐過就贏</td><td>變數、計時器、遊戲結束</td><td>有輸有贏的塔防</td></tr>
-          <tr><td>10</td><td>擊退賺金幣，放母雞要花錢</td><td>變數運算、比較大小</td><td>金幣經濟</td></tr>
-          <tr><td>11</td><td>成果發表＋同樂會</td><td>介紹與解釋作品</td><td>完整塔防作品</td></tr>
+          <tr><td>10</td><td>成果發表＋同樂會</td><td>介紹與解釋作品</td><td>完整塔防作品</td></tr>
         </tbody>
       </table>
     </div>

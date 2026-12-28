@@ -1,5 +1,5 @@
 # ⚠️ 本檔週次資料的唯一設計標準是專案根目錄的 `課綱.md`。
-#    週次主軸與描述請依 `課綱.md` 第九節「11 次結構（定版）」填寫；如有衝突以 `課綱.md` 為準。
+#    週次主軸與描述請依 `課綱.md` 第九節「10 次結構（定版）」填寫；如有衝突以 `課綱.md` 為準。
 - week: 1
   title: "初探 Scratch，守衛母雞誕生"
   status: "available"
@@ -25,9 +25,9 @@
   status: "available"
   description: "用分身製作雞蛋，攻擊並讓老鼠死亡消失"
 - week: 7
-  title: "砲塔美化與防呆"
+  title: "母雞活起來：美化與防呆"
   status: "available"
-  description: "加入砲塔動畫，避免放在路上或重複放置"
+  description: "母雞丟蛋有動作、會轉頭看老鼠，放好的砲位不會重複放"
 - week: 8
   title: "鼠潮來襲"
   status: "coming_soon"
@@ -35,12 +35,8 @@
 - week: 9
   title: "有輸有贏"
   status: "coming_soon"
-  description: "變數首登場：飼料被偷光就輸，計時撐過 60 秒就贏"
+  description: "變數首登場：飼料被偷光就輸，計時撐過 60 秒就贏；互測並繳交作品"
 - week: 10
-  title: "金幣經濟"
-  status: "coming_soon"
-  description: "擊退老鼠賺金幣，放母雞要花金幣；互測並繳交作品"
-- week: 11
   title: "成果發表＋同樂會"
   status: "coming_soon"
   description: "上台介紹自己的塔防遊戲，大家一起玩"

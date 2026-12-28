@@ -59,6 +59,7 @@ exclude:
   - 塔防課程轉換計畫.md
   - Fuelvin塔防教學系列摘要.md
   - 塔防課程與Fuelvin流程差異分析.md
+  - week7/teacher/  # 任務答案，不放上網站
   - .sass-cache/
   - .jekyll-cache/
   - gemfiles/
@@ -102,7 +103,7 @@ seo:
 custom:
   course_info:
     grade: "國小四、五年級"
-    duration: "10 次上課＋成果發表"
+    duration: "9 次上課＋成果發表"
     time_per_week: "表定90分鐘，約45分鐘有效教學"
     platform: "Scratch 3.0"
   
@@ -141,9 +142,9 @@ course_structure:
     status: "available"
     description: "用分身製作雞蛋，攻擊並讓老鼠死亡消失"
   - week: 7
-    title: "砲塔美化與防呆"
+    title: "母雞活起來：美化與防呆"
     status: "available"
-    description: "加入砲塔動畫，避免放在路上或重複放置"
+    description: "母雞丟蛋有動作、會轉頭看老鼠，放好的砲位不會重複放"
   - week: 8
     title: "鼠潮來襲"
     status: "coming_soon"
@@ -151,12 +152,8 @@ course_structure:
   - week: 9
     title: "有輸有贏"
     status: "coming_soon"
-    description: "變數首登場：飼料被偷光就輸，計時撐過 60 秒就贏"
+    description: "變數首登場：飼料被偷光就輸，計時撐過 60 秒就贏；互測並繳交作品"
   - week: 10
-    title: "金幣經濟"
-    status: "coming_soon"
-    description: "擊退老鼠賺金幣，放母雞要花金幣；互測並繳交作品"
-  - week: 11
     title: "成果發表＋同樂會"
     status: "coming_soon"
     description: "上台介紹自己的塔防遊戲，大家一起玩"
