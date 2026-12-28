@@ -665,6 +665,11 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
   .fragment { opacity: 1 !important; transform: none !important; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+.phase { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 32px 0; }
+.phase p { margin: 0; padding: 10px 0; text-align: center; font-size: 32px; font-weight: 900; border-radius: 14px; border: 3px solid var(--line); color: var(--soft); background: #FFFFFF; }
+.phase p.now { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+.rule { background: #FFFFFF; border: 4px solid var(--ink); border-radius: 24px; padding: 36px 48px; font-size: 50px; font-weight: 900; line-height: 1.75; margin: 0 0 32px 0; }
+.rule u { text-decoration: none; display: inline-block; min-width: 260px; border-bottom: 6px solid var(--orange); line-height: 1.1; }
 </style>
 </head>
 <body>
@@ -689,25 +694,15 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <section id="agenda" class="cream" lang="zh-Hant-TW">
 <p class="eyebrow">TODAY</p>
 <h2>今天的四件事</h2>
-<div class="timeline">
-<div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>找回作品</h3><p class="body">打開上週的遊戲，只留下 Hen。</p></div>
-<div class="tl-card main rise" style="--i:1"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>美化</h3><p class="body">丟蛋時伸脖子、轉頭盯著老鼠。</p></div>
-<div class="tl-card main rise" style="--i:2"><p class="tl-min">20</p><p class="tl-unit">分鐘</p><h3>防呆</h3><p class="body">不能重複放，還會提醒玩家。</p></div>
-<div class="tl-card rise" style="--i:3"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>複製＋存檔</h3><p class="body">變回三隻母雞，記得存檔。</p></div>
-</div>
+<div class="timeline"><div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>找回作品</h3><p class="body">打開上週的遊戲，只留下 Hen。</p></div><div class="tl-card main rise" style="--i:1"><p class="tl-min">15</p><p class="tl-unit">分鐘</p><h3>功能 1</h3><p class="body">丟蛋時伸脖子、轉頭看老鼠。</p></div><div class="tl-card main rise" style="--i:2"><p class="tl-min">15</p><p class="tl-unit">分鐘</p><h3>功能 2</h3><p class="body">放好的砲位，再點會提醒。</p></div><div class="tl-card rise" style="--i:3"><p class="tl-min">10</p><p class="tl-unit">分鐘</p><h3>過關</h3><p class="body">說給老師聽，再存檔。</p></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="recall" lang="zh-Hant-TW">
-<p class="eyebrow">回想一下</p>
-<h2>上週的雞蛋為什麼打得到老鼠？</h2>
-<p class="sentence">母雞建立一個 <span class="blank">＿①＿</span>，換成子彈蛋；<br>「面朝 Mouse1」放在迴圈 <span class="blank">＿②＿</span>，每一步都重新瞄準；<br>打中時用 <span class="blank">＿③＿</span> 通知老鼠，用完的蛋要 <span class="blank">＿④＿</span>。</p>
-<div class="answers">
-<div class="ans fragment"><p class="ans-n">①</p><p class="ans-w">分身</p></div>
-<div class="ans fragment"><p class="ans-n">②</p><p class="ans-w">裡面</p></div>
-<div class="ans fragment"><p class="ans-n">③</p><p class="ans-w">廣播</p></div>
-<div class="ans fragment"><p class="ans-n">④</p><p class="ans-w">刪除</p></div>
-</div>
+<section id="fourstep" lang="zh-Hant-TW">
+<p class="eyebrow">今天開始，換一個方法</p>
+<h2>先想清楚，再把積木組起來</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="bonus-grid" style="grid-template-columns:repeat(4,1fr)"><div class="bonus"><span class="xicon">💬</span><h3>1 說</h3><p class="body">用中文說出規則，還不碰電腦。</p></div><div class="bonus"><span class="xicon">🧩</span><h3>2 找</h3><p class="body">猜猜看，會用到哪些積木？</p></div><div class="bonus"><span class="xicon">🔧</span><h3>3 組</h3><p class="body">自己組起來，錯了就再改。</p></div><div class="bonus"><span class="xicon">🎛️</span><h3>4 改</h3><p class="body">改一個地方，先猜會怎樣。</p></div></div><div class="tip"><p class="tip-t">投影片上<b>不會有組好的答案</b>。想不出來沒關係，先說說看你想到哪裡。</p></div>
 </section>
 </div>
 <div class="frame">
@@ -755,6 +750,14 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
+<section id="say1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　伸脖子・不碰電腦，兩個人一起說</p>
+<h2>母雞丟蛋時，要做哪些動作？</h2>
+<div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="rule">先換成 <u></u> 的樣子，丟出雞蛋，<br><u></u> 一下下，再換回 <u></u> 的樣子。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">為什麼中間要停一下？不停的話，眼睛看得到嗎？</p></div>
+</section>
+</div>
+<div class="frame">
 <section id="anim" lang="zh-Hant-TW">
 <p class="eyebrow">原理小教室 1・動畫</p>
 <h2>動畫是怎麼動起來的？</h2>
@@ -769,26 +772,34 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="s1" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">STEP 1・開火動畫</p>
-<h2>丟蛋時伸長脖子</h2>
-<div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="shot"><img src="{{ '/week7/resources/step/01-開火動畫.png' | relative_url }}" alt="Hen 開火動畫程式" style="width:100%; height:640px; object-fit:contain"></div>
-<div style="display:flex; flex-direction:column; gap:24px">
-<div class="story sm"><p class="st">黑框是新加的</p><p class="sb">0.1 ＋ 0.4 ＝ 0.5，丟蛋速度跟上週一樣。</p></div>
-<div class="tip" style="margin-top:0"><p class="tip-t">⚠️ <b>一定要換回 Hen-a！</b>條件是「造型 = Hen-a」才丟。忘記換回來，母雞停在 Hen-b，就再也不丟蛋了。</p></div>
-</div>
-</div>
+<section id="find1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　伸脖子</p>
+<h2>哪些積木做得到？</h2>
+<div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week7/resources/step/散-功能1-伸脖子.png' | relative_url }}" alt="打散的五塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">有一塊本來就在程式裡，是哪一塊？其他四塊要排在它的前面還是後面？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="s2" lang="zh-Hant-TW">
-<p class="eyebrow">STEP 2・轉頭看老鼠</p>
-<h2>先試試看：母雞面朝老鼠</h2>
-<div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="shot"><img src="{{ '/week7/resources/step/02-轉頭看老鼠.png' | relative_url }}" alt="加入面朝 Mouse1 向" style="width:100%; height:680px; object-fit:contain"></div>
-<div class="story"><p class="st">👀 按綠旗，仔細看母雞</p><p class="sb">老鼠走到下面、走到左邊的時候，母雞變成什麼樣子？</p></div>
+<section id="make1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　伸脖子</p>
+<h2>把動作接起來</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">找到 Hen 丟蛋的那一段程式</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">讓母雞丟蛋時伸脖子，再站好</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">丟蛋的速度要跟上週一樣</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 都放在「如果」裡面。<br>② 原本的「等待 0.5 秒」要拆成兩段。<br>③ 0.1 ＋ 0.4 ＝ ？</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">按綠旗 → 看發生什麼事 → 改一個地方 → 再試</p></div></div></div>
+</section>
 </div>
+<div class="frame">
+<section id="change1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　伸脖子</p>
+<h2>改改看，先猜再按</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">「等待 0.1 秒」改成 1 秒</td><td></td></tr><tr><td style="width:52%">拿掉最後的「造型換成 Hen-a」</td><td></td></tr></table>
+</section>
+</div>
+<div class="frame">
+<section id="s2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">老師直接給你這一塊</p>
+<h2>讓母雞看著老鼠</h2>
+<div class="split" style="grid-template-columns:1.1fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week7/resources/step/單-面朝老鼠.png' | relative_url }}" alt="面朝 Mouse1 向" style="width:100%; height:240px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">放在哪裡？</p><p class="sb">丟蛋之前要先看著老鼠，所以放在「如果」裡的最上面。</p></div><div class="story sm"><p class="st">👀 按綠旗，仔細看母雞</p><p class="sb">老鼠走到左邊的時候，母雞變成什麼樣子？為什麼？</p></div></div></div>
 </section>
 </div>
 <div class="frame">
@@ -804,16 +815,10 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="s2fix" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">STEP 2・修好它</p>
-<h2>迴轉方式設為「左-右」</h2>
-<div class="split" style="grid-template-columns:1.15fr 1fr">
-<div class="shot"><img src="{{ '/week7/resources/step/03-迴轉方式-程式A完成.png' | relative_url }}" alt="綠旗下面加入迴轉方式設為左-右" style="width:100%; height:700px; object-fit:contain"></div>
-<div style="display:flex; flex-direction:column; gap:24px">
-<div class="story sm"><p class="st">放在綠旗下面</p><p class="sb">只要設定一次，放在「重複無限次」上面。</p></div>
-<div class="story sm"><p class="st">雞蛋會怎樣？</p><p class="sb">雞蛋是母雞的分身，也會變成左-右。雞蛋是圓的看不出來，而且一樣會追著老鼠飛！</p></div>
-</div>
-</div>
+<section id="s2fix" lang="zh-Hant-TW">
+<p class="eyebrow">修好它</p>
+<h2>哪一種迴轉方式最適合母雞？</h2>
+<div class="split" style="grid-template-columns:1.1fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week7/resources/step/單-迴轉方式.png' | relative_url }}" alt="迴轉方式設為左-右" style="width:100%; height:240px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">放在哪裡？</p><p class="sb">只要設定一次。應該放在「重複無限次」的上面，還是裡面？</p></div><div class="story sm"><p class="st">雞蛋會怎樣？</p><p class="sb">雞蛋是母雞的分身，也會變成左-右。它是圓的看不出來，一樣會追著老鼠飛。</p></div></div></div>
 </section>
 </div>
 <div class="frame">
@@ -829,19 +834,6 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="s3" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">STEP 3・防呆①</p>
-<h2>放好了，就不能再放</h2>
-<div class="split" style="grid-template-columns:1.1fr 1fr">
-<div class="shot"><img src="{{ '/week7/resources/step/04-防呆1-不能重複放.png' | relative_url }}" alt="如果造型名稱等於 Egg-a 才放母雞" style="width:100%; height:620px; object-fit:contain"></div>
-<div style="display:flex; flex-direction:column; gap:24px">
-<div class="story sm"><p class="st">還是蛋（Egg-a）</p><p class="sb">條件成立 → 放母雞。</p></div>
-<div class="story sm"><p class="st">已經是母雞</p><p class="sb">條件不成立 → 裡面都不做，點了沒反應。</p></div>
-</div>
-</div>
-</section>
-</div>
-<div class="frame">
 <section id="ifelse" class="dark" lang="zh-Hant-TW">
 <p class="eyebrow">原理小教室 3・如果…否則</p>
 <h2>遇到岔路，一定選一邊</h2>
@@ -850,33 +842,39 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <p class="arrow">否則<br>→</p>
 <div class="fbox"><p class="big">☀️</p><p class="ft">沒下雨</p><p class="fs">戴帽子</p></div>
 </div>
-<div class="story"><p class="st">🐔 我們的砲位</p><p class="sb"><b>如果</b>還是蛋，就放母雞；<b>否則</b>，就說「這裡已經有母雞了！」。兩條路一定走一條，不會兩條都走。</p></div>
+<div class="story"><p class="st">🐔 我們的砲位</p><p class="sb">點下去的時候，也會遇到兩種情況。是哪兩種？兩條路一定走一條，不會兩條都走。</p></div>
 </section>
 </div>
 <div class="frame">
-<section id="s4" lang="zh-Hant-TW">
-<p class="eyebrow">STEP 4・防呆②</p>
-<h2>告訴玩家：這裡有母雞了</h2>
-<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start">
-<div class="shot"><img src="{{ '/week7/resources/step/04新版-如果否則-程式B完成.png' | relative_url }}" alt="如果是 Egg-a 就放母雞，否則說這裡已經有母雞了" style="width:100%; height:680px; object-fit:contain"></div>
-<div class="steps tight">
-<div class="step"><div class="dot">1</div><div><p class="step-text">用「如果…否則」換掉「如果」</p></div></div>
-<div class="step"><div class="dot">2</div><div><p class="step-text">條件和原本兩塊搬到上面</p><p class="step-sub">是蛋，就放母雞</p></div></div>
-<div class="step"><div class="dot">3</div><div><p class="step-text">「否則」下面加「說出」</p><p class="step-sub">不是蛋，就提醒玩家</p></div></div>
-</div>
-</div>
+<section id="say2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　放好了就提醒・不碰電腦，兩個人一起說</p>
+<h2>點下去的時候，要怎麼決定？</h2>
+<div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="rule">如果 <u></u>，就 <u></u>；<br>否則，就 <u></u>。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">電腦要先看什麼，才知道這裡是空的？</p></div>
 </section>
 </div>
 <div class="frame">
-<section id="test" class="accent" lang="zh-Hant-TW">
-<p class="eyebrow" style="color:#3A4A16">測試看看</p>
-<h2>故意把它玩壞！</h2>
-<div class="steps tight">
-<div class="step"><div class="dot">1</div><div><p class="step-text">按綠旗：母雞丟蛋時會伸脖子、轉頭，不會倒立</p></div></div>
-<div class="step"><div class="dot">2</div><div><p class="step-text">點蛋：變母雞，說「我來保護飼料！」</p></div></div>
-<div class="step"><div class="dot">3</div><div><p class="step-text">再點同一隻：說「這裡已經有母雞了！」</p></div></div>
-<div class="step"><div class="dot">4</div><div><p class="step-text">複製兩次變三隻，排好位置 → 存檔 → 按全螢幕玩</p></div></div>
+<section id="find2" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　放好了就提醒</p>
+<h2>哪些積木做得到？</h2>
+<div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week7/resources/step/散-功能2-如果否則.png' | relative_url }}" alt="打散的五塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">「如果…否則」有兩個洞。哪些積木放上面，哪些放下面？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
+</section>
 </div>
+<div class="frame">
+<section id="make2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　放好了就提醒</p>
+<h2>讓砲位自己判斷</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">點蛋：變母雞，說「我來保護飼料！」</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">再點同一隻：說「這裡已經有母雞了！」</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 改 Hen 的「當角色被點擊」。<br>② 尖尖的積木，放進尖尖的洞。<br>③ 空砲位的造型叫做 Egg-a。</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">按綠旗 → 看發生什麼事 → 改一個地方 → 再試</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="change2" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　放好了就提醒</p>
+<h2>改改看，先猜再按</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">把上面和下面的積木對調</td><td></td></tr><tr><td style="width:52%">Egg-a 改成 Hen-a</td><td></td></tr></table>
 </section>
 </div>
 <div class="frame">
@@ -891,16 +889,17 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="explain" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">說說看</p>
-<h2>你能說給同學聽嗎？</h2>
-<p class="sentence" style="font-size:50px">丟蛋時換成 Hen-b 再換回來，這叫 <span class="blank">＿①＿</span>；<br>迴轉方式設成 <span class="blank">＿②＿</span>，母雞才不會倒立；<br><span class="blank">＿③＿</span> 還是蛋就放母雞，<span class="blank">＿④＿</span> 就提醒玩家。</p>
-<div class="answers">
-<div class="ans fragment"><p class="ans-n">①</p><p class="ans-w">動畫</p></div>
-<div class="ans fragment"><p class="ans-n">②</p><p class="ans-w">左-右</p></div>
-<div class="ans fragment"><p class="ans-n">③</p><p class="ans-w">如果</p></div>
-<div class="ans fragment"><p class="ans-n">④</p><p class="ans-w">否則</p></div>
+<section id="gate" class="accent" lang="zh-Hant-TW">
+<p class="eyebrow">過關時間</p>
+<h2>來找老師，回答兩個問題</h2>
+<div class="qcard"><p class="qn">第一題</p><p class="qt">這一段程式用中文說，是在做什麼？</p></div><div class="qcard"><p class="qn">第二題</p><p class="qt">如果拿掉這一塊，會怎麼樣？</p><p class="qs">猜錯也沒關係，按下去看看，再說說為什麼。</p></div><div class="tip"><p class="tip-t">✅ 過關後先存檔，就可以做自己的事。等待的時候，找同學互相考考看。</p></div>
+</section>
 </div>
+<div class="frame">
+<section id="takeaway" lang="zh-Hant-TW">
+<p class="eyebrow">離開 Scratch 也用得到</p>
+<h2>如果投的錢不夠，販賣機要怎麼辦？</h2>
+<div class="story"><p class="st">🥤 自動販賣機</p><p class="sb">用「如果…否則」說說看。你今天做的砲位，跟販賣機哪裡很像？</p></div><h3 style="margin-top:36px">下課前，說這三句話</h3><div class="answers" style="grid-template-columns:repeat(3,1fr)"><div class="ans"><p class="ans-w" style="font-size:36px">我想清楚了什麼？</p></div><div class="ans"><p class="ans-w" style="font-size:36px">我用了哪些積木？</p></div><div class="ans"><p class="ans-w" style="font-size:36px">我得到了什麼？</p></div></div>
 </section>
 </div>
 <div class="frame">

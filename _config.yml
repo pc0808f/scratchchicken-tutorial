@@ -59,7 +59,8 @@ exclude:
   - 塔防課程轉換計畫.md
   - Fuelvin塔防教學系列摘要.md
   - 塔防課程與Fuelvin流程差異分析.md
-  - week7/teacher/  # 任務答案，不放上網站
+  - week7/teacher/  # 教師教案與答案，不放上網站
+  - week8/teacher/
   - .sass-cache/
   - .jekyll-cache/
   - gemfiles/
@@ -147,8 +148,8 @@ course_structure:
     description: "母雞丟蛋有動作、會轉頭看老鼠，放好的砲位不會重複放"
   - week: 8
     title: "鼠潮來襲"
-    status: "coming_soon"
-    description: "老鼠改成分身一隻接一隻出現，打中的那隻自己消失"
+    status: "available"
+    description: "老鼠改成分身一隻接一隻出現，打中哪一隻，哪一隻才消失"
   - week: 9
     title: "有輸有贏"
     status: "coming_soon"

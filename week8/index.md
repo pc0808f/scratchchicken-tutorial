@@ -1,151 +1,51 @@
 ---
 layout: default
-title: 第八週：從出生到長大（進階選修）
+title: 第八週：鼠潮來襲
 nav_order: 10
+has_children: false
 ---
-
-# 🌱 第八週：從出生到長大（進階選修）
-{: .fs-9 }
-
-**課程狀態：建置中** 🚧  **選修課程** 🏆
-{: .label .label-yellow }
-{: .label .label-purple }
-
-挑戰最高難度！學習自定義積木和成長系統，讓電子雞擁有完整的生命週期！
-{: .fs-6 .fw-300 }
-
----
-
-## ⚡ 進階挑戰警告
-
-### 🎯 適合對象
-這週課程適合：
-- ✅ 前七週內容都已熟練掌握
-- ✅ 對程式設計充滿熱忱
-- ✅ 喜歡挑戰複雜問題
-- ✅ 有充足時間深入學習
-
-### ⚠️ 難度說明
-- 💪 **技術難度：⭐⭐⭐⭐⭐** （最高級）
-- 🧠 **邏輯複雜度：⭐⭐⭐⭐⭐** （極具挑戰）
-- ⏱️ **所需時間：⭐⭐⭐⭐** （需要更多練習）
-- 🎨 **創意發揮：⭐⭐⭐⭐⭐** （無限可能）
-
----
-
-## 🎯 本週學習預覽
-
-### 頂級程式技巧
-- 🧩 **自定義積木**：創造屬於自己的程式指令
-- 📊 **複雜數據管理**：處理多重變數關係
-- ⏳ **時間軸系統**：設計長期的成長機制
-- 🔄 **系統整合**：將所有功能完美結合
-
-### 生命週期系統
-完成本週的超級電子雞將擁有：
-- 🥚 **嬰幼期**：剛出生的可愛模樣
-- 🐣 **成長期**：逐漸長大的變化過程
-- 🐓 **成熟期**：完全發育的最終形態
-- 👴 **老年期**：智慧與經驗的象徵
-- 🌟 **進化分支**：不同照顧方式的多元發展
-
----
-
-## 🏆 頂級功能預覽
-
-### 🧩 自定義積木的威力
-想像一下你可以創造：
-- **「檢查成長條件」積木**：一鍵檢查所有成長需求
-- **「執行進化」積木**：完整的進化動畫和效果
-- **「健康檢查」積木**：綜合評估電子雞狀態
-- **「特殊能力」積木**：每個成長階段的獨特技能
-
-### 📈 動態成長系統
-- **多維度發展**：力量、智慧、速度、魅力等屬性
-- **成長樹分支**：依照照顧方式決定進化方向
-- **里程碑系統**：重要成長節點的慶祝
-- **記錄系統**：完整的成長歷程記錄
-
----
-
-## 🎨 創意無限發揮
-
-### 🌈 多樣化進化路線
-設計不同的成長可能：
-- **運動型電子雞**：多運動多互動培養出來
-- **學者型電子雞**：注重餵食和安靜環境
-- **藝術型電子雞**：強調創意和美感培養
-- **探險型電子雞**：喜歡變化和刺激的環境
-
-### 🏰 個人化世界觀
-- **成長環境影響**：不同背景對成長的影響
-- **季節變化系統**：隨時間變化的環境因素
-- **特殊事件**：影響成長的隨機事件
-- **成就系統**：獎勵優秀的照顧者
-
----
-
-## 🔜 開發中的驚喜
-
-**預計開放：** 2025年2月
-{: .label .label-blue }
-
-正在精心製作的頂級內容：
-- 🧩 自定義積木完整攻略
-- 📊 複雜數據結構教學
-- 🎯 高級程式設計模式
-- 🌟 創意專案展示空間
-
----
-
-## 💪 準備自我挑戰
-
-### 🧠 技能檢核
-開始這週前，確認你已經：
-- [ ] 熟練掌握變數和廣播
-- [ ] 理解複雜的條件判斷
-- [ ] 會使用分身和計時器
-- [ ] 能獨立設計遊戲邏輯
-- [ ] 有耐心處理複雜問題
-
-### 🎯 心理準備
-- **接受挑戰**：這週會比較困難，但收穫巨大
-- **保持耐心**：複雜功能需要時間理解和實作
-- **享受過程**：專注於學習的樂趣，而不只是結果
-- **求助勇氣**：遇到困難時主動尋求協助
-
----
-
-## 🌟 學習建議
-
-### 📚 提前準備
-建議在開始前：
-1. **複習前七週**：確保基礎知識穩固
-2. **練習耐心**：準備面對更複雜的邏輯
-3. **充足時間**：預留更多實作和除錯時間
-4. **開放心態**：準備學習全新的程式概念
-
-### 🤝 合作學習
-- 和同樣選修的同學組成學習小組
-- 互相討論複雜的程式邏輯
-- 分享創意想法和解決方案
-- 一起克服挑戰，共同成長
-
----
-
-## ❓ 常見疑問
-
-**Q: 如果我覺得太難，可以跳過嗎？**  
-A: 當然可以！這是選修課程。你可以直接進行第九週，或者之後再回來挑戰。
-
-**Q: 這週的內容對後面的課程重要嗎？**  
-A: 不是必需的。第九、十週的內容不依賴第八週，但學會這週的技巧會讓你的電子雞更加出色。
-
-**Q: 如果我很有興趣但擔心跟不上怎麼辦？**  
-A: 建議先從基本要求開始，不用急於完成所有進階功能。重要的是理解概念，技巧會隨著練習而進步。
-
----
-
-**🚀 準備好接受最高難度的挑戰了嗎？第八週將帶你進入程式設計的頂級殿堂！**
-
-[返回首頁](../index.html){: .btn .btn-primary } [第七週預覽](../week7/){: .btn } [跳至第九週](../week9/){: .btn }
+<div class="ebook-course week-eight-book">
+<div class="ebook-toolbar"><strong>Scratch 母雞護衛隊</strong><span>第八週：鼠潮來襲</span><span>A4 教材預覽</span></div>
+<main class="book-spread">
+<section class="book-page cover-page"><div class="page-kicker">SCRATCH CREATIVE CODING</div><div class="cover-number">08</div><div class="cover-art">🐭</div><h1>鼠潮<br><em>來襲！</em></h1><p class="cover-subtitle">第八週學習單・分身與廣播</p><div class="cover-rule"></div><p class="cover-description">老鼠一隻接一隻衝過來！打中哪一隻，只有那一隻會消失。</p><div class="cover-footer"><span>母雞護衛隊・保衛飼料大作戰</span><span>01</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>WEEK 08</span><span>學習目標</span></div><h2>今天要完成什麼？</h2><p>上週只有一隻老鼠，太簡單了。今天讓老鼠<strong>一隻接一隻</strong>跑出來。</p><div class="goal-box" style="margin:5mm 0"><span>CORE MISSION</span><strong>一直來的老鼠＋打中才消失</strong><p>① 每 3 秒跑出一隻　② 打中哪一隻，只有那一隻消失</p></div><h3>今天的四步</h3><div class="idea-row" style="grid-template-columns:repeat(4,1fr)"><div><b>💬</b><strong>1 說</strong><span>用中文說出規則</span></div><div><b>🧩</b><strong>2 找</strong><span>會用到哪些積木？</span></div><div><b>🔧</b><strong>3 組</strong><span>自己組，錯了再改</span></div><div><b>🎛️</b><strong>4 改</strong><span>先猜，再改改看</span></div></div><div class="missing-box" style="margin:6mm 0"><span>全班都從這裡開始</span><h3><a href="{{ '/w7/' | relative_url }}">下載第八週起始檔</a></h3><p>上週沒做完也沒關係，裡面都有。下載後改名「我的塔防-姓名」，按「檔案 → 立即儲存」。</p></div><div class="note-box" style="margin-top:4mm;font-size:18px"><strong>過關兩題：</strong>這段用中文說是在做什麼？拿掉這一塊會怎樣？</div><div class="goal-box screen-only" style="margin:4mm 0"><span>CLASS SLIDES</span><strong><a href="{{ '/week8/slides/' | relative_url }}">看今天的上課投影片</a></strong></div><div class="page-footer"><span>Scratch 母雞護衛隊</span><span>02</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>原理小教室 1</span><span>本尊與分身</span></div><h2>一個模子，很多片餅乾</h2><div class="clone-flow"><div><b>🍪</b><span>餅乾模（本尊）<br>只負責做</span></div><i>→ 一直做 →</i><div><b>🐭🐭🐭</b><span>餅乾（分身）<br>自己去跑</span></div></div><div class="story-box "><strong>想一想</strong><p>上週的雞蛋也是分身。今天換成老鼠：<b>誰負責「做」？誰負責「跑」？</b></p></div><h3>新角色：準心 🎯</h3><p>起始檔裡多了一個紅色的準心。它會跟著<strong>最前面的老鼠</strong>，母雞就看著準心丟蛋。</p><div class="story-box warn"><strong>為什麼需要準心？</strong><p>「面朝 Mouse1」只找得到<b>本尊</b>，找不到分身。所以老師做了準心來帶路，它的程式不用改。</p></div><div class="page-footer"><span>第八週・原理小教室</span><span>03</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 1</span><span>說＋找</span></div><h2>本尊和分身，各要做什麼？</h2><div class="phase4"><b class="now">1 說</b><b class="now">2 找</b><b>3 組</b><b>4 改</b></div><h3>1　說：用中文寫出規則（先不碰電腦）</h3><div class="rule4">本尊：先 <u></u>，然後每隔 <u></u> 秒，<br>　　　做一隻 <u></u>。<br>分身：一出生，就 <u></u>。</div><p>想一想：原本的老鼠會自己跑。現在本尊還要跑嗎？</p><h3>2　找：積木散了一地</h3><div class="block-shot"><img src="{{ '/week8/resources/step/散-功能1-鼠潮.png' | relative_url }}" alt="打散的六塊積木" style="max-height:58mm"><span>有兩塊是「開頭」。哪一塊給本尊，哪一塊給分身？</span></div><div class="page-footer"><span>第八週・鼠潮</span><span>04</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 1</span><span>組＋改</span></div><h2>讓老鼠一直來</h2><div class="phase4"><b>1 說</b><b>2 找</b><b class="now">3 組</b><b class="now">4 改</b></div><h3>3　組：做到這幾件事就成功</h3><div class="print-checklist" style="gap:2mm;margin:2mm 0"><label style="font-size:18px;padding:3mm"><input type="checkbox"> 本尊躲起來，每 3 秒跑出一隻老鼠</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 每一隻都從洞口出發，走完整條路</label></div><h3>卡住了？一次看一個提示</h3><div class="numbered-step"><span>1</span><p>點選 Mouse1。原本綠旗下面那一串，是「一隻老鼠的一生」。它該接在哪個開頭下面？</p></div><div class="numbered-step"><span>2</span><p>再做一串新的綠旗，給本尊用。</p></div><div class="numbered-step"><span>3</span><p>要一直做，用什麼積木？</p></div><h3>4　改：先寫下你猜會怎樣，再按綠旗</h3><table class="guess"><tr><th>改這裡</th><th>我猜會…</th><th>結果是…</th></tr><tr><td>「等待 3 秒」改成 1 秒</td><td></td><td></td></tr><tr><td>拿掉本尊的「隱藏」</td><td></td><td></td></tr></table><div class="page-footer"><span>第八週・鼠潮</span><span>05</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>怪事調查</span><span>原理小教室 2・廣播</span></div><h2>打中一隻，會怎麼樣？</h2><div class="numbered-step"><span>1</span><p>只點右上角那一隻母雞（<b>Hen2</b>），其他兩個砲位先不要點。</p></div><div class="numbered-step"><span>2</span><p>等畫面上有兩隻老鼠，看母雞打中第一隻的那一刻。</p></div><h3>我看到的怪事</h3><div style="border-bottom:1px solid #7d8a82;height:9mm"></div><div style="border-bottom:1px solid #7d8a82;height:9mm"></div><div class="broadcast-flow"><div><b>📢</b><span>叫號機<br>「35 號請取餐！」</span></div><i>→ 大家都聽到 →</i><div><b>🙋</b><span>每個客人<br>看看自己的號碼</span></div></div><div class="story-box "><strong>我們的老鼠呢？</strong><p>雞蛋廣播「老鼠被打到」，<b>每一隻老鼠都聽到了</b>。牠們少問了自己哪一句話？</p></div><div class="page-footer"><span>第八週・原理小教室</span><span>06</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 2</span><span>說＋找</span></div><h2>聽到廣播，先問自己</h2><div class="phase4"><b class="now">1 說</b><b class="now">2 找</b><b>3 組</b><b>4 改</b></div><h3>1　說：用中文寫出規則（先不碰電腦）</h3><div class="rule4">聽到「老鼠被打到」的時候，<br>如果 <u></u>，我才 <u></u>。</div><p>想一想：準心跟著被瞄準的老鼠。怎麼知道準心在不在我身上？</p><h3>2　找：積木散了一地</h3><div class="block-shot"><img src="{{ '/week8/resources/step/散-功能2-是我嗎.png' | relative_url }}" alt="打散的三塊積木" style="max-height:42mm"><span>原本最後是「隱藏」和「停止全部」。遊戲要繼續，該換成哪一塊？</span></div><div class="page-footer"><span>第八週・是我嗎？</span><span>07</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 2</span><span>組＋改</span></div><h2>只有被打中的消失</h2><div class="phase4"><b>1 說</b><b>2 找</b><b class="now">3 組</b><b class="now">4 改</b></div><h3>3　組：做到這幾件事就成功</h3><div class="print-checklist" style="gap:2mm;margin:2mm 0"><label style="font-size:18px;padding:3mm"><input type="checkbox"> 打中的那一隻，喊「吱！」再消失</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 其他老鼠繼續跑，遊戲不會停</label></div><h3>卡住了？一次看一個提示</h3><div class="numbered-step"><span>1</span><p>改 Mouse1 的「當收到訊息 老鼠被打到」，用「如果」把整段動作包起來。</p></div><div class="numbered-step"><span>2</span><p>條件是：碰到「準心」。</p></div><div class="numbered-step"><span>3</span><p>「隱藏」和「停止全部」都不要了，換成「分身刪除」。</p></div><h3>4　改：先寫下你猜會怎樣，再按綠旗</h3><table class="guess"><tr><th>改這裡</th><th>我猜會…</th><th>結果是…</th></tr><tr><td>把「如果」拿掉，裡面的積木留著</td><td></td><td></td></tr><tr><td>把「分身刪除」換成「隱藏」</td><td></td><td></td></tr></table><div class="page-footer"><span>第八週・是我嗎？</span><span>08</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>DEBUG</span><span>測試與除錯</span></div><h2>當個小偵探：哪裡怪怪的？</h2><p>先看「發生什麼事」，再找<strong>是哪一塊積木</strong>負責那件事。</p><table class="debug-table"><tr><th>發生什麼事</th><th>去檢查哪裡</th></tr><tr><td>一隻老鼠都沒有</td><td>本尊有沒有「建立自己的分身」？分身有沒有「顯示」？</td></tr><tr><td>老鼠一下子爆多</td><td>「等待 3 秒」有沒有放在「重複無限次」裡面？</td></tr><tr><td>打中一隻，全部都消失</td><td>有沒有用「如果 碰到準心」把動作包起來？</td></tr><tr><td>打中了，遊戲就停了</td><td>「停止全部」拿掉了嗎？</td></tr><tr><td>打中了卻不消失</td><td>「碰到」的選單有沒有選到「準心」？最後有沒有「分身刪除」？</td></tr><tr><td>一點母雞就被拖走</td><td>按舞台右上角的<b>全螢幕</b>再玩。</td></tr></table><div class="story-box "><strong>真的卡住了？</strong><p>請老師給你<b>半成品檔</b>。裡面組好一半，剩下幾塊等你放對位置。</p></div><div class="page-footer"><span>第八週・測試與除錯</span><span>09</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>CHALLENGE</span><span>說說看＋加分挑戰</span></div><h2>離開 Scratch 也用得到</h2><div class="story-box "><strong>🚌 公車的下車鈴</strong><p>下車鈴響了，全車的人都聽到，為什麼不會全部下車？每個人心裡問了哪一句話？</p></div><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><h3>下課前，寫下三句話</h3><div class="fill-box"><p>我想清楚了：<u>　　　　　　　　　　　　　　　　</u></p><p>我用了這些積木：<u>　　　　　　　　　　　　　　</u></p><p>我得到了：<u>　　　　　　　　　　　　　　　　　</u></p></div><h3>加分挑戰（選一個）</h3><div class="challenge-list"><div><b>⭐</b><span><strong>猜不到的老鼠：</strong>每次等待的秒數，都用「隨機取數」。</span></div><div><b>⭐⭐</b><span><strong>大小不一樣：</strong>每隻老鼠出生時，尺寸都不同。</span></div><div><b>⭐⭐⭐</b><span><strong>一波一波來：</strong>一次來 5 隻，休息 5 秒，再來 5 隻。</span></div></div><div class="page-footer"><span>第八週・挑戰</span><span>10</span></div></section>
+<section class="book-page content-page final-page"><div class="page-header"><span>CHECKPOINT</span><span>下課前檢查</span></div><h2>鼠潮來了嗎？</h2><div class="print-checklist"><label><input type="checkbox"> 老鼠每 3 秒跑出一隻，從洞口出發</label><label><input type="checkbox"> 打中哪一隻，只有那一隻消失</label><label><input type="checkbox"> 其他老鼠繼續跑，遊戲不會停</label><label><input type="checkbox"> 我能說出本尊和分身各做什麼</label><label><input type="checkbox"> 我能說出拿掉「如果」會怎樣</label><label><input type="checkbox"> 已經存檔（作品名稱：我的塔防-姓名）</label></div><div class="next-page-box"><span>NEXT WEEK</span><h3>有輸有贏！</h3><p>飼料被偷光就輸，撐過 60 秒就贏！</p></div><div class="page-footer"><span>母雞護衛隊・第八週</span><span>11</span></div></section>
+</main>
+</div>
+<style>
+.site-header{background:#fff;border-top:4px solid #17221e;border-bottom:1px solid #d9ded7}.site-header .site-title,.site-header .page-link{color:#17221e}.site-header .page-link:hover{color:#ff704b;text-decoration:none}.page-content{padding:0}.page-content>.wrapper{max-width:none;padding:0}.ebook-course{--ink:#17221e;--paper:#fff;--cream:#e8ebe6;--lime:#d7f36b;--orange:#ff704b;background:var(--cream);padding:2.5rem 1.5rem 5rem;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}.ebook-toolbar{max-width:210mm;margin:0 auto 1.2rem;display:flex;justify-content:space-between;gap:1rem;color:#657169;font-size:.75rem}.book-spread{max-width:210mm;margin:auto}.book-page{width:210mm;max-width:100%;min-height:297mm;margin:0 auto 1.5rem;background:var(--paper);padding:16mm 14mm 14mm;position:relative;box-shadow:0 4px 18px rgba(23,34,30,.13);break-after:page}.cover-page{background:var(--ink);color:#fff;overflow:hidden}.page-kicker,.page-header,.cover-footer{font-size:8pt;letter-spacing:.16em;font-weight:900}.page-kicker{color:var(--orange)}.cover-number{font-size:70pt;color:var(--lime);font-weight:900;line-height:1;margin-top:18mm}.cover-art{position:absolute;right:18mm;top:32mm;color:var(--lime);font-size:85pt}.cover-page h1{color:#fff;font-size:35pt;letter-spacing:-.09em;line-height:.95;margin:48mm 0 4mm}.cover-page h1 em{color:var(--lime);font-style:normal}.cover-subtitle{color:#b8c3ba}.cover-rule{height:3px;background:var(--orange);width:24mm;margin:15mm 0 7mm}.cover-description{color:#b8c3ba;font-size:10pt;line-height:1.8;max-width:65mm}.cover-footer{position:absolute;bottom:10mm;left:14mm;right:14mm;display:flex;justify-content:space-between;color:#93a096}.page-header{display:flex;justify-content:space-between;color:#758078;border-bottom:1px solid #d9ded7;padding-bottom:4mm}.content-page h2{font-size:25pt;letter-spacing:-.07em;line-height:1.1;margin:12mm 0 5mm}.lead{font-size:10.5pt;line-height:1.8;color:#536158}.goal-box{background:#eaf3c9;border-left:5px solid var(--lime);padding:6mm;margin:10mm 0}.goal-box span,.next-page-box span,.missing-box span{display:block;color:#63703c;font-size:8pt;letter-spacing:.16em;font-weight:900}.goal-box strong{display:block;font-size:17pt;margin:2mm 0}.goal-box p,.next-page-box p,.missing-box p{font-size:9.5pt;line-height:1.6;margin:0}.check-list{list-style:none;padding:0}.check-list li{padding:3mm 0;border-bottom:1px solid #e5e8e3;font-size:10pt}.check-list li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:3mm}.note-box,.teacher-note{margin-top:12mm;border:1px solid #cbd3cb;padding:4mm;font-size:9pt;line-height:1.7}.image-grid{display:grid;gap:3mm;margin-top:8mm}.image-grid.six{grid-template-columns:repeat(3,1fr)}.image-grid.three{grid-template-columns:repeat(3,1fr)}.image-grid.four{grid-template-columns:repeat(2,1fr)}.image-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:2mm}.image-grid img{display:block;width:100%;height:28mm;object-fit:contain}.image-grid span{display:block;margin-top:2mm;font-size:7.5pt;color:#536158}.code-card{border:1px solid #cbd3cb;margin:9mm 0;padding:5mm}.code-title{font-size:8pt;letter-spacing:.15em;font-weight:900;color:#758078;margin-bottom:4mm}.code-block{display:grid;gap:2mm}.code-block span{padding:3mm 4mm;border-radius:2mm;font-size:9pt;font-weight:700}.event-block{background:#ffbf3f}.motion-block{background:#5cb8ed}.looks-block{background:#9f79db;color:#fff}.numbered-step{display:flex;gap:4mm;padding:3mm 0;border-bottom:1px solid #e5e8e3}.numbered-step span{width:8mm;height:8mm;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:8pt;font-weight:900;flex:none}.numbered-step p{margin:1mm 0;font-size:9.5pt}.mini-check{margin-top:10mm;padding:5mm;background:var(--ink);color:#fff}.mini-check strong,.mini-check span{display:block}.mini-check strong{color:var(--lime);font-size:8pt;letter-spacing:.15em}.mini-check span{margin-top:2mm;font-size:10pt}.print-checklist{display:grid;gap:4mm;margin:10mm 0}.print-checklist label{border:1px solid #cbd3cb;padding:5mm;font-size:10pt}.print-checklist input{width:5mm;height:5mm;margin-right:3mm}.missing-box{border:2px dashed var(--orange);padding:6mm;margin:12mm 0}.missing-box h3,.next-page-box h3{font-size:19pt;margin:2mm 0}.next-page-box{background:#eaf3c9;padding:6mm}.page-footer{position:absolute;bottom:8mm;left:14mm;right:14mm;border-top:1px solid #d9ded7;padding-top:3mm;display:flex;justify-content:space-between;color:#758078;font-size:8pt}.route-steps{display:none}@media(max-width:600px){.ebook-course{padding:1rem .75rem 3rem}.ebook-toolbar{font-size:.65rem}.image-grid.six,.image-grid.three,.image-grid.four{grid-template-columns:1fr 1fr}}@media print{@page{size:A4;margin:0}.site-header,.site-footer,.ebook-toolbar{display:none!important}.page-content,.page-content>.wrapper{padding:0!important}.ebook-course{padding:0;background:#fff}.book-page{width:210mm;height:297mm;min-height:297mm;box-sizing:border-box;box-shadow:none;margin:0;padding:16mm 15mm 14mm;break-after:page;overflow:hidden}.book-page:last-child{break-after:auto}.cover-page,.mini-check{-webkit-print-color-adjust:exact;print-color-adjust:exact}.image-grid,.code-card,.missing-box{break-inside:avoid}.large-process img{height:50mm}.final-image img{max-height:62mm}.print-checklist{gap:3mm;margin:7mm 0}.print-checklist label{padding:4mm}.screen-only{display:none!important}}
+.final-image{margin:8mm 0;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.final-image img{display:block;width:100%;height:60mm;object-fit:contain}.final-image span{display:block;margin-top:2mm;color:#536158;font-size:8pt}
+.large-process{display:grid;grid-template-columns:1fr;gap:5mm;margin-top:8mm}.large-process div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.large-process img{display:block;width:100%;height:68mm;object-fit:contain}.large-process span{display:block;margin-top:2mm;color:#536158;font-size:10pt;font-weight:700}.image-grid span{font-size:10pt;font-weight:700}
+.collision-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:8mm}.collision-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.collision-grid img{display:block;width:100%;height:48mm;object-fit:contain}.collision-grid span{display:block;margin-top:2mm;color:#536158;font-size:9pt;font-weight:700}.collision-appendix h2{font-size:22pt}
+</style>
+<style>
+.shots img{height:34mm!important}.image-grid.four.shots img{height:40mm!important}.code-shot img{height:74mm!important}.code-shot.small img{height:58mm!important}
+.control-block{background:#ffab19}.sensing-block{background:#5cb1d6;color:#fff}.code-block .motion-block{background:#4c97ff;color:#fff}
+.idea-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:6mm 0}.idea-row div{border:1px solid #cbd3cb;background:#f7f8f5;padding:4mm;text-align:center}.idea-row b{display:block;font-size:20pt}.idea-row strong{display:block;font-size:12pt;margin:1mm 0}.idea-row span{font-size:8.5pt;color:#536158;line-height:1.5}
+.tip-box{margin-top:8mm;background:#fff3ee;border-left:5px solid var(--orange);padding:5mm}.tip-box span{display:block;color:#b3401f;font-size:8pt;letter-spacing:.16em;font-weight:900;margin-bottom:1mm}.tip-box p{margin:0;font-size:9.5pt;line-height:1.7}
+.idea-page .page-header span:first-child{color:var(--orange)}
+.story-box{border:1px solid #cbd3cb;border-radius:3mm;padding:4mm 5mm;margin-top:5mm;background:#fbfcf8}.story-box strong{display:block;font-size:11pt;margin-bottom:1mm}.story-box p{margin:0;font-size:9.5pt;line-height:1.75;color:#36423c}.story-box.warn{border-color:var(--orange);background:#fff3ee}
+.question-pair{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:6mm 0}.question-pair div{background:#eaf3c9;padding:4mm}.question-pair b{display:block;font-size:8pt;letter-spacing:.12em;color:#63703c}.question-pair strong{display:block;font-size:13pt;margin:1mm 0}.question-pair span{font-size:9pt;color:#536158;line-height:1.5}
+.radar{display:grid;grid-template-columns:52mm 12mm 1fr;align-items:center;gap:3mm;margin:4mm 0}.radar-ring{position:relative;width:50mm;height:50mm;border:2px dashed var(--orange);border-radius:50%;background:#fff3ee}.radar-hen{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:22pt}.radar-mouse{font-size:16pt}.radar-mouse.in{position:absolute;right:6mm;top:8mm}.radar-label{position:absolute;left:50%;bottom:3mm;transform:translateX(-50%);font-size:7.5pt;color:#b3401f;font-weight:900}.radar p{margin:0;font-size:9.5pt;line-height:1.8}
+.explain-table{display:grid;gap:0;margin-top:4mm}.explain-table div{display:grid;grid-template-columns:48mm 1fr;gap:3mm;padding:2.5mm 0;border-bottom:1px solid #e5e8e3}.explain-table b{font-size:9pt}.explain-table span{font-size:9pt;color:#536158;line-height:1.55}
+.clone-flow,.broadcast-flow{display:flex;align-items:center;justify-content:space-between;gap:2mm;margin:6mm 0}.clone-flow div,.broadcast-flow div{flex:1;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm;text-align:center}.clone-flow b,.broadcast-flow b{display:block;font-size:22pt}.clone-flow span,.broadcast-flow span{display:block;font-size:8.5pt;color:#536158;line-height:1.5}.broadcast-flow strong{display:block}.clone-flow i,.broadcast-flow i{font-style:normal;font-size:8pt;font-weight:900;color:#b3401f;text-align:center;flex:none;max-width:26mm}
+.compare-table,.debug-table{width:100%;border-collapse:collapse;margin-top:5mm;font-size:9pt}.compare-table th,.compare-table td,.debug-table th,.debug-table td{border:1px solid #cbd3cb;padding:2.5mm 3mm;text-align:left;line-height:1.5}.compare-table th,.debug-table th{background:var(--ink);color:#fff}.compare-table td:first-child{font-weight:900;background:#f7f8f5}
+.fill-box{background:#eaf3c9;padding:5mm 6mm;margin:5mm 0}.fill-box p{font-size:10.5pt;line-height:2.1;margin:0}.fill-box u{text-decoration:none;border-bottom:1.5px solid var(--ink);display:inline-block;min-width:20mm}
+.challenge-list{display:grid;gap:3mm}.challenge-list div{display:flex;gap:3mm;border:1px solid #cbd3cb;padding:3mm 4mm}.challenge-list b{flex:none;width:16mm;color:var(--orange)}.challenge-list span{font-size:9.5pt;line-height:1.6}
+@media(max-width:600px){.idea-row,.question-pair{grid-template-columns:1fr}.radar{grid-template-columns:1fr;justify-items:center}.explain-table div{grid-template-columns:1fr}.clone-flow,.broadcast-flow{flex-direction:column}}
+@media print{.idea-page,.code-card,.story-box,.debug-table{break-inside:avoid}.idea-row div,.question-pair div,.fill-box,.tip-box,.control-block,.event-block,.looks-block,.motion-block,.compare-table th,.debug-table th,.radar-ring{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style>.idea-row.two{grid-template-columns:1fr 1fr}.compare-table td:first-child{width:24mm}.block-shot{border:1px solid #cbd3cb;padding:3mm;margin:5mm 0;text-align:center;break-inside:avoid}.block-shot img{display:block;max-width:100%;width:auto;height:auto;margin:auto}.block-shot span{display:block;margin-top:2mm;font-size:16px;color:#536158}
+.phase4{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:4mm 0}.phase4 b{border:2px solid #cbd3cb;border-radius:3mm;text-align:center;font-size:18px;padding:1.5mm 0;color:#657169}.phase4 b.now{background:#17221e;color:#fff;border-color:#17221e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.rule4{border:3px solid #17221e;border-radius:4mm;padding:4mm 6mm;font-size:22px;font-weight:900;line-height:2.1;margin:3mm 0}.rule4 u{text-decoration:none;display:inline-block;min-width:34mm;border-bottom:2px solid #ff704b;line-height:1.2}
+.four h3{font-size:22px;margin:6mm 0 2mm}.four p,.four li,.four td,.four th{font-size:18px;line-height:1.65}.four .numbered-step p{font-size:18px}.four .numbered-step{padding:2mm 0}.four .block-shot{margin:3mm 0}
+.guess{width:100%;border-collapse:collapse;margin:3mm 0}.guess td,.guess th{border:1.5px solid #17221e;padding:3mm;text-align:left;width:33.3%}.guess td{height:17mm}.guess th{background:#eaf3c9}
+</style>
