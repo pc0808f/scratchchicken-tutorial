@@ -670,6 +670,13 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 .phase p.now { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
 .rule { background: #FFFFFF; border: 4px solid var(--ink); border-radius: 24px; padding: 36px 48px; font-size: 50px; font-weight: 900; line-height: 1.75; margin: 0 0 32px 0; }
 .rule u { text-decoration: none; display: inline-block; min-width: 260px; border-bottom: 6px solid var(--orange); line-height: 1.1; }
+.pairs { display: grid; gap: 18px; }
+.pair { display: grid; grid-template-columns: 1fr 90px 1.35fr; align-items: center; background: #FFFFFF; border: 3px solid var(--line); border-radius: 20px; padding: 14px 32px; }
+.pair p { margin: 0; font-size: 40px; font-weight: 900; }
+.pair .to { color: var(--orange); text-align: center; }
+.pair img { display: block; max-height: 124px; max-width: 100%; }
+.pair img[src*='放母雞'] { max-height: 176px; }
+.big1 { font-size: 46px; font-weight: 900; line-height: 1.5; margin: 0 0 24px 0; }
 </style>
 </head>
 <body>
@@ -691,18 +698,32 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="agenda" class="cream" lang="zh-Hant-TW">
+<section id="agenda" lang="zh-Hant-TW">
 <p class="eyebrow">TODAY</p>
 <h2>今天的四件事</h2>
-<div class="timeline"><div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>拿起始檔</h3><p class="body">大家用一樣的檔案開始。</p></div><div class="tl-card main rise" style="--i:1"><p class="tl-min">15</p><p class="tl-unit">分鐘</p><h3>功能 1</h3><p class="body">老鼠一隻接一隻跑出來。</p></div><div class="tl-card main rise" style="--i:2"><p class="tl-min">15</p><p class="tl-unit">分鐘</p><h3>功能 2</h3><p class="body">打中哪一隻，哪一隻才消失。</p></div><div class="tl-card rise" style="--i:3"><p class="tl-min">10</p><p class="tl-unit">分鐘</p><h3>過關</h3><p class="body">說給老師聽，再存檔。</p></div></div>
+<div class="timeline"><div class="tl-card rise" style="--i:0"><p class="tl-min">9</p><p class="tl-unit">分鐘</p><h3>複習＋開檔案</h3><p class="body">上週的轉頭和「如果」。</p></div><div class="tl-card main rise" style="--i:1"><p class="tl-min">10</p><p class="tl-unit">分鐘</p><h3>功能 1</h3><p class="body">全班一起做：老鼠一直來。</p></div><div class="tl-card main rise" style="--i:2"><p class="tl-min">14</p><p class="tl-unit">分鐘</p><h3>功能 2</h3><p class="body">自己放：打中才消失。</p></div><div class="tl-card rise" style="--i:3"><p class="tl-min">12</p><p class="tl-unit">分鐘</p><h3>過關</h3><p class="body">說給老師聽，再存檔。</p></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="fourstep" lang="zh-Hant-TW">
-<p class="eyebrow">跟上週一樣的四步</p>
-<h2>先想清楚，再把積木組起來</h2>
+<section id="turn" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">上週沒看清楚的・轉頭</p>
+<h2>哪一隻怪怪的？</h2>
+<div class="split" style="grid-template-columns:1.4fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/複習-母雞轉頭.png' | relative_url }}" alt="左邊母雞倒立，右邊母雞只轉頭" style="width:100%; height:600px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">不設限</p><p class="sb">整個身體一起轉，轉到左邊就倒立。</p></div><div class="story sm"><p class="st">左-右</p><p class="sb">只會面向左邊或右邊，不會倒立。</p></div><div class="story sm"><p class="st">🙋 我們的母雞要選哪個？</p><p class="sb">為什麼？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="ifagain" lang="zh-Hant-TW">
+<p class="eyebrow">上週沒看清楚的・如果…否則</p>
+<h2>點砲位的時候，電腦在想什麼？</h2>
+<div class="pairs"><div class="pair"><p><b>如果</b>這裡還是蛋</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-如果是蛋.png' | relative_url }}" alt="造型名稱等於 Egg-a"></div><div class="pair"><p>就放母雞</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-放母雞.png' | relative_url }}" alt="造型換成 Hen-a，說我來保護飼料"></div><div class="pair"><p><b>否則</b>，就提醒</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-已經有了.png' | relative_url }}" alt="說這裡已經有母雞了"></div></div><div class="tip" style="margin-top:28px"><p class="tip-t">每一句話，都找得到一塊積木。今天也是這樣做！</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="fourstep" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">一樣四步，這次先看位置</p>
+<h2>一次只放一塊</h2>
 <div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
-<div class="bonus-grid" style="grid-template-columns:repeat(4,1fr)"><div class="bonus"><span class="xicon">💬</span><h3>1 說</h3><p class="body">用中文說出規則，還不碰電腦。</p></div><div class="bonus"><span class="xicon">🧩</span><h3>2 找</h3><p class="body">猜猜看，會用到哪些積木？</p></div><div class="bonus"><span class="xicon">🔧</span><h3>3 組</h3><p class="body">自己組起來，錯了就再改。</p></div><div class="bonus"><span class="xicon">🎛️</span><h3>4 改</h3><p class="body">改一個地方，先猜會怎樣。</p></div></div><div class="tip"><p class="tip-t">投影片上<b>不會有組好的答案</b>。想不出來沒關係，先說說看你想到哪裡。</p></div>
+<div class="bonus-grid" style="grid-template-columns:repeat(4,1fr)"><div class="bonus"><span class="xicon">💬</span><h3>1 說</h3><p class="body">用中文說出規則。</p></div><div class="bonus"><span class="xicon">🧩</span><h3>2 找</h3><p class="body">哪句話，是哪塊積木？</p></div><div class="bonus"><span class="xicon">🔧</span><h3>3 組</h3><p class="body">看好位置，放一塊，按一次綠旗。</p></div><div class="bonus"><span class="xicon">🎛️</span><h3>4 改</h3><p class="body">改一個地方，先猜會怎樣。</p></div></div>
 </section>
 </div>
 <div class="frame">
@@ -713,8 +734,8 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 <div class="steps tight">
 <div class="step"><div class="dot">1</div><div><p class="step-text">掃 QR Code，或輸入右邊的網址</p><p class="step-sub">按「起始檔」。上週沒做完也沒關係。</p></div></div>
 <div class="step"><div class="dot">2</div><div><p class="step-text">確認 Scratch 已經登入</p><p class="step-sub">沒登入的話，作品存不進你的帳號。</p></div></div>
-<div class="step"><div class="dot">3</div><div><p class="step-text">檔案 → 從你的電腦挑選</p><p class="step-sub">iPad：到「檔案」App 的「下載項目」找。</p></div></div>
-<div class="step"><div class="dot">4</div><div><p class="step-text">改名「我的塔防-姓名」→ 立即儲存</p><p class="step-sub">裡面多了一個紅色的「準心」。</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">檔案 → Load from your computer</p><p class="step-sub">有的電腦會寫「從你的電腦挑選」。iPad：在「下載項目」裡。</p></div></div>
+<div class="step"><div class="dot">4</div><div><p class="step-text">改名「我的塔防-姓名」→ 立即儲存</p><p class="step-sub">打開以後，會直接看到今天要改的程式。</p></div></div>
 </div>
 <div class="shot" style="padding:28px">
 <img src="{{ '/assets/images/qr-w7.png' | relative_url }}" alt="QR Code，連到課程網站的第八週檔案下載頁" style="width:340px; height:340px; object-fit:contain">
@@ -725,13 +746,6 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="aim" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">認識新角色</p>
-<h2>準心：母雞在看誰？</h2>
-<div class="split" style="grid-template-columns:1.4fr 1fr; align-items:start"><div class="flow"><div class="fbox"><p class="big">🎯</p><p class="ft">準心</p><p class="fs">跟著最前面的老鼠</p></div><p class="arrow">→</p><div class="fbox"><p class="big">🐔</p><p class="ft">母雞</p><p class="fs">看著準心丟蛋</p></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">為什麼需要準心？</p><p class="sb">「面朝 Mouse1」只找得到本尊，找不到分身。所以請準心幫忙帶路。</p></div><div class="story sm"><p class="st">老師做好了</p><p class="sb">準心的程式不用改，直接拿來用。</p></div></div></div>
-</section>
-</div>
-<div class="frame">
 <section id="cookie" lang="zh-Hant-TW">
 <p class="eyebrow">原理小教室・本尊與分身</p>
 <h2>一個模子，很多片餅乾</h2>
@@ -739,42 +753,56 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="say1" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">功能 1　鼠潮・不碰電腦，兩個人一起說</p>
-<h2>本尊和分身，各要做什麼？</h2>
-<div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
-<div class="rule">本尊：先 <u></u>，然後每隔 <u></u> 秒，<br>　　　做一隻 <u></u>。<br>分身：一出生，就 <u></u>。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">原本的老鼠會自己跑。現在本尊還要跑嗎？</p></div>
+<section id="where1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　老鼠一直來・先看位置</p>
+<h2>要改哪裡？</h2>
+<div class="split" style="grid-template-columns:1.9fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/位置-功能1.png' | relative_url }}" alt="Scratch 畫面，紅框標出要改的位置" style="width:100%; height:690px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">① 點 Mouse1</p><p class="sb">在右下角的角色區。</p></div><div class="story sm"><p class="st">② 找到這一串</p><p class="sb">最上面，綠旗開頭的那一串。</p></div><div class="story sm"><p class="st">③ 積木在旁邊</p><p class="sb">黃色紙條下面，就是要放的積木。</p></div></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="find1" lang="zh-Hant-TW">
-<p class="eyebrow">功能 1　鼠潮</p>
-<h2>哪些積木做得到？</h2>
+<section id="pair1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　老鼠一直來</p>
+<h2>一句話，一塊積木</h2>
 <div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
-<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/散-功能1-鼠潮.png' | relative_url }}" alt="打散的六塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">有兩塊是「開頭」的積木。哪一塊給本尊，哪一塊給分身？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
+<div class="pairs"><div class="pair"><p>老鼠本尊先躲起來</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-隱藏.png' | relative_url }}" alt="隱藏"></div><div class="pair"><p>做一隻分身</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-建立分身.png' | relative_url }}" alt="建立自己的分身"></div><div class="pair"><p>等 3 秒，再做下一隻</p><p class="to">→</p><img src="{{ '/week8/resources/step/塊-等待3秒.png' | relative_url }}" alt="等待 3 秒（已經放好了）"></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="make1" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">功能 1　鼠潮</p>
-<h2>讓老鼠一直來</h2>
+<section id="put1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　老鼠一直來</p>
+<h2>跟老師一起放：第一塊</h2>
 <div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
-<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">點選 Mouse1，讓本尊躲起來</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">每 3 秒跑出一隻老鼠</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">每一隻都從洞口出發，走完整條路</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 原本綠旗下面那一串，是「一隻老鼠的一生」。它該接在哪個開頭下面？<br>② 再做一串新的綠旗給本尊。<br>③ 要一直做，用什麼積木？</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">按綠旗 → 看發生什麼事 → 改一個地方 → 再試</p></div></div></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/空格-功能1.png' | relative_url }}" alt="紅色箭頭標出兩個空格" style="width:100%; height:600px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩　只放這一塊</p><p class="sb">「建立自己的分身」，放在「等待 3 秒」上面。</p></div><div class="story sm"><p class="st">▶ 按綠旗，看哪裡變了</p><p class="sb">你看到什麼？寫在學習單上。</p></div><div class="story sm"><p class="st">🙋 想一想</p><p class="sb">洞口有一隻不會動，牠是誰？</p></div></div></div>
 </section>
 </div>
 <div class="frame">
-<section id="change1" lang="zh-Hant-TW">
-<p class="eyebrow">功能 1　鼠潮</p>
+<section id="put2" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　老鼠一直來</p>
+<h2>跟老師一起放：第二塊</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/空格-功能1.png' | relative_url }}" alt="紅色箭頭標出兩個空格" style="width:100%; height:600px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩　只放這一塊</p><p class="sb">「隱藏」，放在綠旗下面。</p></div><div class="story sm"><p class="st">▶ 按綠旗，看哪裡變了</p><p class="sb">你看到什麼？寫在學習單上。</p></div><div class="story sm"><p class="st">🙋 想一想</p><p class="sb">本尊躲起來了，為什麼還有老鼠？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="change1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　老鼠一直來</p>
 <h2>改改看，先猜再按</h2>
 <div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
-<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">「等待 3 秒」改成 1 秒</td><td></td></tr><tr><td style="width:52%">拿掉本尊的「隱藏」</td><td></td></tr></table>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">「等待 3 秒」改成 1 秒</td><td></td></tr></table>
 </section>
 </div>
 <div class="frame">
-<section id="mystery" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">怪事發生了！</p>
-<h2>打中一隻，會怎麼樣？</h2>
-<div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">只點右上角那一隻母雞（Hen2）</p><p class="step-sub">其他兩個砲位先不要點</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">等畫面上有兩隻老鼠</p><p class="step-sub">看母雞打中第一隻的那一刻</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">發生了什麼怪事？</p><p class="step-sub">跟隔壁的同學說說看，為什麼會這樣？</p></div></div></div>
+<section id="aim" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">認識新角色</p>
+<h2>準心：母雞在看誰？</h2>
+<div class="split" style="grid-template-columns:1.4fr 1fr; align-items:start"><div class="flow"><div class="fbox"><p class="big">🎯</p><p class="ft">準心</p><p class="fs">跟著最前面的老鼠</p></div><p class="arrow">→</p><div class="fbox"><p class="big">🐔</p><p class="ft">母雞</p><p class="fs">看著準心丟蛋</p></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">為什麼需要準心？</p><p class="sb">「面朝 Mouse1」只找得到本尊，找不到分身。所以請準心幫忙帶路。</p></div><div class="story sm"><p class="st">老師做好了</p><p class="sb">準心的程式不用改，直接拿來用。</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="mystery" lang="zh-Hant-TW">
+<p class="eyebrow">看老師的畫面</p>
+<h2>怪事！打中一隻，會怎樣？</h2>
+<div class="split" style="grid-template-columns:1.4fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/怪事-全部消失.png' | relative_url }}" alt="三隻老鼠同時喊吱我不敢了" style="width:100%; height:640px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">👀 只打中一隻</p><p class="sb">為什麼每一隻都喊「吱！」？</p></div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">老鼠是怎麼知道有人被打中的？</p></div></div></div>
 </section>
 </div>
 <div class="frame">
@@ -786,41 +814,56 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </div>
 <div class="frame">
 <section id="say2" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">功能 2　是我嗎？・不碰電腦，兩個人一起說</p>
+<p class="eyebrow">功能 2　打中才消失・不碰電腦，兩個人一起說</p>
 <h2>老鼠聽到廣播，先問自己什麼？</h2>
 <div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
-<div class="rule">聽到「老鼠被打到」的時候，<br>如果 <u></u>，我才 <u></u>。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">準心一直跟著被瞄準的那一隻。怎麼知道準心在不在我身上？</p></div>
+<div class="rule" style="font-size:46px">聽到「老鼠被打到」的時候，<br>如果 <u></u>，我才 <u></u>。</div><div class="split" style="grid-template-columns:1fr 1fr; align-items:start"><div class="story sm"><p class="st">第一格，選一個</p><p class="sb">準心在我身上　／　我跑得很快</p></div><div class="story sm"><p class="st">第二格，選一個</p><p class="sb">變大　／　消失</p></div></div>
 </section>
 </div>
 <div class="frame">
 <section id="find2" lang="zh-Hant-TW">
-<p class="eyebrow">功能 2　是我嗎？</p>
-<h2>哪些積木做得到？</h2>
+<p class="eyebrow">功能 2　打中才消失</p>
+<h2>哪句話，是哪塊積木？</h2>
 <div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
-<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/散-功能2-是我嗎.png' | relative_url }}" alt="打散的三塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">原本最後是「隱藏」和「停止全部」。遊戲要繼續的話，要換成哪一塊？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
+<div class="split" style="grid-template-columns:1fr 1fr; gap:120px"><div class="pairs"><div class="pair" style="grid-template-columns:1fr 40px"><p>聽到「老鼠被打到」</p><p class="to">●</p></div><div class="pair" style="grid-template-columns:1fr 40px"><p>準心在我身上</p><p class="to">●</p></div><div class="pair" style="grid-template-columns:1fr 40px"><p>我才消失</p><p class="to">●</p></div></div><div class="pairs"><div class="pair" style="grid-template-columns:40px 1fr"><p class="to">●</p><img src="{{ '/week8/resources/step/塊-分身刪除.png' | relative_url }}" alt="分身刪除"></div><div class="pair" style="grid-template-columns:40px 1fr"><p class="to">●</p><img src="{{ '/week8/resources/step/塊-收到訊息.png' | relative_url }}" alt="當收到訊息老鼠被打到"></div><div class="pair" style="grid-template-columns:40px 1fr"><p class="to">●</p><img src="{{ '/week8/resources/step/塊-碰到準心.png' | relative_url }}" alt="碰到準心"></div></div></div><div class="tip" style="margin-top:28px"><p class="tip-t">在學習單上連連看。</p></div>
 </section>
 </div>
 <div class="frame">
-<section id="make2" class="cream" lang="zh-Hant-TW">
-<p class="eyebrow">功能 2　是我嗎？</p>
-<h2>只有被打中的那一隻消失</h2>
+<section id="where2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　打中才消失・先看位置</p>
+<h2>要改哪裡？</h2>
+<div class="split" style="grid-template-columns:1.9fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/位置-功能2.png' | relative_url }}" alt="Scratch 畫面，紅框標出要改的位置" style="width:100%; height:690px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">① 點 Mouse1</p><p class="sb">在右下角的角色區。</p></div><div class="story sm"><p class="st">② 找到這一串</p><p class="sb">「當收到訊息」開頭的那一串。</p></div><div class="story sm"><p class="st">③ 積木在旁邊</p><p class="sb">黃色紙條下面，就是要放的積木。</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="put3" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　打中才消失</p>
+<h2>自己放：第一塊</h2>
 <div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
-<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">改 Mouse1 的「當收到訊息 老鼠被打到」</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">打中的那一隻，喊「吱！」再消失</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">其他老鼠繼續跑，遊戲不會停</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 「如果」要把整段動作包起來。<br>② 條件：碰到「準心」。<br>③ 「隱藏」和「停止全部」都不要了，換成「分身刪除」。</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">按綠旗 → 看發生什麼事 → 改一個地方 → 再試</p></div></div></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/空格-功能2.png' | relative_url }}" alt="紅色箭頭標出兩個空格" style="width:100%; height:600px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩　只放這一塊</p><p class="sb">尖尖的洞，要放尖尖的積木。</p></div><div class="story sm"><p class="st">▶ 按綠旗，看哪裡變了</p><p class="sb">先點右上角的蛋，再看老鼠被打中會怎樣。</p></div><div class="story sm"><p class="st">🙋 想一想</p><p class="sb">老鼠不見了，「吱！」怎麼還在跑？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="put4" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　打中才消失</p>
+<h2>自己放：第二塊</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week8/resources/step/空格-功能2.png' | relative_url }}" alt="紅色箭頭標出兩個空格" style="width:100%; height:600px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩　只放這一塊</p><p class="sb">放在「重複 10 次」下面，還在「如果」的肚子裡。</p></div><div class="story sm"><p class="st">▶ 按綠旗，看哪裡變了</p><p class="sb">跟剛剛比，哪裡不一樣？</p></div><div class="story sm"><p class="st">🙋 想一想</p><p class="sb">為什麼其他老鼠沒有消失？</p></div></div></div>
 </section>
 </div>
 <div class="frame">
 <section id="change2" lang="zh-Hant-TW">
-<p class="eyebrow">功能 2　是我嗎？</p>
+<p class="eyebrow">功能 2　打中才消失</p>
 <h2>改改看，先猜再按</h2>
 <div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
-<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">把「如果」拿掉，裡面的積木留著</td><td></td></tr><tr><td style="width:52%">把「分身刪除」換成「隱藏」</td><td></td></tr></table>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">把「碰到 準心」拉出來</td><td></td></tr><tr><td style="width:52%">「重複 10 次」改成 1 次</td><td></td></tr></table>
 </section>
 </div>
 <div class="frame">
 <section id="debug" class="cream" lang="zh-Hant-TW">
 <p class="eyebrow">除錯小偵探</p>
 <h2>怪怪的？先檢查這裡</h2>
-<div class="lights"><div class="bonus"><span class="xicon">🔍</span><h3>一隻老鼠都沒有</h3><p class="body">分身的第一塊是不是「顯示」？本尊有沒有「建立自己的分身」？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>老鼠一下子爆多</h3><p class="body">「等待 3 秒」有沒有放在「重複無限次」裡面？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>打中了卻不消失</h3><p class="body">「碰到」的選單，有沒有選到「準心」？</p></div></div>
+<div class="lights"><div class="bonus"><span class="xicon">🔍</span><h3>一隻老鼠都沒有</h3><p class="body">「建立自己的分身」有沒有在「重複無限次」裡面？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>打中了，老鼠沒反應</h3><p class="body">「碰到 準心」有沒有放進尖尖的洞？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>「吱！」一直在路上跑</h3><p class="body">「分身刪除」有沒有放在「如果」的肚子裡？</p></div></div>
 </section>
 </div>
 <div class="frame">
@@ -838,10 +881,10 @@ body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; 
 </section>
 </div>
 <div class="frame">
-<section id="bonus" lang="zh-Hant-TW">
-<p class="eyebrow">做完了？來挑戰！</p>
-<h2>加分挑戰（選一個做）</h2>
-<div class="bonus-grid"><div class="bonus" style="display:flex; flex-direction:column"><p class="tag">小挑戰</p><span class="xicon">🎲</span><h3>猜不到的老鼠</h3><p class="body">每次等待的秒數，都用「隨機取數」。</p></div><div class="bonus" style="display:flex; flex-direction:column"><p class="tag">中挑戰</p><span class="xicon">🐭</span><h3>大小不一樣</h3><p class="body">每隻老鼠出生時，尺寸都不同。</p></div><div class="bonus" style="display:flex; flex-direction:column"><p class="tag">大挑戰</p><span class="xicon">🌊</span><h3>一波一波來</h3><p class="body">一次來 5 隻，休息 5 秒，再來 5 隻。</p></div></div>
+<section id="wish" lang="zh-Hant-TW">
+<p class="eyebrow">過關的人</p>
+<h2>你想讓老鼠變成怎樣？</h2>
+<div class="bonus-grid"><div class="bonus"><span class="xicon">💨</span><h3>跑得更快？</h3></div><div class="bonus"><span class="xicon">🐘</span><h3>有大有小？</h3></div><div class="bonus"><span class="xicon">🌈</span><h3>顏色不一樣？</h3></div></div><div class="tip"><p class="tip-t">有想法，就來跟老師說。沒有想法也沒關係，存檔以後就可以做自己的事。</p></div>
 </section>
 </div>
 <div class="frame">
