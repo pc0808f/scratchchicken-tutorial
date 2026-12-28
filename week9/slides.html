@@ -1,0 +1,906 @@
+---
+layout: null
+title: 第九週投影片：有輸有贏！
+permalink: /week9/slides/
+---
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第九週投影片｜有輸有贏</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Fredoka:wght@500;700&display=swap">
+<style>
+:root {
+  --ink: #17221E;
+  --paper: #FBFBF6;
+  --cream: #ECEFE6;
+  --lime: #D7F36B;
+  --orange: #FF704B;
+  --rust: #B3401F;
+  --soft: #4F5C55;
+  --mist: #C3CEC6;
+  --line: #CBD3CB;
+}
+
+body {
+  font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  color: var(--ink);
+}
+
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+section.dark {
+  background: var(--ink);
+  color: #F4F6EF;
+}
+
+section.cream {
+  background: var(--cream);
+}
+
+section.accent {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.eyebrow {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: var(--rust);
+  margin: 0 0 20px 0;
+}
+
+.dark .eyebrow {
+  color: var(--orange);
+}
+
+h1 {
+  font-size: 140px;
+  font-weight: 900;
+  line-height: 1.05;
+  margin: 0;
+}
+
+h2 {
+  font-size: 80px;
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0 0 40px 0;
+}
+
+h3 {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0 0 16px 0;
+}
+
+.lead {
+  font-size: 40px;
+  line-height: 1.6;
+  color: var(--soft);
+  margin: 0;
+}
+
+.dark .lead {
+  color: var(--mist);
+}
+
+.body {
+  font-size: 34px;
+  line-height: 1.6;
+  color: var(--soft);
+  margin: 0;
+}
+
+/* cover */
+.cover-num {
+  font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+  font-size: 260px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--lime);
+  margin: 0;
+}
+
+.cover-title {
+  color: #F4F6EF;
+}
+
+.cover-title .hl {
+  color: var(--lime);
+}
+
+.cover-rule {
+  width: 120px;
+  height: 8px;
+  background: var(--orange);
+  margin: 48px 0 36px 0;
+}
+
+.rise {
+  animation: rise 700ms cubic-bezier(.2, .7, .2, 1) both;
+  animation-delay: calc(var(--i, 0) * 140ms);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* agenda */
+.timeline {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.tl-card {
+  background: #FFFFFF;
+  border-top: 10px solid var(--ink);
+  border-radius: 16px;
+  padding: 40px 36px;
+  box-shadow: 0 6px 20px rgba(23, 34, 30, .10);
+}
+
+.tl-card.main {
+  border-top-color: var(--orange);
+  background: #FFF3EE;
+}
+
+.tl-min {
+  font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.tl-unit {
+  font-size: 28px;
+  color: var(--soft);
+  margin: 0 0 24px 0;
+}
+
+.tl-card h3 {
+  font-size: 44px;
+}
+
+.tl-card .body {
+  font-size: 30px;
+}
+
+/* numbered steps */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 28px 40px;
+  background: #FFFFFF;
+  border-radius: 18px;
+  border: 2px solid var(--line);
+}
+
+.dot {
+  width: 88px;
+  height: 88px;
+  border-radius: 44px;
+  background: var(--ink);
+  color: var(--lime);
+  font-family: 'Fredoka', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.step-text {
+  font-size: 44px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.step-sub {
+  font-size: 30px;
+  color: var(--soft);
+  margin: 6px 0 0 0;
+}
+
+/* traffic lights */
+.lights {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.light {
+  border-radius: 24px;
+  padding: 48px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.light.g { background: #DDF2D3; border: 4px solid #2F8A3B; }
+.light.y { background: #FFF1C7; border: 4px solid #C99300; }
+.light.r { background: #FFE0D6; border: 4px solid #C8442A; }
+
+.lamp {
+  width: 96px;
+  height: 96px;
+  border-radius: 48px;
+}
+
+.light.g .lamp { background: #2F8A3B; }
+.light.y .lamp { background: #E8B100; }
+.light.r .lamp { background: #D9482B; }
+
+.light-name {
+  font-size: 52px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.light-q {
+  font-size: 34px;
+  line-height: 1.5;
+  margin: 0;
+  color: var(--ink);
+}
+
+.light-do {
+  font-size: 30px;
+  line-height: 1.5;
+  font-weight: 700;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 2px solid rgba(23, 34, 30, .2);
+}
+
+/* recall */
+.sentence {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.9;
+  margin: 0 0 56px 0;
+}
+
+.sentence .blank {
+  color: var(--rust);
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 28px;
+}
+
+.ans {
+  background: var(--ink);
+  border-radius: 20px;
+  padding: 32px 28px;
+}
+
+.ans-n {
+  font-size: 28px;
+  color: var(--mist);
+  margin: 0 0 8px 0;
+}
+
+.ans-w {
+  font-size: 56px;
+  font-weight: 900;
+  color: var(--lime);
+  margin: 0;
+}
+
+.fragment {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+.fragment.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* two-column with picture */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+  flex: 1;
+}
+
+.shot {
+  background: #FFFFFF;
+  border: 2px solid var(--line);
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.cap {
+  font-size: 26px;
+  color: var(--soft);
+  margin: 0;
+}
+
+.tip {
+  background: #FFF3EE;
+  border-left: 10px solid var(--orange);
+  border-radius: 12px;
+  padding: 28px 36px;
+  margin-top: 36px;
+}
+
+.tip-t {
+  font-size: 32px;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--ink);
+}
+
+/* goal box */
+.goal {
+  background: var(--ink);
+  color: #F4F6EF;
+  border-radius: 28px;
+  padding: 56px 64px;
+  margin: 8px 0 48px 0;
+}
+
+.goal-t {
+  font-size: 88px;
+  font-weight: 900;
+  color: var(--lime);
+  margin: 0 0 16px 0;
+}
+
+.goal-s {
+  font-size: 38px;
+  color: var(--mist);
+  margin: 0;
+}
+
+.done-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.done {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #FFFFFF;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+
+.done x-icon {
+  width: 56px;
+  height: 56px;
+  color: #2F8A3B;
+  flex: none;
+}
+
+.done-t {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* scratch blocks */
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.blk {
+  font-size: 34px;
+  font-weight: 700;
+  padding: 18px 30px;
+  border-radius: 12px;
+  margin: 0;
+}
+
+.blk.event { background: #FFBF00; color: #1E1A0A; border-radius: 28px 28px 12px 12px; }
+.blk.control { background: #FFAB19; color: #2A1B00; }
+.blk.looks { background: #9966FF; color: #FFFFFF; margin-left: 56px; }
+.blk.looks.flat { margin-left: 0; }
+.blk.op { color: #1C3A1C; }
+
+.blk .opw {
+  color: #0F4F17;
+}
+
+.blk.new {
+  border: 5px solid var(--rust);
+}
+
+/* bonus */
+.bonus-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.bonus {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 48px 44px;
+  border: 2px solid var(--line);
+}
+
+.bonus x-icon {
+  width: 72px;
+  height: 72px;
+  color: var(--rust);
+  margin-bottom: 20px;
+}
+
+.bonus .body {
+  font-size: 32px;
+}
+
+.tag {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1E3D10;
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 6px 20px;
+  margin: 0 0 20px 0;
+  align-self: flex-start;
+}
+
+/* checklist */
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  border-bottom: 2px solid rgba(23, 34, 30, .18);
+  padding-bottom: 22px;
+}
+
+.box {
+  width: 56px;
+  height: 56px;
+  border: 5px solid var(--ink);
+  border-radius: 10px;
+  flex: none;
+  box-sizing: border-box;
+}
+
+.check-t {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.next {
+  margin-top: 48px;
+  background: var(--ink);
+  color: #F4F6EF;
+  border-radius: 20px;
+  padding: 32px 44px;
+}
+
+.next-k {
+  font-size: 26px;
+  letter-spacing: 6px;
+  color: var(--lime);
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.next-t {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.pagenum {
+  position: absolute;
+  right: 72px;
+  bottom: 48px;
+  width: 200px;
+  text-align: right;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 24px;
+  color: var(--soft);
+  margin: 0;
+}
+
+.steps.tight {
+  gap: 14px;
+}
+
+.steps.tight .step {
+  padding: 14px 36px;
+}
+
+.steps.tight .dot {
+  width: 72px;
+  height: 72px;
+  font-size: 40px;
+}
+
+.steps.tight .step-text {
+  font-size: 40px;
+}
+
+.dark .next {
+  background: #2A3A33;
+}
+
+/* week 6 additions */
+.blk.motion { background: #4C97FF; color: #FFFFFF; }
+.blk.sense { background: #5CB1D6; color: #FFFFFF; }
+.blk.in1 { margin-left: 56px; }
+.blk.in2 { margin-left: 112px; }
+.blk.note { background: transparent; color: var(--soft); border: 3px dashed var(--line); }
+.radar-wrap { display: grid; grid-template-columns: 640px 1fr; gap: 48px; align-items: center; flex: 1; }
+.ring { position: relative; width: 440px; height: 440px; border-radius: 50%; border: 8px dashed var(--orange); background: #FFF3EE; }
+.ring .hen { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 120px; line-height: 1; }
+.ring .m-in { position: absolute; right: 70px; top: 70px; font-size: 80px; }
+.ring .m-out { position: absolute; right: -150px; top: 20px; font-size: 80px; opacity: .55; }
+.ring .r-label { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); font-size: 32px; font-weight: 900; color: var(--rust); white-space: nowrap; }
+.qcard { background: #FFFFFF; border: 2px solid var(--line); border-radius: 20px; padding: 32px 40px; margin-bottom: 28px; }
+.qcard .qn { font-size: 26px; letter-spacing: 4px; font-weight: 700; color: var(--rust); margin: 0 0 6px 0; }
+.qcard .qt { font-size: 48px; font-weight: 900; margin: 0 0 6px 0; }
+.qcard .qs { font-size: 32px; color: var(--soft); margin: 0; line-height: 1.5; }
+.truth { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin-top: 16px; }
+.truth div { border-radius: 24px; padding: 40px; text-align: center; color: var(--ink); }
+.truth .yes { background: #DDF2D3; border: 4px solid #2F8A3B; }
+.truth .no { background: #FFE0D6; border: 4px solid #C8442A; }
+.truth .big { font-size: 96px; line-height: 1.1; margin: 0 0 12px 0; }
+.truth .t1 { font-size: 38px; font-weight: 900; margin: 0 0 8px 0; }
+.truth .t2 { font-size: 32px; color: var(--soft); margin: 0; }
+.flow { display: flex; align-items: center; gap: 24px; margin: 8px 0 48px 0; }
+.flow .fbox { flex: 1; background: #FFFFFF; border: 2px solid var(--line); border-radius: 24px; padding: 32px; text-align: center; }
+.flow .fbox .big { font-size: 110px; line-height: 1.1; margin: 0; }
+.flow .fbox .ft { font-size: 40px; font-weight: 900; margin: 8px 0 4px 0; }
+.flow .fbox .fs { font-size: 30px; color: var(--soft); margin: 0; }
+.flow .arrow { font-size: 32px; font-weight: 900; color: var(--rust); text-align: center; flex: none; width: 200px; line-height: 1.4; }
+.story { background: #FFFFFF; border-left: 12px solid var(--lime); border-radius: 16px; padding: 32px 44px; }
+.dark .story { background: #2A3A33; color: #F4F6EF; }
+.story .st { font-size: 40px; font-weight: 900; margin: 0 0 8px 0; }
+.story .sb { font-size: 34px; line-height: 1.6; margin: 0; color: var(--soft); }
+.dark .story .sb { color: var(--mist); }
+.vs { width: 100%; border-collapse: collapse; font-size: 36px; }
+.vs th, .vs td { border: 2px solid var(--line); padding: 22px 32px; text-align: left; }
+.vs th { background: var(--ink); color: #F4F6EF; }
+.vs td:first-child { font-weight: 900; background: #F4F6EF; width: 260px; }
+.blocks.compact { gap: 6px; }
+.blocks.compact .blk { font-size: 28px; padding: 12px 24px; }
+.blocks.compact .blk.in1, .blocks.compact .blk.looks:not(.flat) { margin-left: 48px; }
+.story.sm { padding: 20px 32px; }
+.story.sm .st { font-size: 34px; }
+.story.sm .sb { font-size: 28px; }
+.explain { display: flex; flex-direction: column; gap: 18px; }
+.explain p { margin: 0; font-size: 32px; line-height: 1.5; color: var(--soft); }
+.explain b { color: var(--ink); }
+/* 白底版：投影片列印省墨水 */
+section.dark { background: var(--paper); color: var(--ink); }
+.dark .eyebrow { color: var(--rust); }
+.cover-num { color: var(--orange); }
+.cover-title, .dark h2 { color: var(--ink); }
+.cover-title .hl { color: var(--orange); }
+.dark .lead { color: var(--soft); }
+.dark .story { background: #FFFFFF; color: var(--ink); }
+.dark .story .sb { color: var(--soft); }
+.goal { background: #EAF3C9; color: var(--ink); border-left: 14px solid var(--lime); }
+.goal-t { color: var(--ink); }
+.goal-s { color: var(--soft); }
+.ans { background: #FFFFFF; border: 4px solid var(--ink); }
+.ans-n { color: var(--soft); }
+.ans-w { color: var(--rust); }
+.next, .dark .next { background: #EAF3C9; color: var(--ink); }
+.next-k { color: var(--rust); }
+.box { border-color: var(--ink); }
+section.accent { background: #F6FAE6; }
+
+html, body { margin: 0; background: #2B3530; }
+.topbar { position: sticky; top: 0; z-index: 10; background: #17221E; color: #F4F6EF; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: 'Noto Sans TC', sans-serif; }
+.topbar strong { margin-right: auto; font-size: 16px; }
+.topbar a { color: #17221E; background: #D7F36B; text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; }
+.topbar a.ghost { background: transparent; color: #D7F36B; border: 1px solid #D7F36B; }
+.deck { max-width: 1200px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+.frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.3); }
+.frame > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.fragment { opacity: 1; transform: none; }
+.xicon { font-size: 56px; line-height: 1; display: block; margin-bottom: 16px; }
+.done .xicon { margin: 0; }
+body.present { overflow: hidden; background: #000; }
+body.present .topbar, body.present .frame { display: none; }
+body.present .frame.on { display: block; position: fixed; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: auto; border-radius: 0; }
+.hint { display: none; }
+body.present .hint { display: block; position: fixed; right: 12px; bottom: 8px; color: #888; font: 13px sans-serif; }
+
+/* 列印：每張投影片一頁 A4 橫式 */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  html, body { background: #FFFFFF !important; }
+  .topbar, .hint { display: none !important; }
+  .deck { max-width: none; padding: 0; margin: 0; gap: 0; display: block; }
+  .frame { width: 297mm !important; height: 167.06mm !important; max-width: none !important; aspect-ratio: auto !important; margin: 21.47mm 0 0 0 !important; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; break-inside: avoid; }
+  .frame:last-child { break-after: auto; page-break-after: auto; }
+  .frame > section { transform: none !important; zoom: 0.58464; background: #FFFFFF; }
+  section.cream, section.accent { background: #FFFFFF; }
+  .rise { animation: none !important; }
+  .fragment { opacity: 1 !important; transform: none !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+.phase { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 32px 0; }
+.phase p { margin: 0; padding: 10px 0; text-align: center; font-size: 32px; font-weight: 900; border-radius: 14px; border: 3px solid var(--line); color: var(--soft); background: #FFFFFF; }
+.phase p.now { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+.rule { background: #FFFFFF; border: 4px solid var(--ink); border-radius: 24px; padding: 36px 48px; font-size: 50px; font-weight: 900; line-height: 1.75; margin: 0 0 32px 0; }
+.rule u { text-decoration: none; display: inline-block; min-width: 260px; border-bottom: 6px solid var(--orange); line-height: 1.1; }
+</style>
+</head>
+<body>
+<div class="topbar">
+<strong>第九週：有輸有贏！</strong>
+<a href="{{ '/w8/' | relative_url }}">下載第九週起始檔</a>
+<a class="ghost" href="#" id="play">全螢幕播放</a>
+<a class="ghost" href="#" id="print">列印投影片</a>
+<a class="ghost" href="{{ '/week9/' | relative_url }}">回第九週教材</a>
+</div>
+<main class="deck">
+<div class="frame">
+<section id="cover" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow rise" style="--i:0">SCRATCH 母雞護衛隊・WEEK 09</p>
+<p class="cover-num rise" style="--i:1">09</p>
+<h1 class="cover-title rise" style="--i:2">有輸<span class="hl">有贏！</span></h1>
+<div class="cover-rule rise" style="--i:3"></div>
+<p class="lead rise" style="--i:4">老鼠一直來，可是遊戲不會結束。<br>今天要讓你的作品，變成真正的遊戲！</p>
+</section>
+</div>
+<div class="frame">
+<section id="agenda" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">TODAY</p>
+<h2>今天的四件事</h2>
+<div class="timeline"><div class="tl-card rise" style="--i:0"><p class="tl-min">5</p><p class="tl-unit">分鐘</p><h3>拿起始檔</h3><p class="body">認識新角色「裁判」。</p></div><div class="tl-card main rise" style="--i:1"><p class="tl-min">13</p><p class="tl-unit">分鐘</p><h3>功能 1</h3><p class="body">飼料被偷光就輸。</p></div><div class="tl-card main rise" style="--i:2"><p class="tl-min">10</p><p class="tl-unit">分鐘</p><h3>功能 2</h3><p class="body">撐到時間到就贏。</p></div><div class="tl-card rise" style="--i:3"><p class="tl-min">17</p><p class="tl-unit">分鐘</p><h3>互測＋過關</h3><p class="body">交換玩、調難度、交作品。</p></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="fourstep" lang="zh-Hant-TW">
+<p class="eyebrow">一樣的四步</p>
+<h2>先想清楚，再把積木組起來</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="bonus-grid" style="grid-template-columns:repeat(4,1fr)"><div class="bonus"><span class="xicon">💬</span><h3>1 說</h3><p class="body">用中文說出規則，還不碰電腦。</p></div><div class="bonus"><span class="xicon">🧩</span><h3>2 找</h3><p class="body">猜猜看，會用到哪些積木？</p></div><div class="bonus"><span class="xicon">🔧</span><h3>3 組</h3><p class="body">自己組起來，錯了就再改。</p></div><div class="bonus"><span class="xicon">🎛️</span><h3>4 改</h3><p class="body">改一個地方，先猜會怎樣。</p></div></div><div class="tip"><p class="tip-t">投影片上<b>不會有組好的答案</b>。想不出來沒關係，先說說看你想到哪裡。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="remix" lang="zh-Hant-TW">
+<p class="eyebrow">全班一起</p>
+<h2>下載第九週的起始檔</h2>
+<div style="display:grid; grid-template-columns:1fr 520px; gap:56px; align-items:start">
+<div class="steps tight">
+<div class="step"><div class="dot">1</div><div><p class="step-text">掃 QR Code，或輸入右邊的網址</p><p class="step-sub">按「起始檔」。上週沒做完也沒關係。</p></div></div>
+<div class="step"><div class="dot">2</div><div><p class="step-text">確認 Scratch 已經登入</p><p class="step-sub">沒登入的話，作品存不進你的帳號。</p></div></div>
+<div class="step"><div class="dot">3</div><div><p class="step-text">檔案 → 從你的電腦挑選</p><p class="step-sub">iPad：到「檔案」App 的「下載項目」找。</p></div></div>
+<div class="step"><div class="dot">4</div><div><p class="step-text">改名「我的塔防-姓名」→ 立即儲存</p><p class="step-sub">裡面多了一個角色，叫做「裁判」。</p></div></div>
+</div>
+<div class="shot" style="padding:28px">
+<img src="{{ '/assets/images/qr-w8.png' | relative_url }}" alt="QR Code，連到課程網站的第九週檔案下載頁" style="width:340px; height:340px; object-fit:contain">
+<p class="cap" style="font-size:24px">或輸入網址</p>
+<p style="font-family:'Fredoka', sans-serif; font-size:30px; font-weight:700; text-align:center; line-height:1.3; margin:0">pc0808f.github.io/<br>scratchchicken-tutorial/w8</p>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="judge" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">認識新角色</p>
+<h2>裁判：宣布誰輸誰贏</h2>
+<div class="split" style="grid-template-columns:1.4fr 1fr; align-items:start"><div class="flow"><div class="fbox"><p class="big">📢</p><p class="ft">收到「輸了」</p><p class="fs">飼料被偷光的畫面</p></div><p class="arrow">或</p><div class="fbox"><p class="big">📢</p><p class="ft">收到「贏了」</p><p class="fs">守住飼料的畫面</p></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">老師做好了</p><p class="sb">輸贏的畫面和停止遊戲，裁判都會處理。</p></div><div class="story sm"><p class="st">你要做的</p><p class="sb">告訴裁判：什麼時候算輸？什麼時候算贏？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="say1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　飼料・不碰電腦，兩個人一起說</p>
+<h2>怎樣才算輸？</h2>
+<div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="rule">一開始，飼料有 <u></u> 份。<br>每次老鼠碰到飼料桶，飼料就 <u></u>。<br>等到飼料 <u></u>，就輸了。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">電腦不會自己記得還剩幾份。我們要幫它準備什麼？</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="var" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">原理小教室・變數</p>
+<h2>變數：貼了名字的盒子</h2>
+<div class="flow"><div class="fbox"><p class="big">📦</p><p class="ft">飼料</p><p class="fs">盒子的名字</p></div><p class="arrow">裡面放<br>→</p><div class="fbox"><p class="big">3️⃣</p><p class="ft">數字</p><p class="fs">隨時可以換</p></div></div><div class="split" style="grid-template-columns:1fr 1fr; align-items:start"><div class="story sm"><p class="st">設為 3</p><p class="sb">不管原本是多少，直接換成 3。</p></div><div class="story sm"><p class="st">改變 -1</p><p class="sb">從原本的數字，再少 1。</p></div></div><div class="tip"><p class="tip-t">🏀 籃球比賽的記分板也是變數：開始時設為 0，投進就改變 2。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="find1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　飼料</p>
+<h2>哪些積木做得到？</h2>
+<div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week9/resources/step/散-功能1-飼料.png' | relative_url }}" alt="打散的六塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">五塊給「裁判」，一塊給老鼠。誰最先知道飼料被偷了？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="make1" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　飼料</p>
+<h2>讓飼料會變少</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">建立一個變數，取名「飼料」</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">老鼠碰到飼料桶，飼料少 1</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">飼料沒了，廣播「輸了」</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 到「變數」，按「建立一個變數」。<br>② 老鼠的那一塊，放在 mousemove 裡碰到藍色的地方。<br>③ 要放在「分身刪除」前面還是後面？</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">先不要放母雞，故意輸一次，看看對不對。</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="change1" lang="zh-Hant-TW">
+<p class="eyebrow">功能 1　飼料</p>
+<h2>改改看，先猜再按</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">「飼料設為 3」改成 1</td><td></td></tr><tr><td style="width:52%">拿掉「飼料設為 3」，連玩兩次</td><td></td></tr></table>
+</section>
+</div>
+<div class="frame">
+<section id="say2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　倒數計時・不碰電腦，兩個人一起說</p>
+<h2>怎樣才算贏？</h2>
+<div class="phase"><p class=now>1 說</p><p>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="rule">一開始，時間是 <u></u> 秒。<br>每過 1 秒，時間就 <u></u>。<br>一直到時間 <u></u>，就贏了。</div><div class="story sm"><p class="st">🙋 說給隔壁的同學聽</p><p class="sb">這跟飼料很像。哪裡一樣？哪裡不一樣？</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="find2" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　倒數計時</p>
+<h2>哪些積木做得到？</h2>
+<div class="phase"><p>1 說</p><p class=now>2 找</p><p>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="shot"><img src="{{ '/week9/resources/step/散-功能2-倒數.png' | relative_url }}" alt="打散的七塊積木" style="width:100%; height:520px; object-fit:contain"></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">🧩 積木散了一地！</p><p class="sb">哪兩塊要放進「重複直到」的肚子裡？</p></div><div class="story sm"><p class="st">先用手指，不用拖</p><p class="sb">哪一塊在最上面？哪一塊要放進哪一塊裡面？</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="make2" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　倒數計時</p>
+<h2>讓時間倒數</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p class=now>3 組</p><p>4 改</p></div>
+<div class="split" style="grid-template-columns:1.15fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">建立變數「時間」，一秒少 1</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">數到 0，廣播「贏了」</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">先設 10 秒測試，成功再改 60</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 卡住了？一次看一個</p><p class="sb">① 全部都放在「裁判」。<br>② 一個角色可以有兩串綠旗。<br>③ 「贏了」要等倒數完才廣播，放在哪裡？</p></div><div class="story sm"><p class="st">錯了很正常</p><p class="sb">放好母雞再等 10 秒，看看會不會贏。</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="change2" lang="zh-Hant-TW">
+<p class="eyebrow">功能 2　倒數計時</p>
+<h2>改改看，先猜再按</h2>
+<div class="phase"><p>1 說</p><p>2 找</p><p>3 組</p><p class=now>4 改</p></div>
+<table class="vs"><tr><th style="width:52%">改這裡</th><th>我猜會…（先說再按綠旗）</th></tr><tr><td style="width:52%">「等待 1 秒」改成 0.1 秒</td><td></td></tr><tr><td style="width:52%">「時間改變 -1」改成 1</td><td></td></tr></table>
+</section>
+</div>
+<div class="frame">
+<section id="debug" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">除錯小偵探</p>
+<h2>怪怪的？先檢查這裡</h2>
+<div class="lights"><div class="bonus"><span class="xicon">🔍</span><h3>一按綠旗就輸</h3><p class="body">綠旗下面有沒有「飼料設為 3」？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>被偷了，數字不變</h3><p class="body">老鼠的「飼料改變 -1」，有沒有放在「分身刪除」前面？</p></div><div class="bonus"><span class="xicon">🔍</span><h3>一按綠旗就贏</h3><p class="body">「廣播 贏了」是不是跑到倒數的上面了？</p></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="balance" lang="zh-Hant-TW">
+<p class="eyebrow">互相測試</p>
+<h2>太簡單？太難？你來決定</h2>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><table class="vs"><tr><th>可以改的數字</th><th>現在</th></tr><tr><td>老鼠多久來一隻</td><td>3 秒</td></tr><tr><td>老鼠的速度（mousemove）</td><td>5</td></tr><tr><td>飼料有幾份</td><td>3</td></tr><tr><td>要撐幾秒</td><td>60</td></tr></table><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">① 交換位置玩一次</p><p class="sb">不要說話，看同學怎麼玩。</p></div><div class="story sm"><p class="st">② 問一句</p><p class="sb">「太簡單、剛剛好，還是太難？」</p></div><div class="story sm"><p class="st">③ 一次只改一個數字</p><p class="sb">再請同學玩一次。目標：很難，但是贏得了！</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="gate" class="accent" lang="zh-Hant-TW">
+<p class="eyebrow">過關時間</p>
+<h2>來找老師，回答兩個問題</h2>
+<div class="qcard"><p class="qn">第一題</p><p class="qt">這一段程式用中文說，是在做什麼？</p></div><div class="qcard"><p class="qn">第二題</p><p class="qt">如果拿掉這一塊，會怎麼樣？</p><p class="qs">猜錯也沒關係，按下去看看，再說說為什麼。</p></div><div class="tip"><p class="tip-t">✅ 過關後先存檔、交作品，就可以做自己的事。等待的時候，找同學互相考考看。</p></div>
+</section>
+</div>
+<div class="frame">
+<section id="takeaway" lang="zh-Hant-TW">
+<p class="eyebrow">離開 Scratch 也用得到</p>
+<h2>手機怎麼知道什麼時候要關機？</h2>
+<div class="story"><p class="st">📱 手機的電量</p><p class="sb">哪個數字是「變數」？它什麼時候會減少？變成多少的時候，會發生什麼事？</p></div><h3 style="margin-top:36px">下課前，說這三句話</h3><div class="answers" style="grid-template-columns:repeat(3,1fr)"><div class="ans"><p class="ans-w" style="font-size:36px">我想清楚了什麼？</p></div><div class="ans"><p class="ans-w" style="font-size:36px">我用了哪些積木？</p></div><div class="ans"><p class="ans-w" style="font-size:36px">我得到了什麼？</p></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="bonus" class="cream" lang="zh-Hant-TW">
+<p class="eyebrow">做完了？來挑戰！</p>
+<h2>金幣挑戰卡</h2>
+<div class="split" style="grid-template-columns:1.2fr 1fr; align-items:start"><div class="steps tight"><div class="step"><div class="dot">1</div><div><p class="step-text">開始時有 5 個金幣</p></div></div><div class="step"><div class="dot">2</div><div><p class="step-text">放一隻母雞，要花 5 個金幣</p></div></div><div class="step"><div class="dot">3</div><div><p class="step-text">打中一隻老鼠，賺 2 個金幣</p></div></div><div class="step"><div class="dot">4</div><div><p class="step-text">金幣不夠，母雞說「金幣不夠！」</p></div></div></div><div style="display:flex; flex-direction:column; gap:24px"><div class="story sm"><p class="st">💡 先說再做</p><p class="sb">放母雞以前，電腦要先檢查什麼？</p></div><div class="story sm"><p class="st">💡 用學過的</p><p class="sb">金幣也是變數，跟飼料一樣有「設為」和「改變」。</p></div></div></div>
+</section>
+</div>
+<div class="frame">
+<section id="check" class="dark" lang="zh-Hant-TW">
+<p class="eyebrow">下課前檢查</p>
+<h2>你的遊戲完成了！</h2>
+<div class="checks">
+<div class="check"><div class="box"></div><p class="check-t">飼料被偷光會輸，撐到時間到會贏</p></div>
+<div class="check"><div class="box"></div><p class="check-t">按綠旗，飼料和時間都會重新開始</p></div>
+<div class="check"><div class="box"></div><p class="check-t">已經存檔，也照老師說的方法交作品了</p></div>
+</div>
+<div class="next">
+<p class="next-k">NEXT WEEK</p>
+<p class="next-t">成果發表＋同樂會！想一想，你最得意的是哪一段程式？</p>
+</div>
+</section>
+</div>
+</main>
+<p class="hint">← → 換頁　Esc 離開</p>
+<script>
+(function () {
+  var frames = [].slice.call(document.querySelectorAll('.frame'));
+  function fit() {
+    frames.forEach(function (f) {
+      var s = f.querySelector('section');
+      s.style.transform = 'scale(' + (f.clientWidth / 1920) + ')';
+    });
+  }
+  window.addEventListener('resize', fit);
+  fit();
+  var cur = 0;
+  function show(i) {
+    cur = Math.max(0, Math.min(frames.length - 1, i));
+    frames.forEach(function (f, k) { f.classList.toggle('on', k === cur); });
+    fit();
+  }
+  function stop() {
+    document.body.classList.remove('present');
+    frames.forEach(function (f) { f.classList.remove('on'); });
+    fit();
+    frames[cur].scrollIntoView();
+  }
+  document.getElementById('print').addEventListener('click', function (e) {
+    e.preventDefault();
+    window.print();
+  });
+  document.getElementById('play').addEventListener('click', function (e) {
+    e.preventDefault();
+    document.body.classList.add('present');
+    show(0);
+    if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {});
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!document.body.classList.contains('present')) return;
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') show(cur + 1);
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') show(cur - 1);
+    else if (e.key === 'Escape') stop();
+  });
+  document.addEventListener('fullscreenchange', function () {
+    if (!document.fullscreenElement && document.body.classList.contains('present')) stop();
+  });
+  document.addEventListener('click', function (e) {
+    if (!document.body.classList.contains('present') || e.target.closest('a')) return;
+    show(cur + (e.clientX < window.innerWidth / 3 ? -1 : 1));
+  });
+})();
+</script>
+</body>
+</html>

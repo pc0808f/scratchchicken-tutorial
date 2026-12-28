@@ -1,136 +1,52 @@
 ---
 layout: default
-title: 第九週：生命的盡頭：死亡與重生
+title: 第九週：有輸有贏
 nav_order: 11
+has_children: false
 ---
-
-# 💫 第九週：生命的盡頭：死亡與重生
-{: .fs-9 }
-
-**課程狀態：建置中** 🚧
-{: .label .label-yellow }
-
-學習完整的遊戲狀態管理，體驗生命的循環，讓電子雞擁有完整的生命體驗！
-{: .fs-6 .fw-300 }
-
----
-
-## 🎯 本週學習預覽
-
-### 深度程式概念
-- 🔄 **狀態管理**：控制整個遊戲的不同階段
-- 🎬 **場景切換**：在不同遊戲畫面間轉換
-- 💾 **數據重置**：重新開始遊戲的機制
-- 🏁 **程式控制**：學會停止和重啟程式
-
-### 完整生命體驗
-完成本週後，你的電子雞將具備：
-- ⚠️ **危險警示**：狀態過低時的提醒
-- 💔 **死亡機制**：疏於照顧的自然結果
-- 🌟 **紀念系統**：記錄電子雞的生命歷程
-- 🔄 **重生機會**：重新開始照顧新夥伴
-- 🏆 **成就回顧**：回顧照顧的美好時光
-
----
-
-## 💭 生命教育的深層意義
-
-### 🌱 珍惜當下
-通過遊戲學習重要的人生課題：
-- **責任感**：照顧他人是一種責任
-- **時間管理**：定期關注才能維持關係
-- **珍惜時光**：與重要夥伴的每一刻都珍貴
-- **學會放手**：生命有始有終，這是自然規律
-
-### 🔄 重新開始的勇氣
-- **從經驗學習**：每次重新開始都更有智慧
-- **不怕失敗**：失敗是成功路上的學習機會
-- **持續改進**：每次都能做得更好
-- **希望與新生**：總有新的開始等著我們
-
----
-
-## 🎮 遊戲設計的完整性
-
-### 🎯 平衡性設計
-這週會學習如何設計：
-- **合理難度**：不會太容易也不會太難
-- **警示機制**：給玩家充分的補救機會
-- **情感衝擊**：讓結果有意義而不只是遊戲
-- **動機維持**：鼓勵玩家重新開始
-
-### 🏆 成就感設計
-- **紀錄保存**：記住曾經的美好時光
-- **經驗值累積**：每次照顧都有學習價值
-- **個人化紀念**：每隻電子雞都是獨特的
-- **社群分享**：和同學分享照顧心得
-
----
-
-## 🔜 即將完成
-
-**預計開放：** 2025年2月中旬
-{: .label .label-blue }
-
-最後的完整整合內容：
-- 💔 溫和的死亡機制設計
-- 🌟 美好的紀念系統
-- 🔄 順暢的重啟流程
-- 🏆 完整的成就展示
-
----
-
-## 🤔 深度思考準備
-
-### 💭 哲學思考
-這週的課程會涉及一些深層思考：
-- 什麼是責任？如何培養責任感？
-- 失去與獲得的關係是什麼？
-- 如何從失敗中學習和成長？
-- 重新開始需要什麼樣的勇氣？
-
-### 🎨 創意表達
-思考如何用創意方式表達：
-- **溫馨的告別**：如何讓結束不那麼悲傷？
-- **美好回憶**：如何紀念快樂的時光？
-- **希望象徵**：如何表現重新開始的希望？
-- **個人風格**：加入什麼個人特色？
-
----
-
-## 📚 情感準備建議
-
-### 💖 正面態度
-這週的內容可能會觸及一些敏感話題，但我們會：
-- **以教育為主**：重點在學習程式設計和責任感
-- **保持正面**：強調學習、成長和希望
-- **溫和處理**：用溫馨的方式處理結束
-- **強調重生**：每個結束都是新開始
-
-### 🤝 支持系統
-- 與同學討論學習心得
-- 和老師分享內心想法
-- 與家人談論責任和關懷
-- 在溫暖的環境中學習成長
-
----
-
-## 🌟 學習價值
-
-### 🧠 程式設計技能
-- **系統性思考**：理解完整的程式架構
-- **狀態管理**：掌握複雜的程式控制
-- **使用者體驗**：設計溫和而有意義的互動
-- **專案完成**：完整實現一個有意義的作品
-
-### 💖 人格發展
-- **同理心**：理解照顧他人的感受
-- **責任感**：學習承擔責任的重要性
-- **復原力**：從挫折中學習並重新開始
-- **珍惜態度**：更加珍惜身邊的人事物
-
----
-
-**🌈 這週將是最具深度和意義的學習體驗！讓我們一起探索生命的循環，學習成長與重生的智慧！**
-
-[返回首頁](../index.html){: .btn .btn-primary } [第八週預覽](../week8/){: .btn } [第十週預覽](../week10/){: .btn }
+<div class="ebook-course week-nine-book">
+<div class="ebook-toolbar"><strong>Scratch 母雞護衛隊</strong><span>第九週：有輸有贏</span><span>A4 教材預覽</span></div>
+<main class="book-spread">
+<section class="book-page cover-page"><div class="page-kicker">SCRATCH CREATIVE CODING</div><div class="cover-number">09</div><div class="cover-art">🏆</div><h1>有輸<br><em>有贏！</em></h1><p class="cover-subtitle">第九週學習單・變數</p><div class="cover-rule"></div><p class="cover-description">飼料被偷光就輸，撐過 60 秒就贏。你的作品，今天變成真正的遊戲！</p><div class="cover-footer"><span>母雞護衛隊・保衛飼料大作戰</span><span>01</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>WEEK 09</span><span>學習目標</span></div><h2>今天要完成什麼？</h2><p>老鼠會一直來，可是遊戲<strong>不會結束</strong>。今天要決定：怎樣算輸？怎樣算贏？</p><div class="goal-box" style="margin:5mm 0"><span>CORE MISSION</span><strong>有輸有贏的塔防遊戲</strong><p>① 飼料被偷光就輸　② 撐到時間到就贏</p></div><div class="missing-box" style="margin:6mm 0"><span>全班都從這裡開始</span><h3><a href="{{ '/w8/' | relative_url }}">下載第九週起始檔</a></h3><p>上週沒做完也沒關係，裡面都有。下載後改名「我的塔防-姓名」，按「檔案 → 立即儲存」。</p></div><div class="story-box "><strong>新角色：裁判 📢</strong><p>裁判聽到「輸了」或「贏了」，就會出現結果畫面，讓遊戲停下來。你要告訴裁判：<b>什麼時候算輸？什麼時候算贏？</b></p></div><div class="note-box" style="margin-top:5mm;font-size:18px"><strong>過關兩題：</strong>這段用中文說是在做什麼？拿掉這一塊會怎樣？</div><div class="goal-box screen-only" style="margin:4mm 0"><span>CLASS SLIDES</span><strong><a href="{{ '/week9/slides/' | relative_url }}">看今天的上課投影片</a></strong></div><div class="page-footer"><span>Scratch 母雞護衛隊</span><span>02</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 1</span><span>說＋找</span></div><h2>怎樣才算輸？</h2><div class="phase4"><b class="now">1 說</b><b class="now">2 找</b><b>3 組</b><b>4 改</b></div><h3>1　說：用中文寫出規則（先不碰電腦）</h3><div class="rule4">一開始，飼料有 <u></u> 份。<br>每次老鼠碰到飼料桶，飼料就 <u></u>。<br>等到飼料 <u></u>，就輸了。</div><p>想一想：電腦不會自己記得還剩幾份。要幫它準備什麼？</p><h3>2　找：積木散了一地</h3><div class="block-shot"><img src="{{ '/week9/resources/step/散-功能1-飼料.png' | relative_url }}" alt="打散的六塊積木" style="max-height:58mm"><span>五塊給裁判，一塊給老鼠。把老鼠的那一塊圈起來。</span></div><div class="page-footer"><span>第九週・飼料</span><span>03</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>原理小教室</span><span>變數</span></div><h2>變數：貼了名字的盒子</h2><div class="clone-flow"><div><b>📦</b><span>盒子的名字<br>「飼料」</span></div><i>→ 裡面放 →</i><div><b>3️⃣</b><span>一個數字<br>隨時可以換</span></div></div><h3>兩種動作，不一樣喔</h3><table class="guess"><tr><th>積木</th><th>意思</th><th>盒子裡原本是 2，會變成？</th></tr><tr><td>飼料 設為 3</td><td>直接換成 3</td><td></td></tr><tr><td>飼料 改變 -1</td><td>從原本的數字，再少 1</td><td></td></tr></table><div class="story-box "><strong>🏀 記分板也是變數</strong><p>籃球比賽開始時，分數「設為 0」；投進一球，分數「改變 2」。你還想到哪些會變的數字？</p></div><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><div class="page-footer"><span>第九週・原理小教室</span><span>04</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 1</span><span>組＋改</span></div><h2>讓飼料會變少</h2><div class="phase4"><b>1 說</b><b>2 找</b><b class="now">3 組</b><b class="now">4 改</b></div><h3>3　組：做到這幾件事就成功</h3><div class="print-checklist" style="gap:2mm;margin:2mm 0"><label style="font-size:18px;padding:3mm"><input type="checkbox"> 老鼠碰到飼料桶，飼料少 1</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 不放母雞，飼料會變成 0，出現輸的畫面</label></div><h3>卡住了？一次看一個提示</h3><div class="numbered-step"><span>1</span><p>到「變數」按「建立一個變數」，取名「飼料」。</p></div><div class="numbered-step"><span>2</span><p>老鼠的那一塊，放在 Mouse1 的 mousemove 裡，碰到藍色的地方。</p></div><div class="numbered-step"><span>3</span><p>要放在「分身刪除」的前面還是後面？為什麼？</p></div><h3>4　改：先寫下你猜會怎樣，再按綠旗</h3><table class="guess"><tr><th>改這裡</th><th>我猜會…</th><th>結果是…</th></tr><tr><td>「飼料設為 3」改成 1</td><td></td><td></td></tr><tr><td>拿掉「飼料設為 3」，連玩兩次</td><td></td><td></td></tr></table><div class="page-footer"><span>第九週・飼料</span><span>05</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 2</span><span>說＋找</span></div><h2>怎樣才算贏？</h2><div class="phase4"><b class="now">1 說</b><b class="now">2 找</b><b>3 組</b><b>4 改</b></div><h3>1　說：用中文寫出規則（先不碰電腦）</h3><div class="rule4">一開始，時間是 <u></u> 秒。<br>每過 1 秒，時間就 <u></u>。<br>一直到時間 <u></u>，就贏了。</div><p>想一想：這跟飼料很像。哪裡一樣？哪裡不一樣？</p><h3>2　找：積木散了一地</h3><div class="block-shot"><img src="{{ '/week9/resources/step/散-功能2-倒數.png' | relative_url }}" alt="打散的七塊積木" style="max-height:68mm"><span>哪兩塊要放進「重複直到」的肚子裡？</span></div><div class="page-footer"><span>第九週・倒數計時</span><span>06</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>功能 2</span><span>組＋改</span></div><h2>讓時間倒數</h2><div class="phase4"><b>1 說</b><b>2 找</b><b class="now">3 組</b><b class="now">4 改</b></div><h3>3　組：做到這幾件事就成功</h3><div class="print-checklist" style="gap:2mm;margin:2mm 0"><label style="font-size:18px;padding:3mm"><input type="checkbox"> 時間一秒少 1</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 時間變成 0，出現贏的畫面</label></div><h3>卡住了？一次看一個提示</h3><div class="numbered-step"><span>1</span><p>全部都放在「裁判」。一個角色可以有兩串綠旗。</p></div><div class="numbered-step"><span>2</span><p>先設 10 秒測試，成功再改成 60。</p></div><div class="numbered-step"><span>3</span><p>「贏了」要等倒數完才廣播，放在哪裡？</p></div><h3>4　改：先寫下你猜會怎樣，再按綠旗</h3><table class="guess"><tr><th>改這裡</th><th>我猜會…</th><th>結果是…</th></tr><tr><td>「等待 1 秒」改成 0.1 秒</td><td></td><td></td></tr><tr><td>「時間改變 -1」改成 1</td><td></td><td></td></tr></table><div class="page-footer"><span>第九週・倒數計時</span><span>07</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>DEBUG</span><span>測試與除錯</span></div><h2>當個小偵探：哪裡怪怪的？</h2><p>先看「發生什麼事」，再找<strong>是哪一塊積木</strong>負責那件事。</p><table class="debug-table"><tr><th>發生什麼事</th><th>去檢查哪裡</th></tr><tr><td>一按綠旗就輸</td><td>綠旗下面有沒有「飼料設為 3」？</td></tr><tr><td>老鼠到了，飼料沒有變少</td><td>「飼料改變 -1」有沒有放在「分身刪除」的前面？</td></tr><tr><td>飼料變成 0，卻沒有輸</td><td>裁判有沒有「等待直到 飼料 &lt; 1」？</td></tr><tr><td>一按綠旗就贏</td><td>「廣播 贏了」是不是跑到倒數的上面了？</td></tr><tr><td>時間不會停，變成負的</td><td>「重複直到」的條件是不是「時間 = 0」？</td></tr><tr><td>廣播了，卻沒有畫面</td><td>廣播的選單，有沒有選到「輸了」或「贏了」？</td></tr></table><div class="story-box "><strong>真的卡住了？</strong><p>請老師給你<b>半成品檔</b>。裡面組好一半，剩下幾塊等你放對位置。</p></div><div class="page-footer"><span>第九週・測試與除錯</span><span>08</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>互相測試</span><span>調整難度</span></div><h2>很難，但是贏得了！</h2><div class="numbered-step"><span>1</span><p>跟同學交換位置，玩對方的遊戲。</p></div><div class="numbered-step"><span>2</span><p>自己的遊戲被玩的時候，<b>先不要說話</b>。</p></div><div class="numbered-step"><span>3</span><p>問一句：「太簡單、剛剛好，還是太難？」</p></div><div class="numbered-step"><span>4</span><p><b>一次只改一個數字</b>，再請同學玩一次。</p></div><h3>可以改的數字</h3><p>老鼠多久來一隻（3 秒）、老鼠的速度 mousemove（5）、飼料幾份（3）、要撐幾秒（60）</p><table class="guess"><tr><th>我改了什麼？</th><th>誰來玩？贏了嗎？</th><th>太簡單／剛好／太難</th></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><div class="page-footer"><span>第九週・互相測試</span><span>09</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>CHALLENGE</span><span>加分：金幣挑戰卡</span></div><h2>放母雞要花錢！</h2><p>這張卡<strong>沒有步驟</strong>，只有目標。先另存一份，再開始挑戰。</p><h3>通關條件</h3><div class="print-checklist" style="gap:2mm;margin:2mm 0"><label style="font-size:18px;padding:3mm"><input type="checkbox"> 開始時有 5 個金幣</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 放一隻母雞，要花 5 個金幣</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 打中一隻老鼠，賺 2 個金幣</label><label style="font-size:18px;padding:3mm"><input type="checkbox"> 金幣不夠，母雞會說「金幣不夠！」</label></div><h3>先說再做</h3><div class="rule4">點空砲位的時候，如果金幣 <u></u>，<br>就說 <u></u>；否則，先 <u></u>，再放母雞。</div><div class="story-box "><strong>想一想</strong><p>金幣要在哪裡「設為 5」？賺錢的那一塊，要放在老鼠的哪一段程式裡？</p></div><div class="page-footer"><span>第九週・挑戰</span><span>10</span></div></section>
+<section class="book-page content-page four"><div class="page-header"><span>說說看</span><span>離開 Scratch 也用得到</span></div><h2>手機怎麼知道要關機？</h2><div class="story-box "><strong>📱 手機的電量</strong><p>哪個數字是變數？它什麼時候會減少？變成多少的時候，會發生什麼事？</p></div><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><h3>下課前，寫下三句話</h3><p>我想清楚了：</p><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><p style="margin-top:4mm">我用了這些積木：</p><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><p style="margin-top:4mm">我得到了：</p><div style="border-bottom:1px solid #7d8a82;height:10mm"></div><div class="story-box "><strong>下週要上台！</strong><p>發表時，也是說這三句話。先想好：你最得意的是哪一段程式？</p></div><div class="page-footer"><span>第九週・說說看</span><span>11</span></div></section>
+<section class="book-page content-page final-page"><div class="page-header"><span>CHECKPOINT</span><span>下課前檢查</span></div><h2>你的遊戲完成了！</h2><div class="print-checklist"><label><input type="checkbox"> 飼料被偷光，會出現輸的畫面</label><label><input type="checkbox"> 撐到時間到，會出現贏的畫面</label><label><input type="checkbox"> 按綠旗，飼料和時間都會重新開始</label><label><input type="checkbox"> 請同學玩過，也調整過難度</label><label><input type="checkbox"> 我能說出「設為」和「改變」哪裡不一樣</label><label><input type="checkbox"> 已經存檔，也照老師說的方法交作品了</label></div><div class="next-page-box"><span>NEXT WEEK</span><h3>成果發表＋同樂會！</h3><p>帶著你的遊戲上台，再請大家一起來玩。</p></div><div class="page-footer"><span>母雞護衛隊・第九週</span><span>12</span></div></section>
+</main>
+</div>
+<style>
+.site-header{background:#fff;border-top:4px solid #17221e;border-bottom:1px solid #d9ded7}.site-header .site-title,.site-header .page-link{color:#17221e}.site-header .page-link:hover{color:#ff704b;text-decoration:none}.page-content{padding:0}.page-content>.wrapper{max-width:none;padding:0}.ebook-course{--ink:#17221e;--paper:#fff;--cream:#e8ebe6;--lime:#d7f36b;--orange:#ff704b;background:var(--cream);padding:2.5rem 1.5rem 5rem;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}.ebook-toolbar{max-width:210mm;margin:0 auto 1.2rem;display:flex;justify-content:space-between;gap:1rem;color:#657169;font-size:.75rem}.book-spread{max-width:210mm;margin:auto}.book-page{width:210mm;max-width:100%;min-height:297mm;margin:0 auto 1.5rem;background:var(--paper);padding:16mm 14mm 14mm;position:relative;box-shadow:0 4px 18px rgba(23,34,30,.13);break-after:page}.cover-page{background:var(--ink);color:#fff;overflow:hidden}.page-kicker,.page-header,.cover-footer{font-size:8pt;letter-spacing:.16em;font-weight:900}.page-kicker{color:var(--orange)}.cover-number{font-size:70pt;color:var(--lime);font-weight:900;line-height:1;margin-top:18mm}.cover-art{position:absolute;right:18mm;top:32mm;color:var(--lime);font-size:85pt}.cover-page h1{color:#fff;font-size:35pt;letter-spacing:-.09em;line-height:.95;margin:48mm 0 4mm}.cover-page h1 em{color:var(--lime);font-style:normal}.cover-subtitle{color:#b8c3ba}.cover-rule{height:3px;background:var(--orange);width:24mm;margin:15mm 0 7mm}.cover-description{color:#b8c3ba;font-size:10pt;line-height:1.8;max-width:65mm}.cover-footer{position:absolute;bottom:10mm;left:14mm;right:14mm;display:flex;justify-content:space-between;color:#93a096}.page-header{display:flex;justify-content:space-between;color:#758078;border-bottom:1px solid #d9ded7;padding-bottom:4mm}.content-page h2{font-size:25pt;letter-spacing:-.07em;line-height:1.1;margin:12mm 0 5mm}.lead{font-size:10.5pt;line-height:1.8;color:#536158}.goal-box{background:#eaf3c9;border-left:5px solid var(--lime);padding:6mm;margin:10mm 0}.goal-box span,.next-page-box span,.missing-box span{display:block;color:#63703c;font-size:8pt;letter-spacing:.16em;font-weight:900}.goal-box strong{display:block;font-size:17pt;margin:2mm 0}.goal-box p,.next-page-box p,.missing-box p{font-size:9.5pt;line-height:1.6;margin:0}.check-list{list-style:none;padding:0}.check-list li{padding:3mm 0;border-bottom:1px solid #e5e8e3;font-size:10pt}.check-list li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:3mm}.note-box,.teacher-note{margin-top:12mm;border:1px solid #cbd3cb;padding:4mm;font-size:9pt;line-height:1.7}.image-grid{display:grid;gap:3mm;margin-top:8mm}.image-grid.six{grid-template-columns:repeat(3,1fr)}.image-grid.three{grid-template-columns:repeat(3,1fr)}.image-grid.four{grid-template-columns:repeat(2,1fr)}.image-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:2mm}.image-grid img{display:block;width:100%;height:28mm;object-fit:contain}.image-grid span{display:block;margin-top:2mm;font-size:7.5pt;color:#536158}.code-card{border:1px solid #cbd3cb;margin:9mm 0;padding:5mm}.code-title{font-size:8pt;letter-spacing:.15em;font-weight:900;color:#758078;margin-bottom:4mm}.code-block{display:grid;gap:2mm}.code-block span{padding:3mm 4mm;border-radius:2mm;font-size:9pt;font-weight:700}.event-block{background:#ffbf3f}.motion-block{background:#5cb8ed}.looks-block{background:#9f79db;color:#fff}.numbered-step{display:flex;gap:4mm;padding:3mm 0;border-bottom:1px solid #e5e8e3}.numbered-step span{width:8mm;height:8mm;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:8pt;font-weight:900;flex:none}.numbered-step p{margin:1mm 0;font-size:9.5pt}.mini-check{margin-top:10mm;padding:5mm;background:var(--ink);color:#fff}.mini-check strong,.mini-check span{display:block}.mini-check strong{color:var(--lime);font-size:8pt;letter-spacing:.15em}.mini-check span{margin-top:2mm;font-size:10pt}.print-checklist{display:grid;gap:4mm;margin:10mm 0}.print-checklist label{border:1px solid #cbd3cb;padding:5mm;font-size:10pt}.print-checklist input{width:5mm;height:5mm;margin-right:3mm}.missing-box{border:2px dashed var(--orange);padding:6mm;margin:12mm 0}.missing-box h3,.next-page-box h3{font-size:19pt;margin:2mm 0}.next-page-box{background:#eaf3c9;padding:6mm}.page-footer{position:absolute;bottom:8mm;left:14mm;right:14mm;border-top:1px solid #d9ded7;padding-top:3mm;display:flex;justify-content:space-between;color:#758078;font-size:8pt}.route-steps{display:none}@media(max-width:600px){.ebook-course{padding:1rem .75rem 3rem}.ebook-toolbar{font-size:.65rem}.image-grid.six,.image-grid.three,.image-grid.four{grid-template-columns:1fr 1fr}}@media print{@page{size:A4;margin:0}.site-header,.site-footer,.ebook-toolbar{display:none!important}.page-content,.page-content>.wrapper{padding:0!important}.ebook-course{padding:0;background:#fff}.book-page{width:210mm;height:297mm;min-height:297mm;box-sizing:border-box;box-shadow:none;margin:0;padding:16mm 15mm 14mm;break-after:page;overflow:hidden}.book-page:last-child{break-after:auto}.cover-page,.mini-check{-webkit-print-color-adjust:exact;print-color-adjust:exact}.image-grid,.code-card,.missing-box{break-inside:avoid}.large-process img{height:50mm}.final-image img{max-height:62mm}.print-checklist{gap:3mm;margin:7mm 0}.print-checklist label{padding:4mm}.screen-only{display:none!important}}
+.final-image{margin:8mm 0;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.final-image img{display:block;width:100%;height:60mm;object-fit:contain}.final-image span{display:block;margin-top:2mm;color:#536158;font-size:8pt}
+.large-process{display:grid;grid-template-columns:1fr;gap:5mm;margin-top:8mm}.large-process div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.large-process img{display:block;width:100%;height:68mm;object-fit:contain}.large-process span{display:block;margin-top:2mm;color:#536158;font-size:10pt;font-weight:700}.image-grid span{font-size:10pt;font-weight:700}
+.collision-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:8mm}.collision-grid div{border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm}.collision-grid img{display:block;width:100%;height:48mm;object-fit:contain}.collision-grid span{display:block;margin-top:2mm;color:#536158;font-size:9pt;font-weight:700}.collision-appendix h2{font-size:22pt}
+</style>
+<style>
+.shots img{height:34mm!important}.image-grid.four.shots img{height:40mm!important}.code-shot img{height:74mm!important}.code-shot.small img{height:58mm!important}
+.control-block{background:#ffab19}.sensing-block{background:#5cb1d6;color:#fff}.code-block .motion-block{background:#4c97ff;color:#fff}
+.idea-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:6mm 0}.idea-row div{border:1px solid #cbd3cb;background:#f7f8f5;padding:4mm;text-align:center}.idea-row b{display:block;font-size:20pt}.idea-row strong{display:block;font-size:12pt;margin:1mm 0}.idea-row span{font-size:8.5pt;color:#536158;line-height:1.5}
+.tip-box{margin-top:8mm;background:#fff3ee;border-left:5px solid var(--orange);padding:5mm}.tip-box span{display:block;color:#b3401f;font-size:8pt;letter-spacing:.16em;font-weight:900;margin-bottom:1mm}.tip-box p{margin:0;font-size:9.5pt;line-height:1.7}
+.idea-page .page-header span:first-child{color:var(--orange)}
+.story-box{border:1px solid #cbd3cb;border-radius:3mm;padding:4mm 5mm;margin-top:5mm;background:#fbfcf8}.story-box strong{display:block;font-size:11pt;margin-bottom:1mm}.story-box p{margin:0;font-size:9.5pt;line-height:1.75;color:#36423c}.story-box.warn{border-color:var(--orange);background:#fff3ee}
+.question-pair{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:6mm 0}.question-pair div{background:#eaf3c9;padding:4mm}.question-pair b{display:block;font-size:8pt;letter-spacing:.12em;color:#63703c}.question-pair strong{display:block;font-size:13pt;margin:1mm 0}.question-pair span{font-size:9pt;color:#536158;line-height:1.5}
+.radar{display:grid;grid-template-columns:52mm 12mm 1fr;align-items:center;gap:3mm;margin:4mm 0}.radar-ring{position:relative;width:50mm;height:50mm;border:2px dashed var(--orange);border-radius:50%;background:#fff3ee}.radar-hen{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:22pt}.radar-mouse{font-size:16pt}.radar-mouse.in{position:absolute;right:6mm;top:8mm}.radar-label{position:absolute;left:50%;bottom:3mm;transform:translateX(-50%);font-size:7.5pt;color:#b3401f;font-weight:900}.radar p{margin:0;font-size:9.5pt;line-height:1.8}
+.explain-table{display:grid;gap:0;margin-top:4mm}.explain-table div{display:grid;grid-template-columns:48mm 1fr;gap:3mm;padding:2.5mm 0;border-bottom:1px solid #e5e8e3}.explain-table b{font-size:9pt}.explain-table span{font-size:9pt;color:#536158;line-height:1.55}
+.clone-flow,.broadcast-flow{display:flex;align-items:center;justify-content:space-between;gap:2mm;margin:6mm 0}.clone-flow div,.broadcast-flow div{flex:1;border:1px solid #cbd3cb;background:#f7f8f5;padding:3mm;text-align:center}.clone-flow b,.broadcast-flow b{display:block;font-size:22pt}.clone-flow span,.broadcast-flow span{display:block;font-size:8.5pt;color:#536158;line-height:1.5}.broadcast-flow strong{display:block}.clone-flow i,.broadcast-flow i{font-style:normal;font-size:8pt;font-weight:900;color:#b3401f;text-align:center;flex:none;max-width:26mm}
+.compare-table,.debug-table{width:100%;border-collapse:collapse;margin-top:5mm;font-size:9pt}.compare-table th,.compare-table td,.debug-table th,.debug-table td{border:1px solid #cbd3cb;padding:2.5mm 3mm;text-align:left;line-height:1.5}.compare-table th,.debug-table th{background:var(--ink);color:#fff}.compare-table td:first-child{font-weight:900;background:#f7f8f5}
+.fill-box{background:#eaf3c9;padding:5mm 6mm;margin:5mm 0}.fill-box p{font-size:10.5pt;line-height:2.1;margin:0}.fill-box u{text-decoration:none;border-bottom:1.5px solid var(--ink);display:inline-block;min-width:20mm}
+.challenge-list{display:grid;gap:3mm}.challenge-list div{display:flex;gap:3mm;border:1px solid #cbd3cb;padding:3mm 4mm}.challenge-list b{flex:none;width:16mm;color:var(--orange)}.challenge-list span{font-size:9.5pt;line-height:1.6}
+@media(max-width:600px){.idea-row,.question-pair{grid-template-columns:1fr}.radar{grid-template-columns:1fr;justify-items:center}.explain-table div{grid-template-columns:1fr}.clone-flow,.broadcast-flow{flex-direction:column}}
+@media print{.idea-page,.code-card,.story-box,.debug-table{break-inside:avoid}.idea-row div,.question-pair div,.fill-box,.tip-box,.control-block,.event-block,.looks-block,.motion-block,.compare-table th,.debug-table th,.radar-ring{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style>.idea-row.two{grid-template-columns:1fr 1fr}.compare-table td:first-child{width:24mm}.block-shot{border:1px solid #cbd3cb;padding:3mm;margin:5mm 0;text-align:center;break-inside:avoid}.block-shot img{display:block;max-width:100%;width:auto;height:auto;margin:auto}.block-shot span{display:block;margin-top:2mm;font-size:16px;color:#536158}
+.phase4{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:4mm 0}.phase4 b{border:2px solid #cbd3cb;border-radius:3mm;text-align:center;font-size:18px;padding:1.5mm 0;color:#657169}.phase4 b.now{background:#17221e;color:#fff;border-color:#17221e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.rule4{border:3px solid #17221e;border-radius:4mm;padding:4mm 6mm;font-size:22px;font-weight:900;line-height:2.1;margin:3mm 0}.rule4 u{text-decoration:none;display:inline-block;min-width:34mm;border-bottom:2px solid #ff704b;line-height:1.2}
+.four h3{font-size:22px;margin:6mm 0 2mm}.four p,.four li,.four td,.four th{font-size:18px;line-height:1.65}.four .numbered-step p{font-size:18px}.four .numbered-step{padding:2mm 0}.four .block-shot{margin:3mm 0}
+.guess{width:100%;border-collapse:collapse;margin:3mm 0}.guess td,.guess th{border:1.5px solid #17221e;padding:3mm;text-align:left;width:33.3%}.guess td{height:17mm}.guess th{background:#eaf3c9}
+</style>
